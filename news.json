@@ -485,7 +485,7 @@
       "fetched_at": "2026-12-06T14:45:23.584945",
       "status": "translated",
       "score": 8.0,
-      "category": "must-read",
+      "category": "AI前沿",
       "relevance": true,
       "ai_category": "产业趋势",
       "importance": 4,
@@ -521,7 +521,7 @@
       "fetched_at": "2026-12-06T14:44:06.005192",
       "status": "original",
       "score": 10.0,
-      "category": "must-read",
+      "category": "AI前沿",
       "relevance": true,
       "ai_category": "AI前沿",
       "importance": 4,
@@ -592,7 +592,7 @@
       "fetched_at": "2026-12-06T14:44:26.306139",
       "status": "original",
       "score": 9.0,
-      "category": "must-read",
+      "category": "AI前沿",
       "relevance": true,
       "ai_category": "AI前沿",
       "importance": 4,
@@ -733,7 +733,7 @@
       "fetched_at": "2026-12-06T04:00:28.384394",
       "status": "translated",
       "score": 8.0,
-      "category": "must-read",
+      "category": "AI前沿",
       "ai_summary": "在彭博社《本周末》节目中，大卫·古拉从里根国防论坛现场报道，介绍唐纳德·特朗普总统推动1.5万亿美元国防预算的举措、他对美中竞争中人工智能芯片的关注，以及他任命迈克·沃尔茨为新闻秘书的经过。古拉与彭博社主持人克里斯蒂娜·鲁菲尼、蒂姆·斯滕诺维克共同主持《彭博社：本周末》节目，并与彭博社的考特尼·麦克布莱德及Axios的汉斯·尼科尔斯交谈，讨论特朗普的支出方案所面临的政治障碍，以及该政府的国家安全优先事项。（来源：彭博社）",
       "relevance": true,
       "ai_category": "大国博弈",
@@ -768,7 +768,7 @@
       "fetched_at": "2026-12-06T04:00:28.384394",
       "status": "translated",
       "score": 8.0,
-      "category": "must-read",
+      "category": "AI前沿",
       "ai_summary": "IBM前CEO萨姆·帕尔米萨诺和Class V Group的莉丝·拜尔探讨了英伟达公司治理中存在的问题、董事会为何本应制定继任计划，以及这一事件对Anthropic和OpenAI等人工智能公司意味着什么。（来源：彭博）",
       "relevance": true,
       "ai_category": "产业趋势",
@@ -803,7 +803,7 @@
       "fetched_at": "2026-12-06T04:00:04.641356",
       "status": "original",
       "score": 6.0,
-      "category": "must-read",
+      "category": "AI前沿",
       "ai_summary": "36氪获悉，中信建投证券研报指出，量子科技企业投融资爆发，重点关注窄线宽激光器、稀释制冷机、低温同轴线缆等环节。当前一级的量子计算公司融资活跃，据不完全统计，2025年中国量子科技领域融资约30亿元，2026年上半年融资额已经超过140亿元，很多公司在A轮就能融到数亿元，整机厂融到钱后加大向上游采购，因此建议优先关注窄线宽激光器、稀释制冷机、低温同轴线缆等核心零部件环节。",
       "relevance": true,
       "ai_category": "产业趋势",
@@ -1789,7 +1789,7 @@
       "fetched_at": "2026-12-06T15:43:14.577277",
       "status": "original",
       "score": 8.0,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "AI前沿",
       "importance": 4,
@@ -1822,9 +1822,11 @@
         0
       ],
       "fetched_at": "2026-12-06T16:21:49.914797",
-      "status": "new",
+      "status": "translated",
       "score": 2.0,
-      "category": "国际"
+      "category": "其他要闻",
+      "ai_summary": "瑞恩·科尼厄斯和查尔斯·里德利于2018年服满原定的10年刑期，但阿联酋当局延长了对他们的拘留期限",
+      "summary_source": "cloud"
     },
     {
       "id": "85af2699-4089-46ac-ad65-bce99747975a",
@@ -1850,7 +1852,7 @@
       "fetched_at": "2026-12-06T15:46:53.444263",
       "status": "local_summary",
       "score": 3.0,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "must-read",
       "importance": 2,
@@ -1868,7 +1870,7 @@
       "source": "36氪",
       "url": "https://36kr.com/newsflashes/4100347101381641?f=rss",
       "summary": "11月30日至12月3日，科创板ETF合计净流入123.36亿元。其中，科创50ETF、科创100ETF分别净流入50.99亿元、11.83亿元，两者合计占科创板ETF本周净流入总额的一半以上。科创半导体材料设备ETF净流入58.16亿元，占比近五成。（证券时报）",
-      "title_cn": "科创板ETF近期净流入超120亿元",
+      "title_cn": null,
       "summary_cn": "11月30日至12月3日，科创板ETF合计净流入123.36亿元。其中，科创50ETF、科创100ETF分别净流入50.99亿元、11.83亿元，两者合计占科创板ETF本周净流入总额的一半以上。科创半导体材料设备ETF净流入58.16亿元，占比近五成。（证券时报）",
       "published": "2026-12-06 15:00:09  +0800",
       "published_at": "2026-12-06T07:00:09",
@@ -1884,9 +1886,10 @@
         0
       ],
       "fetched_at": "2026-12-06T16:15:46.337270",
-      "status": "new",
+      "status": "original",
       "score": 0.0,
-      "category": "科技"
+      "category": "其他要闻",
+      "ai_summary": "11月30日至12月3日，科创板ETF合计净流入123.36亿元。其中，科创50ETF、科创100ETF分别净流入50.99亿元、11.83亿元，两者合计占科创板ETF本周净流入总额的一半以上。科创半导体材料设备ETF净流入58.16亿元，占比近五成。（证券时报）"
     },
     {
       "id": "b0385fc1-c752-43fb-84cc-c6b4f9a1a020",
@@ -1912,7 +1915,7 @@
       "fetched_at": "2026-12-06T15:33:00.102276",
       "status": "original",
       "score": 3.0,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "AI前沿",
       "importance": 3,
@@ -1947,7 +1950,7 @@
       "fetched_at": "2026-12-06T14:49:26.837586",
       "status": "local_summary",
       "score": 3.0,
-      "category": "投资参考",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "大国博弈",
       "importance": 3,
@@ -1983,7 +1986,7 @@
       "fetched_at": "2026-12-06T14:58:43.436398",
       "status": "original",
       "score": 4.0,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "产业趋势",
       "importance": 4,
@@ -2018,7 +2021,7 @@
       "fetched_at": "2026-12-06T15:46:53.444263",
       "status": "local_summary",
       "score": 3.0,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "大国博弈",
       "importance": 3,
@@ -2036,7 +2039,7 @@
       "source": "36氪",
       "url": "https://36kr.com/newsflashes/4100342912648451?f=rss",
       "summary": "近日，德国经济研究所预测称，德国预算赤字在2027年将首次超过2000亿欧元，达到2170亿欧元，比今年高出270亿欧元，占德国国内生产总值的比重约为4.5%。与此同时，德国商业投资的下降趋势仍在继续，目前的投资额仍低于2019年的水平。德国经济研究所还警告称，高企的能源价格正在抑制德国经济增长，预计德国2027年的经济增长率仅为1%，比今年下降0.2个百分点。（央视新闻）",
-      "title_cn": "德国经济研究所：2027年德预算赤字将超千亿欧元",
+      "title_cn": null,
       "summary_cn": "近日，德国经济研究所预测称，德国预算赤字在2027年将首次超过2000亿欧元，达到2170亿欧元，比今年高出270亿欧元，占德国国内生产总值的比重约为4.5%。与此同时，德国商业投资的下降趋势仍在继续，目前的投资额仍低于2019年的水平。德国经济研究所还警告称，高企的能源价格正在抑制德国经济增长，预计德国2027年的经济增长率仅为1%，比今年下降0.2个百分点。（央视新闻）",
       "published": "2026-12-06 14:26:53  +0800",
       "published_at": "2026-12-06T06:26:53",
@@ -2052,9 +2055,10 @@
         0
       ],
       "fetched_at": "2026-12-06T16:15:46.337270",
-      "status": "new",
+      "status": "original",
       "score": 2.0,
-      "category": "科技"
+      "category": "其他要闻",
+      "ai_summary": "近日，德国经济研究所预测称，德国预算赤字在2027年将首次超过2000亿欧元，达到2170亿欧元，比今年高出270亿欧元，占德国国内生产总值的比重约为4.5%。与此同时，德国商业投资的下降趋势仍在继续，目前的投资额仍低于2019年的水平。德国经济研究所还警告称，高企的能源价格正在抑制德国经济增长，预计德国2027年的经济增长率仅为1%，比今年下降0.2个百分点。（央视新闻）"
     },
     {
       "id": "9eb3dd98-f5f7-4fe0-846e-be3b3bfbc581",
@@ -2080,7 +2084,7 @@
       "fetched_at": "2026-12-06T14:58:43.436398",
       "status": "original",
       "score": 6.0,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "投资参考",
       "importance": 4,
@@ -2097,7 +2101,7 @@
       "source": "36氪",
       "url": "https://36kr.com/newsflashes/4100359782532105?f=rss",
       "summary": "今日举办的MiniMax伙伴日活动上，MiniMax公布了其开源视频模型H3的最新生态成绩单。数据显示，H3开放权重仅4个月，累计下载量已强势突破2.05亿次，成为当前最活跃的开源视频生态。据MiniMax创始人、CEO闫俊杰介绍，H3在过去两个月内下载量呈爆发式增长。近30天内，该模型平均下载速度高达约26次/秒。在生态建设方面，H3已衍生出1893个衍生仓库，并被全球超过100家高校和实验室采纳，作为底层基础进行前沿科研与运营创新。（新浪科技）",
-      "title_cn": "MiniMax创始人闫俊杰：H3开源四个月下载量破2亿，近30天约26次/秒",
+      "title_cn": null,
       "summary_cn": "今日举办的MiniMax伙伴日活动上，MiniMax公布了其开源视频模型H3的最新生态成绩单。数据显示，H3开放权重仅4个月，累计下载量已强势突破2.05亿次，成为当前最活跃的开源视频生态。据MiniMax创始人、CEO闫俊杰介绍，H3在过去两个月内下载量呈爆发式增长。近30天内，该模型平均下载速度高达约26次/秒。在生态建设方面，H3已衍生出1893个衍生仓库，并被全球超过100家高校和实验室采纳，作为底层基础进行前沿科研与运营创新。（新浪科技）",
       "published": "2026-12-06 14:21:40  +0800",
       "published_at": "2026-12-06T06:21:40",
@@ -2113,9 +2117,10 @@
         0
       ],
       "fetched_at": "2026-12-06T16:21:13.203037",
-      "status": "new",
+      "status": "original",
       "score": 0.0,
-      "category": "科技"
+      "category": "其他要闻",
+      "ai_summary": "今日举办的MiniMax伙伴日活动上，MiniMax公布了其开源视频模型H3的最新生态成绩单。数据显示，H3开放权重仅4个月，累计下载量已强势突破2.05亿次，成为当前最活跃的开源视频生态。据MiniMax创始人、CEO闫俊杰介绍，H3在过去两个月内下载量呈爆发式增长。近30天内，该模型平均下载速度高达约26次/秒。在生态建设方面，H3已衍生出1893个衍生仓库，并被全球超过100家高校和实验室采纳，作为底层基础进行前沿科研与运营创新。（新浪科技）"
     },
     {
       "id": "6dd6144d-7d77-4cd2-ad21-d30fada44f7d",
@@ -2141,7 +2146,7 @@
       "fetched_at": "2026-12-06T14:46:08.102841",
       "status": "local_summary",
       "score": 3.0,
-      "category": "投资参考",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "大国博弈",
       "importance": 3,
@@ -2159,7 +2164,7 @@
       "source": "36氪",
       "url": "https://36kr.com/newsflashes/4100262502466561?f=rss",
       "summary": "第十六届中国航展明天（7日）将在广东珠海开幕，一批航空航天前沿创新成果将集中迎来首秀。近50个国家和地区的超1100家企业参展，参展装备超过3000件。（央视新闻）",
-      "title_cn": "珠海航展明天开幕，近50个国家和地区超3000件装备参展",
+      "title_cn": null,
       "summary_cn": "第十六届中国航展明天（7日）将在广东珠海开幕，一批航空航天前沿创新成果将集中迎来首秀。近50个国家和地区的超1100家企业参展，参展装备超过3000件。（央视新闻）",
       "published": "2026-12-06 13:21:04  +0800",
       "published_at": "2026-12-06T05:21:04",
@@ -2175,9 +2180,10 @@
         0
       ],
       "fetched_at": "2026-12-06T16:15:46.337270",
-      "status": "new",
+      "status": "original",
       "score": 2.0,
-      "category": "科技"
+      "category": "其他要闻",
+      "ai_summary": "第十六届中国航展明天（7日）将在广东珠海开幕，一批航空航天前沿创新成果将集中迎来首秀。近50个国家和地区的超1100家企业参展，参展装备超过3000件。（央视新闻）"
     },
     {
       "id": "b8f5d76e-cd16-4712-be5b-e1774745fb28",
@@ -2203,7 +2209,7 @@
       "fetched_at": "2026-12-06T14:44:28.970262",
       "status": "local_summary",
       "score": 6.0,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "产业趋势",
       "importance": 3,
@@ -2221,7 +2227,7 @@
       "source": "Financial Times",
       "url": "https://www.ft.com/content/b14e945f-e862-4751-a485-6bd7e7355a81?syn-25a6b1a6=1",
       "summary": "The death of the Sage of Omaha echoes the death of a kind of US-centric capitalism",
-      "title_cn": "巴菲特能在“后美国世界”中如鱼得水吗？",
+      "title_cn": "巴菲特能否在一个“后美国”世界中取得成功？",
       "summary_cn": "奥马哈智者的离世，也映照着一种以美国为中心的资本主义形态的消亡。",
       "published": "Sun, 06 Dec 2026 05:01:47 GMT",
       "published_at": "2026-12-06T05:01:47",
@@ -2237,9 +2243,11 @@
         0
       ],
       "fetched_at": "2026-12-06T16:16:19.394382",
-      "status": "new",
+      "status": "translated",
       "score": 2.0,
-      "category": "财经"
+      "category": "其他要闻",
+      "ai_summary": "“奥马哈先知”的离世，预示着一种以美国为中心的资本主义的消亡。",
+      "summary_source": "cloud"
     },
     {
       "id": "7f39f9ce-5adc-47b8-b584-c608ac1fd7b6",
@@ -2247,7 +2255,7 @@
       "source": "36氪",
       "url": "https://36kr.com/newsflashes/4100245050983689?f=rss",
       "summary": "韩国贸易协会周日表示，在半导体等科技产品海外出货强劲的带动下，韩国出口有望保持增长势头，明年出口额将达到1.4万亿美元。韩国贸易协会在最新报告中预测，2027年韩国出口同比增长18.6%至1.4万亿美元，进口同比增长5.7%至8300亿美元，贸易顺差5700亿美元。（新浪财经）",
-      "title_cn": "韩国贸易协会预测：2027年韩国出口规模将达1.4万亿美元",
+      "title_cn": null,
       "summary_cn": "韩国贸易协会周日表示，在半导体等科技产品海外出货强劲的带动下，韩国出口有望保持增长势头，明年出口额将达到1.4万亿美元。韩国贸易协会在最新报告中预测，2027年韩国出口同比增长18.6%至1.4万亿美元，进口同比增长5.7%至8300亿美元，贸易顺差5700亿美元。（新浪财经）",
       "published": "2026-12-06 13:00:20  +0800",
       "published_at": "2026-12-06T05:00:20",
@@ -2263,9 +2271,10 @@
         0
       ],
       "fetched_at": "2026-12-06T16:15:46.337270",
-      "status": "new",
+      "status": "original",
       "score": 2.0,
-      "category": "科技"
+      "category": "其他要闻",
+      "ai_summary": "韩国贸易协会周日表示，在半导体等科技产品海外出货强劲的带动下，韩国出口有望保持增长势头，明年出口额将达到1.4万亿美元。韩国贸易协会在最新报告中预测，2027年韩国出口同比增长18.6%至1.4万亿美元，进口同比增长5.7%至8300亿美元，贸易顺差5700亿美元。（新浪财经）"
     },
     {
       "id": "6adc38a0-ed04-403e-a9ab-664c12a710ad",
@@ -2291,7 +2300,7 @@
       "fetched_at": "2026-12-06T14:59:15.182382",
       "status": "translated",
       "score": 4.0,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "大国博弈",
       "importance": 4,
@@ -2327,7 +2336,7 @@
       "fetched_at": "2026-12-06T14:45:23.584945",
       "status": "translated",
       "score": 0.0,
-      "category": "投资参考",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "产业趋势",
       "importance": 4,
@@ -2363,7 +2372,7 @@
       "fetched_at": "2026-12-06T14:44:06.005192",
       "status": "original",
       "score": 8.0,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "产业趋势",
       "importance": 4,
@@ -2398,7 +2407,7 @@
       "fetched_at": "2026-12-06T15:02:18.174923",
       "status": "local_summary",
       "score": 4.0,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "大国博弈",
       "importance": 3,
@@ -2434,7 +2443,7 @@
       "fetched_at": "2026-12-06T15:43:48.707987",
       "status": "local_summary",
       "score": 3.0,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "must-read",
       "importance": 2,
@@ -2455,7 +2464,7 @@
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
       "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
-      "title_cn": "BBC采访目击沃特胡德堡行刑队枪决的记者",
+      "title_cn": "BBC采访目击胡德堡枪决现场的记者",
       "summary_cn": "17年前，尼达尔·哈桑在得克萨斯州福特胡德陆军基地杀害了13名未携带武器的人员，如今已被美国军方行刑队枪决。",
       "published": "Sun, 06 Dec 2026 02:39:16 GMT",
       "published_at": "2026-12-06T02:39:16",
@@ -2471,9 +2480,11 @@
         0
       ],
       "fetched_at": "2026-12-06T16:21:49.914797",
-      "status": "new",
+      "status": "translated",
       "score": 2.0,
-      "category": "国际"
+      "category": "其他要闻",
+      "ai_summary": "尼达尔·哈桑已被美国军事行刑队枪决。17年前，他在得克萨斯州福特霍德陆军基地杀害了13名非武装人员。",
+      "summary_source": "cloud"
     },
     {
       "id": "05c03cdc-0854-4dff-8036-b74d149f8413",
@@ -2481,7 +2492,7 @@
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/ck987pe8y623o?at_medium=RSS&at_campaign=rss",
       "summary": "The government says oracy should be the foundation of every lesson in English schools.",
-      "title_cn": "屏幕时代提升儿童口语表达能力的攻坚战",
+      "title_cn": "屏幕时代提升儿童口语能力之战",
       "summary_cn": "政府表示，口语能力应成为英国学校每堂课的基础。",
       "published": "Sun, 06 Dec 2026 01:28:11 GMT",
       "published_at": "2026-12-06T01:28:11",
@@ -2497,9 +2508,11 @@
         0
       ],
       "fetched_at": "2026-12-06T16:21:49.914797",
-      "status": "new",
+      "status": "translated",
       "score": 2.0,
-      "category": "国际"
+      "category": "其他要闻",
+      "ai_summary": "政府表示，口语能力应成为英格兰学校每门课程的基础。",
+      "summary_source": "cloud"
     },
     {
       "id": "a1d76f22-1cf8-4631-b950-960bd8384c9f",
@@ -2525,7 +2538,7 @@
       "fetched_at": "2026-12-06T15:43:48.707987",
       "status": "local_summary",
       "score": 3.0,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "must-read",
       "importance": 3,
@@ -2543,7 +2556,7 @@
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
       "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
-      "title_cn": "黄仁勋在参议院受到的严厉盘问，可能只是大型科技公司即将面临之事的一个预演。",
+      "title_cn": "黄仁勋在参议院的严厉质询，可能只是大型科技公司未来遭遇的先声。",
       "summary_cn": "科技巨头与特朗普阵营的共和党人结盟。很快，民主党将控制国会——企业高管们正在重新思考",
       "published": "Sun, 06 Dec 2026 01:04:36 GMT",
       "published_at": "2026-12-06T01:04:36",
@@ -2559,9 +2572,11 @@
         0
       ],
       "fetched_at": "2026-12-06T16:21:49.914797",
-      "status": "new",
+      "status": "translated",
       "score": 2.0,
-      "category": "国际"
+      "category": "其他要闻",
+      "ai_summary": "科技巨头与特朗普的共和党人结盟。很快，民主党将控制国会——企业高管们正在重新思考。",
+      "summary_source": "cloud"
     },
     {
       "id": "dcd98485-d2d5-4ea0-aa0b-3bd130aa7fb5",
@@ -2587,7 +2602,7 @@
       "fetched_at": "2026-12-06T14:46:08.102841",
       "status": "local_summary",
       "score": 1.0,
-      "category": "投资参考",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "must-read",
       "importance": 3,
@@ -2605,7 +2620,7 @@
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss",
       "summary": "The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022.",
-      "title_cn": "这位迪士尼童星将欧洲歌唱大赛的失利变成了流行乐坛的成功",
+      "title_cn": "将欧洲歌唱大赛的失利转化为流行乐成功的迪士尼明星",
       "summary_cn": "自2022年因病险些退出少年欧洲歌唱大赛以来，这位歌手的事业一路飙升。",
       "published": "Sun, 06 Dec 2026 00:19:34 GMT",
       "published_at": "2026-12-06T00:19:34",
@@ -2621,9 +2636,11 @@
         0
       ],
       "fetched_at": "2026-12-06T16:21:49.914797",
-      "status": "new",
+      "status": "translated",
       "score": 2.0,
-      "category": "国际"
+      "category": "其他要闻",
+      "ai_summary": "自2022年因病差点退出少年欧洲歌唱大赛以来，这位歌手的事业一路飙升。",
+      "summary_source": "cloud"
     },
     {
       "id": "36110450-e86d-4589-a61a-e5f96938de4b",
@@ -2649,7 +2666,7 @@
       "fetched_at": "2026-12-06T15:33:03.861078",
       "status": "translated",
       "score": 4.0,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "大国博弈",
       "importance": 4,
@@ -2667,7 +2684,7 @@
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
       "summary": "Pointed offers a strategic twist to the news quiz format, testing not just players’ knowledge of the news but also their confidence in their answers. Join Bloomberg’s Lisa Mateo, Christina Ruffini and Tim Stenovec as they play and check out the quiz for yourself at Bloomberg.com (Source: Bloomberg)",
-      "title_cn": "一针见血！彭博社为冒险者打造的每周新闻问答",
+      "title_cn": "尖锐！《彭博》每周新闻风险测试题",
       "summary_cn": "《Pointed》为新闻问答节目增添了策略性 twist，考验的不仅是选手对新闻的掌握程度，还有他们对自己答案的信心。加入彭博电视台的丽莎·马特奥、克里斯蒂娜·鲁菲尼和蒂姆·斯捷诺韦克，一起来体验问答节目吧。立即访问 Bloomberg.com 参与并亲自检验你的知识。（来源：彭博电视台）",
       "published": "Sat, 05 Dec 2026 16:26:55 GMT",
       "published_at": "2026-12-05T16:26:55",
@@ -2683,9 +2700,11 @@
         0
       ],
       "fetched_at": "2026-12-06T16:16:10.179398",
-      "status": "new",
+      "status": "translated",
       "score": 2.0,
-      "category": "财经"
+      "category": "其他要闻",
+      "ai_summary": "《Pointed》为新闻问答节目增添了一层策略性考验，不仅测试选手的新闻知识，还考验他们对自己答案的信心。彭博社的丽莎·马特奥、克里斯蒂娜·鲁菲尼和蒂姆·斯泰诺韦克将亲自参与答题，你也可以前往 Bloomberg.com 体验并查看该问答节目。（来源：彭博社）",
+      "summary_source": "cloud"
     },
     {
       "id": "13c0e207-9b10-4a1f-8538-394b057a4f80",
@@ -2711,7 +2730,7 @@
       "fetched_at": "2026-12-06T15:33:03.861078",
       "status": "translated",
       "score": 4.0,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "大国博弈",
       "importance": 4,
@@ -2747,7 +2766,7 @@
       "fetched_at": "2026-12-06T04:00:28.384394",
       "status": "translated",
       "score": 2.0,
-      "category": "投资参考",
+      "category": "其他要闻",
       "ai_summary": "塞塔·基雷米吉安是美國銀行全球市場部美國南部區主管。她在迈阿密举行的“新声音”活动中接受了彭博社记者丽莎·亚布罗莫维茨的采访，谈论了财富向佛罗里达州南部的迁移，以及随着该地区成长为金融中心，这种增长在未来几年里可能持续下去。（来源：彭博社）",
       "relevance": true,
       "ai_category": "产业趋势",
@@ -2782,7 +2801,7 @@
       "fetched_at": "2026-12-06T15:33:03.861078",
       "status": "local_summary",
       "score": 3.8,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "产业趋势",
       "importance": 3,
@@ -2818,7 +2837,7 @@
       "fetched_at": "2026-12-06T15:33:03.861078",
       "status": "translated",
       "score": 5.699999999999999,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "大国博弈",
       "importance": 4,
@@ -2854,7 +2873,7 @@
       "fetched_at": "2026-12-06T04:03:30.834544",
       "status": "translated",
       "score": 1.0,
-      "category": "投资参考",
+      "category": "其他要闻",
       "ai_summary": "在罗斯班克油田的开发决定被推迟后，一些人开始怀疑伯纳姆是否有意愿处理棘手的问题，劳拉·昆斯伯格报道。",
       "relevance": true,
       "ai_category": "大国博弈",
@@ -2871,7 +2890,7 @@
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
       "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reportsTwenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported.“A heavy duty semi-trailer truck caught fire, trapping vehicles and people” in the Jikeng tunnel on the Shenyang-Haikou expressway in the eastern province of Fujian at about 11.50pm on Friday, the state broadcaster CCTV reported on Saturday. Continue reading...",
-      "title_cn": "中国一辆卡车在高速公路隧道内起火，26人死亡",
+      "title_cn": "中国高速公路隧道内一辆卡车起火，26人遇难",
       "summary_cn": "据国家媒体报道，中国福建省一辆卡车起火并引燃货物，隧道内多人被困。高速公路隧道内一辆重型半挂卡车起火，数十辆车及人员被困其中。\n\n国家电视台央视周六报道称，周五晚上11时50分左右，福建省沈海高速鸡坑隧道内，一辆重型半挂卡车起火，车辆和人员被困。继续阅读……",
       "published": "Sat, 05 Dec 2026 13:01:34 GMT",
       "published_at": "2026-12-05T13:01:34",
@@ -2887,9 +2906,11 @@
         0
       ],
       "fetched_at": "2026-12-06T16:17:45.185696",
-      "status": "new",
+      "status": "translated",
       "score": 2.8499999999999996,
-      "category": "国际"
+      "category": "其他要闻",
+      "ai_summary": "据官方媒体报道，福建省一辆卡车轮胎起火并引燃货物，导致隧道内人员受困，26人死亡。\n\n央视周六报道，11时50分左右，一辆重型半挂卡车在福建省境内的沈海高速鸡坑隧道起火，车辆和人员被困其中。",
+      "summary_source": "cloud"
     },
     {
       "id": "0ff62c70-6ede-436e-ae96-6e7b4f0367c6",
@@ -2897,7 +2918,7 @@
       "source": "Wired",
       "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
       "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
-      "title_cn": "含糊不清的帖子正在助长人工智能相关的加密恐慌",
+      "title_cn": "含糊其辞的发帖正在加剧人工智能相关的加密恐慌",
       "summary_cn": "在一周混乱的言论、误导性的猜测以及科技界重要人物毫无帮助的沉默之后，如果你因为“加密技术已被攻破”的传言而惊慌失措，也是可以理解的（但它并没有被攻破）。",
       "published": "Sat, 05 Dec 2026 13:00:00 +0000",
       "published_at": "2026-12-05T13:00:00",
@@ -2913,9 +2934,11 @@
         0
       ],
       "fetched_at": "2026-12-06T16:17:59.142288",
-      "status": "new",
+      "status": "translated",
       "score": 2.8499999999999996,
-      "category": "AI"
+      "category": "其他要闻",
+      "ai_summary": "科技界重要人物一周以来的混乱言论、误导性猜测和毫无帮助的沉默，确实会让人因为“加密技术已被攻破”的传言而惊慌失措（事实并非如此）。",
+      "summary_source": "cloud"
     },
     {
       "id": "5233c6ed-1702-425a-84ae-259d2bc151e5",
@@ -2941,7 +2964,7 @@
       "fetched_at": "2026-12-06T14:58:43.436398",
       "status": "original",
       "score": 3.8,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "产业趋势",
       "importance": 3,
@@ -2976,7 +2999,7 @@
       "fetched_at": "2026-12-06T15:33:03.861078",
       "status": "local_summary",
       "score": 3.8,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "大国博弈",
       "importance": 3,
@@ -3012,7 +3035,7 @@
       "fetched_at": "2026-12-06T14:59:15.182382",
       "status": "translated",
       "score": 5.699999999999999,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "AI前沿",
       "importance": 4,
@@ -3030,7 +3053,7 @@
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
       "summary": "Steven Mylrea and his dog buzzed Havana in an ultralight seaplane on Friday, before returning to Florida airportA Canadian man and his dog buzzed Havana in an ultralight seaplane on Friday, scattering pamphlets calling for the overthrow of Cuba’s communist government, and dropping strips of beef jerky.The action angered the Cuban government, with President Miguel Diaz Canel calling it “a clear counter-revolutionary provocation that is part of an escalating pattern of aggression”. At least one Cuban military jet was seen streaking above the city in an effort to chase Mylrea off. Continue reading...",
-      "title_cn": "加拿大飞行员在哈瓦那上空投撒“自由”传单，惹怒古巴",
+      "title_cn": "加拿大飞行员向哈瓦那上空投撒“自由”传单，激怒古巴",
       "summary_cn": "史蒂文·米尔雷和他的狗周五驾驶超轻型水上飞机在哈瓦那低空飞行，随后返回佛罗里达州机场。一名加拿大男子和他的狗周五驾驶超轻型水上飞机在哈瓦那低空飞行，散发了呼吁推翻古巴 communist 政府的传单，并投下了牛肉干条。\n\n这一行动激怒了古巴政府，总统米格尔·迪亚斯-卡内尔称其“是一次明确的反革命挑衅，也是不断升级的侵略模式的一部分”。据看到，至少有一架古巴军用飞机从城市上空疾驰而过，试图驱离米尔雷。继续阅读……",
       "published": "Sat, 05 Dec 2026 06:33:58 GMT",
       "published_at": "2026-12-05T06:33:58",
@@ -3046,9 +3069,11 @@
         0
       ],
       "fetched_at": "2026-12-06T16:17:45.185696",
-      "status": "new",
+      "status": "translated",
       "score": 2.8499999999999996,
-      "category": "国际"
+      "category": "其他要闻",
+      "ai_summary": "史蒂文·米尔雷和他的狗于周五驾驶超轻型水上飞机飞越哈瓦那，随后返回佛罗里达机场。这名加拿大男子和他的狗周五驾驶超轻型水上飞机飞越哈瓦那，散发呼吁推翻古巴共产党政府的传单，并投下牛肉干条。\n\n这一行动激怒了古巴政府，总统米格尔·迪亚斯-卡内尔称其“是明确反革命挑衅的一部分，并且是不断升级的侵略行为模式的一部分”。据观察，至少有一架古巴军用飞机从城市上空疾驰而过，试图驱离米尔雷。继续阅读……",
+      "summary_source": "cloud"
     },
     {
       "id": "d1efc84c-5f2b-486d-85a4-128c8ef1ec72",
@@ -3074,7 +3099,7 @@
       "fetched_at": "2026-12-06T14:59:06.781671",
       "status": "original",
       "score": 5.699999999999999,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "AI前沿",
       "importance": 3,
@@ -3091,7 +3116,7 @@
       "source": "爱范儿",
       "url": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
       "summary": "年轻人的 AI 困境#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "title_cn": "用了 AI 之后，我变得不幸福了",
+      "title_cn": null,
       "summary_cn": "年轻人的 AI 困境#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "published": "Sat, 05 Dec 2026 02:03:35 +0000",
       "published_at": "2026-12-05T02:03:35",
@@ -3107,9 +3132,10 @@
         0
       ],
       "fetched_at": "2026-12-06T16:16:07.249996",
-      "status": "new",
+      "status": "original",
       "score": 2.8499999999999996,
-      "category": "科技"
+      "category": "其他要闻",
+      "ai_summary": "年轻人的 AI 困境#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
     },
     {
       "id": "849cd273-77a1-4042-9bbe-bee57ee5683e",
@@ -3135,7 +3161,7 @@
       "fetched_at": "2026-12-06T15:02:18.174923",
       "status": "local_summary",
       "score": 3.8,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "产业趋势",
       "importance": 3,
@@ -3172,7 +3198,7 @@
       "fetched_at": "2026-12-06T04:06:54.717644",
       "status": "translated",
       "score": 1.9,
-      "category": "投资参考",
+      "category": "其他要闻",
       "ai_summary": "马克龙总统称，将在19世纪巴黎游乐园展出后归还四男两女的遗骸是一项“真相之举”。法国已归还在19世纪巴黎一处“人类动物园”中被展出并死亡的六具原住民遗骸。埃马纽埃尔·马克龙将这一举动称为直面“法国历史上阴暗的一章”。这四男两女的遗骸在法国保存了134年后，于巴黎人类博物馆举行的仪式上正式移交。总统称，此次移交是一项旨在承认“所犯罪行”的“真相之举”。本次报道由法新社和美联社共同参与。继续阅读……",
       "relevance": true,
       "ai_category": "大国博弈",
@@ -3195,10 +3221,12 @@
       "published_at": "2026-12-06T16:21:22",
       "published_parsed": null,
       "fetched_at": "2026-12-06T16:21:22.286401",
-      "status": "new",
+      "status": "local_fallback",
       "date_inferred": true,
       "score": 0,
-      "category": "财经"
+      "category": "其他要闻",
+      "ai_summary": "为进一步保护企业合法权益，某地市场监管部门将于近期开通“涉企侵权投诉举报专区”，专门受理企业对侵权行为的投诉与举报。该专区将提供在线提交、进度查询及结果反馈等功能，提升投诉处理效率。企业可通过官方网站或相关平台访问该专区，具体开通时间及操作指南将另行公告。",
+      "summary_source": "local_fallback"
     },
     {
       "id": "c883e064-7ed3-4385-b706-6791fe4cd4e5",
@@ -3212,10 +3240,12 @@
       "published_at": "2026-12-06T16:21:22",
       "published_parsed": null,
       "fetched_at": "2026-12-06T16:21:22.291859",
-      "status": "new",
+      "status": "local_fallback",
       "date_inferred": true,
       "score": 0,
-      "category": "财经"
+      "category": "其他要闻",
+      "ai_summary": "普洛斯算力中心近日引入浙江国资战略股东，标志着该数据中心在资本与资源方面的进一步深化合作。此次引入旨在提升算力中心的运营效率与市场竞争力，同时推动区域数字经济的发展。浙江国资的加入将为普洛斯算力中心带来更广泛的产业资源与政策支持，助力其在云计算和人工智能等领域实现更快速的发展。",
+      "summary_source": "local_fallback"
     },
     {
       "id": "914ebc0d-c148-4cb3-b56d-becb587c5361",
@@ -3229,10 +3259,12 @@
       "published_at": "2026-12-06T16:21:22",
       "published_parsed": null,
       "fetched_at": "2026-12-06T16:21:22.287774",
-      "status": "new",
+      "status": "local_fallback",
       "date_inferred": true,
       "score": 0,
-      "category": "财经"
+      "category": "其他要闻",
+      "ai_summary": "第一财经网络举报受理和处置规则近日正式发布，明确举报渠道、处理流程及反馈机制。该规则旨在规范网络举报管理，提升信息真实性与处理效率。根据规定，用户可通过官网或指定平台提交举报内容，平台将在规定时间内进行核查并反馈结果。同时，规则强调举报人信息保密，防止恶意举报。此次规则的实施将有助于维护网络环境的清朗，保障用户合法权益。",
+      "summary_source": "local_fallback"
     },
     {
       "id": "698bebc7-d05c-4ae9-bd9c-ed159c88bb2a",
@@ -3246,10 +3278,12 @@
       "published_at": "2026-12-06T16:21:22",
       "published_parsed": null,
       "fetched_at": "2026-12-06T16:21:22.269974",
-      "status": "new",
+      "status": "local_fallback",
       "date_inferred": true,
       "score": 0,
-      "category": "财经"
+      "category": "其他要闻",
+      "ai_summary": "城区初中在校生五年内增长超过三成，全国高中预计在2029年迎来入学高峰。数据显示，随着人口持续增长和教育资源配置变化，初中阶段学生人数显著上升，预计未来高中阶段将面临更大招生压力。这一趋势反映出我国基础教育体系正经历结构性调整，为教育部门制定相关政策提供重要参考。",
+      "summary_source": "local_fallback"
     },
     {
       "id": "fd6cddd9-c85d-46dd-972f-bca80788bbb5",
@@ -3266,7 +3300,7 @@
       "status": "local_fallback",
       "date_inferred": true,
       "score": 3,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "产业趋势",
       "importance": 4,
@@ -3293,7 +3327,7 @@
       "status": "local_summary",
       "date_inferred": true,
       "score": 3,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "产业趋势",
       "importance": 3,
@@ -3320,7 +3354,7 @@
       "status": "local_summary",
       "date_inferred": true,
       "score": 3,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "产业趋势",
       "importance": 3,
@@ -3347,7 +3381,7 @@
       "status": "local_fallback",
       "date_inferred": true,
       "score": 3,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "产业趋势",
       "importance": 4,
@@ -3374,7 +3408,7 @@
       "status": "local_fallback",
       "date_inferred": true,
       "score": 3,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "大国博弈",
       "importance": 4,
@@ -3401,7 +3435,7 @@
       "status": "local_fallback",
       "date_inferred": true,
       "score": 3,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "AI前沿",
       "importance": 4,
@@ -3428,7 +3462,7 @@
       "status": "local_fallback",
       "date_inferred": true,
       "score": 3,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "AI前沿",
       "importance": 4,
@@ -3455,7 +3489,7 @@
       "status": "local_fallback",
       "date_inferred": true,
       "score": 3,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "AI前沿",
       "importance": 4,
@@ -3482,7 +3516,7 @@
       "status": "local_fallback",
       "date_inferred": true,
       "score": 3,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "产业趋势",
       "importance": 4,
@@ -3509,7 +3543,7 @@
       "status": "local_fallback",
       "date_inferred": true,
       "score": 6,
-      "category": "must-read",
+      "category": "其他要闻",
       "relevance": true,
       "ai_category": "产业趋势",
       "importance": 4,
@@ -3535,7 +3569,7 @@
       "fetched_at": "2026-12-06T04:00:12.316028",
       "status": "local_fallback",
       "score": 3,
-      "category": "投资参考",
+      "category": "其他要闻",
       "ai_summary": "美银发布报告指出，当前市场出现了一些与2008年金融危机及日本房地产泡沫破裂前相似的信号，引发投资者关注。报告提到，部分资产价格快速上涨，杠杆使用增加，以及市场情绪过度乐观，可能预示潜在风险。美银提醒市场参与者需警惕这些迹象，避免重蹈历史覆辙。",
       "date_inferred": true,
       "relevance": true,
@@ -3549,6 +3583,51 @@
       "summary_source": "local_fallback"
     }
   ],
+  "meta": {
+    "date": "2026-12-06",
+    "updated_at": "2026-12-06T16:23:54",
+    "created_at": "2026-12-06T14:55:32",
+    "item_count": 113,
+    "last_run_new_items": 10,
+    "last_run_raw_fetched": 246,
+    "last_run_skipped_known": 85,
+    "last_run_skipped_discarded": 126,
+    "dedup_threshold": 0.5,
+    "dedup_removed": 1,
+    "dedup_log": [
+      {
+        "category": "其他要闻",
+        "title": "Surfer dies in shark attack in eastern Australia",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+        "duplicate_of_title": "Surfer in his 20s killed in suspected shark attack on NSW south coast",
+        "duplicate_of_source": "The Guardian",
+        "duplicate_of_id": "85af2699-4089-46ac-ad65-bce99747975a"
+      },
+      {
+        "category": "AI前沿",
+        "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
+        "source": "爱范儿",
+        "url": "https://www.ifanr.com/1698121?utm_source=rss&utm_medium=rss&utm_campaign",
+        "duplicate_of_title": "OpenAI 与 Anthropic 加快彻底改革加密系统的计划",
+        "duplicate_of_source": "Financial Times",
+        "duplicate_of_id": "554ecd60-a289-42aa-b295-1e2c0ded1d15",
+        "note": "2026-12-06 15:42 Layer1 首次桶内去重（similarity=0.531 > 0.50）"
+      }
+    ],
+    "rebucket_enabled": true,
+    "rebucket_at": "2026-12-06T16:23:54",
+    "rebucket_pool_size": 109,
+    "rebucket_counts": {
+      "must-read": 10,
+      "AI前沿": 20,
+      "大国博弈": 3,
+      "产业趋势": 7,
+      "投资参考": 10,
+      "其他要闻": 59,
+      "noise": 4
+    }
+  },
   "noise": [
     {
       "id": "479207fc-5d7b-43a4-9974-2d111aeebe9d",
@@ -3694,50 +3773,5 @@
       ],
       "tagged_at": "2026-12-06T15:13:03"
     }
-  ],
-  "meta": {
-    "date": "2026-12-06",
-    "updated_at": "2026-12-06T16:23:54",
-    "created_at": "2026-12-06T14:55:32",
-    "item_count": 113,
-    "last_run_new_items": 10,
-    "last_run_raw_fetched": 246,
-    "last_run_skipped_known": 85,
-    "last_run_skipped_discarded": 126,
-    "dedup_threshold": 0.5,
-    "dedup_removed": 1,
-    "dedup_log": [
-      {
-        "category": "其他要闻",
-        "title": "Surfer dies in shark attack in eastern Australia",
-        "source": "BBC",
-        "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-        "duplicate_of_title": "Surfer in his 20s killed in suspected shark attack on NSW south coast",
-        "duplicate_of_source": "The Guardian",
-        "duplicate_of_id": "85af2699-4089-46ac-ad65-bce99747975a"
-      },
-      {
-        "category": "AI前沿",
-        "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
-        "source": "爱范儿",
-        "url": "https://www.ifanr.com/1698121?utm_source=rss&utm_medium=rss&utm_campaign",
-        "duplicate_of_title": "OpenAI 与 Anthropic 加快彻底改革加密系统的计划",
-        "duplicate_of_source": "Financial Times",
-        "duplicate_of_id": "554ecd60-a289-42aa-b295-1e2c0ded1d15",
-        "note": "2026-12-06 15:42 Layer1 首次桶内去重（similarity=0.531 > 0.50）"
-      }
-    ],
-    "rebucket_enabled": true,
-    "rebucket_at": "2026-12-06T16:23:54",
-    "rebucket_pool_size": 109,
-    "rebucket_counts": {
-      "must-read": 10,
-      "AI前沿": 20,
-      "大国博弈": 3,
-      "产业趋势": 7,
-      "投资参考": 10,
-      "其他要闻": 59,
-      "noise": 4
-    }
-  }
+  ]
 }
