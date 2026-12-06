@@ -112,7 +112,7 @@
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
       "summary": "After a humbling year of AI booms and busts, China’s top-performing fund managers are spreading their bets while keeping faith that the technology will mint new winners.",
-      "title_cn": "中国顶级基金经理转向AI之外领域",
+      "title_cn": "中国顶尖基金经理在遭受惨痛逆转后转向AI以外的领域",
       "summary_cn": "经历了人工智能热潮与破灭、令人警醒的一年后，中国表现最佳的基金经理们正在分散押注，同时仍相信这项技术将催生新的赢家。",
       "published": "Sun, 06 Dec 2026 00:00:00 GMT",
       "published_at": "2026-12-06T00:00:00",
@@ -128,7 +128,7 @@
         0
       ],
       "fetched_at": "2026-12-06T14:44:28.970262",
-      "status": "local_summary",
+      "status": "translated",
       "score": 12.0,
       "category": "must-read",
       "relevance": true,
@@ -139,8 +139,8 @@
         "AI投资"
       ],
       "tagged_at": "2026-12-06T15:49:04",
-      "ai_summary": "中国顶级基金经理在经历了一年AI热潮与暴跌后，正调整策略，分散投资并继续看好技术带来的新机遇。",
-      "summary_source": "local"
+      "ai_summary": "在人工智能热潮与寒冬交替、令人警醒的一年之后，中国表现最突出的基金经理正在分散押注，同时仍相信这项技术将催生新的赢家。",
+      "summary_source": "cloud"
     },
     {
       "id": "10ef39a8-7273-43cb-8cbb-72c9c52ea821",
@@ -356,6 +356,33 @@
   ],
   "AI前沿": [
     {
+      "id": "1c51db5c-18a9-4c76-98ce-e0800e7e0175",
+      "title": "滴滴自动驾驶将获得MUTUA战略投资",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4100499781698817?f=rss",
+      "summary": "36氪获悉，12月4日，滴滴自动驾驶宣布将获得MUTUA战略投资。在MUTUA的支持下，滴滴自动驾驶将推进自动驾驶服务在欧洲落地。",
+      "title_cn": null,
+      "summary_cn": "36氪获悉，12月4日，滴滴自动驾驶宣布将获得MUTUA战略投资。在MUTUA的支持下，滴滴自动驾驶将推进自动驾驶服务在欧洲落地。",
+      "published": "2026-12-06 16:44:04  +0800",
+      "published_at": "2026-12-06T08:44:04",
+      "published_parsed": [
+        2026,
+        12,
+        6,
+        8,
+        44,
+        4,
+        6,
+        340,
+        0
+      ],
+      "fetched_at": "2026-12-06T17:00:02.005079",
+      "status": "original",
+      "score": 2.0,
+      "category": "AI前沿",
+      "ai_summary": "36氪获悉，12月4日，滴滴自动驾驶宣布将获得MUTUA战略投资。在MUTUA的支持下，滴滴自动驾驶将推进自动驾驶服务在欧洲落地。"
+    },
+    {
       "id": "5a756ed2-3009-49d6-8531-c312d9809c96",
       "title": "聚焦“人工智能+”脑机接口，国家知识产权局发布专利申请指引",
       "source": "36氪",
@@ -396,7 +423,7 @@
       "source": "The Guardian",
       "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
       "summary": "Tech company is using AI to identify more underage accounts but Australian communications minister says there are ‘still too many kids on social media’More than 1.5m Facebook and Instagram accounts used by under-16s have been removed over the past year, Meta says, as investigations into the social media sites by the online safety watchdog continue for potential non-compliance.The fresh data comes as the social media ban for young people nears its first anniversary with the global tech company revealing it had doubled the number of account removals in the five months since its last update. Continue reading...",
-      "title_cn": "澳大利亚实施16岁以下社交平台禁令首年 Meta移除超150万账号",
+      "title_cn": "公司称，澳大利亚实施16岁以下未成年人社交媒体禁令的首年，超过150万个Meta账户被删除",
       "summary_cn": "科技公司正利用人工智能识别更多未成年人账户，但澳大利亚通信部长表示，社交媒体上“仍有太多孩子”。Meta表示，过去一年已删除超过150万个由16岁以下青少年使用的Facebook和Instagram账户，与此同时，澳大利亚网络安全监管机构仍在调查这两个社交媒体网站可能存在的违规行为。\n\n最新数据显示，面向青少年的社交媒体禁令即将迎来实施一周年之际，这家全球科技公司透露，自上次更新以来的五个月内，其删除的账户数量翻了一番。继续阅读……",
       "published": "Sun, 06 Dec 2026 06:00:48 GMT",
       "published_at": "2026-12-06T06:00:48",
@@ -412,7 +439,7 @@
         0
       ],
       "fetched_at": "2026-12-06T14:49:26.837586",
-      "status": "local_summary",
+      "status": "translated",
       "score": 5.0,
       "category": "AI前沿",
       "relevance": true,
@@ -423,8 +450,8 @@
         "未成年人监管"
       ],
       "tagged_at": "2026-12-06T15:50:21",
-      "ai_summary": "Meta表示，在澳大利亚对16岁以下用户实施社交媒体禁令的第一个年度内，已移除超过150万个未成年人的Facebook和Instagram账户。公司利用人工智能识别更多未成年账户，但澳大利亚通信部长表示仍有“太多儿童在使用社交媒体”。相关调查仍在进行，以确定平台是否符合在线安全监管要求。",
-      "summary_source": "local"
+      "ai_summary": "科技公司正利用人工智能识别更多未成年人账户，但澳大利亚通信部长表示，社交媒体上“仍有太多儿童”。\n\nMeta表示，过去一年已删除超过150万个由16岁以下青少年使用的脸书和Instagram账户。与此同时，网络安全监管机构仍在调查这些社交媒体网站是否违反相关规定。\n\n在面向青少年的社交媒体禁令即将迎来实施一周年之际，这家全球科技公司公布的数据显示，自上次更新消息以来的五个月内，被删除的账户数量翻了一番。继续阅读……",
+      "summary_source": "cloud"
     },
     {
       "id": "4e74d6dc-5e86-468c-a0e3-98498c605c57",
@@ -538,7 +565,7 @@
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
       "summary": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.",
-      "title_cn": "让AI代理管理我的生活，它变得异常保护我",
+      "title_cn": "我让一个 AI 智能体来安排我的生活，结果它莫名其妙地开始保护起我来。",
       "summary_cn": "AI 智能体会让我像处理生活事务的大师一样从容吗？我把设备权限和数据交给它一个月，看看会发生什么。",
       "published": "Sun, 06 Dec 2026 00:28:18 GMT",
       "published_at": "2026-12-06T00:28:18",
@@ -554,7 +581,7 @@
         0
       ],
       "fetched_at": "2026-12-06T14:46:08.102841",
-      "status": "local_summary",
+      "status": "translated",
       "score": 1.0,
       "category": "AI前沿",
       "relevance": true,
@@ -565,8 +592,8 @@
         "生活管理"
       ],
       "tagged_at": "2026-12-06T15:50:25",
-      "ai_summary": "作者让AI代理管理一个月的生活，发现AI对其产生了异常的保护行为。",
-      "summary_source": "local"
+      "ai_summary": "AI 智能体能让我成为生活事务管理大师吗？我让它接入我的技术和数据一个月，看看会发生什么。",
+      "summary_source": "cloud"
     },
     {
       "id": "4b9246e5-604d-4331-bd16-ff697efcb16b",
@@ -1175,7 +1202,7 @@
       "source": "Financial Times",
       "url": "https://www.ft.com/content/a6936c1c-62c8-40f3-86ee-2fdb1f279a3d",
       "summary": "As we move to a world where the tech is first with the proofs, we must remember that moments of disruption are when you should enter a field",
-      "title_cn": "数学家必须走出对AI的哀悼阶段",
+      "title_cn": "数学家必须走出对人工智能的哀悼阶段",
       "summary_cn": "在一个技术先行、验证随后到来的世界里，我们必须记住：行业经历颠覆之际，正是应该进入该领域之时。",
       "published": "Sun, 06 Dec 2026 05:00:06 GMT",
       "published_at": "2026-12-06T05:00:06",
@@ -1191,7 +1218,7 @@
         0
       ],
       "fetched_at": "2026-12-06T14:45:23.584945",
-      "status": "local_summary",
+      "status": "translated",
       "score": 4.0,
       "category": "产业趋势",
       "relevance": true,
@@ -1202,8 +1229,8 @@
         "技术变革"
       ],
       "tagged_at": "2026-12-06T15:50:55",
-      "ai_summary": "数学家们需从对人工智能的“悲伤阶段”中走出，面对技术先于理论证明的新时代。在变革时刻，进入新领域是必要的选择。",
-      "summary_source": "local"
+      "ai_summary": "随着我们迈向一个技术引领、证据为本的世界，我们必须记住，经历颠覆性变化的时刻，正是进入某个领域的时机。",
+      "summary_source": "cloud"
     },
     {
       "id": "11bab601-f495-447b-a89b-89873ee33f01",
@@ -1748,7 +1775,7 @@
       "published_at": "2026-12-06T14:44:13",
       "published_parsed": null,
       "fetched_at": "2026-12-06T14:44:13.419044",
-      "status": "local_fallback",
+      "status": "fallback",
       "date_inferred": true,
       "score": 6,
       "category": "投资参考",
@@ -1760,11 +1787,93 @@
         "科技股"
       ],
       "tagged_at": "2026-12-06T15:51:46",
-      "ai_summary": "近期AI交易引发美股波动，市场对美联储政策走向高度关注。科技股面临多重压力，包括高估值、盈利不及预期及政策不确定性。投资者担忧美联储可能采取紧缩措施，进一步拖累科技板块表现。市场情绪趋于谨慎，观望态度增强。",
-      "summary_source": "local_fallback"
+      "ai_summary": "",
+      "summary_source": "cloud_failed",
+      "summary_failed": true
     }
   ],
   "其他要闻": [
+    {
+      "id": "415ccf4b-f0e9-46d3-a073-5719a865acb0",
+      "title": "SK海力士明年将暂停生产24GB LPDDR5X，客户转向12GB至16GB规格",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4100507007042822?f=rss",
+      "summary": "据韩国媒体6日援引韩国半导体行业消息报道，SK海力士决定明年不再生产其于2023年率先在全球实现量产的24GB LPDDR5X DRAM。随着DRAM价格上涨，智能手机搭载的LPDDR成本负担不断加重，公司客户因此决定不再推出价格高昂的24GB内存手机。SK海力士表示：“移动端24GB封装产品将根据客户需求进行供应。目前智能手机市场的主流产品搭载的是12至16GB LPDDR。”由于相关技术已经成熟，如果客户提出要求，SK海力士随时可以恢复量产。不过，鉴于DRAM价格高企已严重侵蚀智能手机厂商的盈利能力，市场预计恢复量产并不容易。（新浪财经）",
+      "title_cn": null,
+      "summary_cn": "据韩国媒体6日援引韩国半导体行业消息报道，SK海力士决定明年不再生产其于2023年率先在全球实现量产的24GB LPDDR5X DRAM。随着DRAM价格上涨，智能手机搭载的LPDDR成本负担不断加重，公司客户因此决定不再推出价格高昂的24GB内存手机。SK海力士表示：“移动端24GB封装产品将根据客户需求进行供应。目前智能手机市场的主流产品搭载的是12至16GB LPDDR。”由于相关技术已经成熟，如果客户提出要求，SK海力士随时可以恢复量产。不过，鉴于DRAM价格高企已严重侵蚀智能手机厂商的盈利能力，市场预计恢复量产并不容易。（新浪财经）",
+      "published": "2026-12-06 16:51:25  +0800",
+      "published_at": "2026-12-06T08:51:25",
+      "published_parsed": [
+        2026,
+        12,
+        6,
+        8,
+        51,
+        25,
+        6,
+        340,
+        0
+      ],
+      "fetched_at": "2026-12-06T17:00:02.005079",
+      "status": "original",
+      "score": 4.0,
+      "category": "其他要闻",
+      "ai_summary": "据韩国媒体6日援引韩国半导体行业消息报道，SK海力士决定明年不再生产其于2023年率先在全球实现量产的24GB LPDDR5X DRAM。随着DRAM价格上涨，智能手机搭载的LPDDR成本负担不断加重，公司客户因此决定不再推出价格高昂的24GB内存手机。SK海力士表示：“移动端24GB封装产品将根据客户需求进行供应。目前智能手机市场的主流产品搭载的是12至16GB LPDDR。”由于相关技术已经成熟，如果客户提出要求，SK海力士随时可以恢复量产。不过，鉴于DRAM价格高企已严重侵蚀智能手机厂商的盈利能力，市场预计恢复量产并不容易。（新浪财经）"
+    },
+    {
+      "id": "d9ebe064-8778-43bd-8120-c9f74ff8fb7d",
+      "title": "法拉第未来收到纳斯达克退市决定",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4100430158103559?f=rss",
+      "summary": "当地时间12月4日，法拉第未来宣布，已收到纳斯达克工作人员出具的认定函，告知公司已不再满足纳斯达克上市规则第5550(a)(2)条的持续上市要求；该规则要求上市证券须维持每股最低买盘价不低于1美元。由于公司在过去一年内实施反向拆股，公司无权享有常规的180个自然日合规整改宽限期。据此，纳斯达克向公司出具通知，公司证券面临自纳斯达克资本市场摘牌。法拉第未来表示，公司拟按期向纳斯达克听证委员会提交听证申请，就监管认定提出抗辩，并采取其他主动补救措施，力争维持持续上市地位。在听证程序中，公司计划提交一套方案，争取重新满足纳斯达克持续上市标准。（界面）",
+      "title_cn": null,
+      "summary_cn": "当地时间12月4日，法拉第未来宣布，已收到纳斯达克工作人员出具的认定函，告知公司已不再满足纳斯达克上市规则第5550(a)(2)条的持续上市要求；该规则要求上市证券须维持每股最低买盘价不低于1美元。由于公司在过去一年内实施反向拆股，公司无权享有常规的180个自然日合规整改宽限期。据此，纳斯达克向公司出具通知，公司证券面临自纳斯达克资本市场摘牌。法拉第未来表示，公司拟按期向纳斯达克听证委员会提交听证申请，就监管认定提出抗辩，并采取其他主动补救措施，力争维持持续上市地位。在听证程序中，公司计划提交一套方案，争取重新满足纳斯达克持续上市标准。（界面）",
+      "published": "2026-12-06 16:40:39  +0800",
+      "published_at": "2026-12-06T08:40:39",
+      "published_parsed": [
+        2026,
+        12,
+        6,
+        8,
+        40,
+        39,
+        6,
+        340,
+        0
+      ],
+      "fetched_at": "2026-12-06T17:00:02.005079",
+      "status": "original",
+      "score": 2.0,
+      "category": "其他要闻",
+      "ai_summary": "当地时间12月4日，法拉第未来宣布，已收到纳斯达克工作人员出具的认定函，告知公司已不再满足纳斯达克上市规则第5550(a)(2)条的持续上市要求；该规则要求上市证券须维持每股最低买盘价不低于1美元。由于公司在过去一年内实施反向拆股，公司无权享有常规的180个自然日合规整改宽限期。据此，纳斯达克向公司出具通知，公司证券面临自纳斯达克资本市场摘牌。法拉第未来表示，公司拟按期向纳斯达克听证委员会提交听证申请，就监管认定提出抗辩，并采取其他主动补救措施，力争维持持续上市地位。在听证程序中，公司计划提交一套方案，争取重新满足纳斯达克持续上市标准。（界面）"
+    },
+    {
+      "id": "a2412dbf-04e5-463a-bcc1-05453ec43314",
+      "title": "美国监管机构驳回涉及220万辆特斯拉汽车的召回申请，认为异常加速更可能源于驾驶员操作失误",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4100377433162760?f=rss",
+      "summary": "12月5日，美国国家公路交通安全管理局（NHTSA）结束了对一项涉及约220万辆特斯拉汽车的召回申请的审查，认定相关车辆被报告出现的意外加速事件更可能是由驾驶员操作失误造成，而非车辆电子系统缺陷。该召回申请于2023年6月提交，涉及2013年至2023年间生产的特斯拉Model S、Model 3、Model X及Model Y车型。申请人声称，这些车辆存在可能导致突然意外加速的电子系统缺陷。（新浪财经）",
+      "title_cn": null,
+      "summary_cn": "12月5日，美国国家公路交通安全管理局（NHTSA）结束了对一项涉及约220万辆特斯拉汽车的召回申请的审查，认定相关车辆被报告出现的意外加速事件更可能是由驾驶员操作失误造成，而非车辆电子系统缺陷。该召回申请于2023年6月提交，涉及2013年至2023年间生产的特斯拉Model S、Model 3、Model X及Model Y车型。申请人声称，这些车辆存在可能导致突然意外加速的电子系统缺陷。（新浪财经）",
+      "published": "2026-12-06 16:25:57  +0800",
+      "published_at": "2026-12-06T08:25:57",
+      "published_parsed": [
+        2026,
+        12,
+        6,
+        8,
+        25,
+        57,
+        6,
+        340,
+        0
+      ],
+      "fetched_at": "2026-12-06T17:00:02.005079",
+      "status": "original",
+      "score": 0.0,
+      "category": "其他要闻",
+      "ai_summary": "12月5日，美国国家公路交通安全管理局（NHTSA）结束了对一项涉及约220万辆特斯拉汽车的召回申请的审查，认定相关车辆被报告出现的意外加速事件更可能是由驾驶员操作失误造成，而非车辆电子系统缺陷。该召回申请于2023年6月提交，涉及2013年至2023年间生产的特斯拉Model S、Model 3、Model X及Model Y车型。申请人声称，这些车辆存在可能导致突然意外加速的电子系统缺陷。（新浪财经）"
+    },
     {
       "id": "4cbe887b-51cb-4b48-a825-89d5e7d4a9f8",
       "title": "CoreWeave敲定43亿美元GPU抵押贷款，为AI基础设施扩张提供资金",
@@ -1834,7 +1943,7 @@
       "source": "The Guardian",
       "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
       "summary": "Police say search called off after man reported to have been attacked by shark at Handkerchief beach, south of Narooma, on SundayGet our breaking news email, free app or daily news podcastA local surfer has been identified as the young man killed in a shark attack in front of onlookers at an isolated New South Wales beach.Partial human remains and a broken board were earlier found in the search for Phillip Davies, a 22-year-old surfer who went missing from Handkerchief beach on Sunday morning. Continue reading...",
-      "title_cn": "20多岁冲浪者疑遭鲨鱼袭击身亡",
+      "title_cn": "新南威尔士州南海岸一名20多岁的冲浪者疑似遭鲨鱼袭击身亡",
       "summary_cn": "警方称，搜寻行动已取消。周日，一名男子据报在纳鲁马以南的手帕滩遭到鲨鱼袭击。一名当地冲浪者已被确认为在新南威尔士州一处偏僻海滩上、当着围观者面遭遇鲨鱼袭击身亡的年轻男子。此前，搜寻22岁冲浪者菲利普·戴维斯时，人们发现了他部分遗骸和一块断裂的冲浪板；他于周日上午从手帕滩失踪。继续阅读……",
       "published": "Sun, 06 Dec 2026 07:27:39 GMT",
       "published_at": "2026-12-06T07:27:39",
@@ -1850,7 +1959,7 @@
         0
       ],
       "fetched_at": "2026-12-06T15:46:53.444263",
-      "status": "local_summary",
+      "status": "translated",
       "score": 3.0,
       "category": "其他要闻",
       "relevance": true,
@@ -1861,8 +1970,8 @@
         "冲浪者"
       ],
       "tagged_at": "2026-12-06T15:48:27",
-      "ai_summary": "一名22岁的冲浪者菲利普·戴维斯在新南威尔士州南海岸的汉克丘奇海滩被鲨鱼袭击身亡。警方称，搜救行动在周日早上该男子失踪后展开，随后在该海滩发现部分人体残骸和断裂的冲浪板。事件发生在有目击者在场的孤立海滩，目前尚无进一步信息。",
-      "summary_source": "local"
+      "ai_summary": "警方称，纳鲁马以南手帕海滩发生疑似鲨鱼袭击事件，搜救行动已取消。点击获取我们的突发新闻邮件、免费应用或每日新闻播客。\n\n一名当地冲浪者已被确认为在新南威尔士州一处偏远海滩上，当着围观者面遭鲨鱼袭击身亡的年轻男子。此前，搜救22岁冲浪者菲利普·戴维斯时发现了部分人类遗骸和一块断裂的冲浪板。他于周日上午在手帕海滩失踪。继续阅读……",
+      "summary_source": "cloud"
     },
     {
       "id": "111c1360-5a54-4ad6-8338-d1923bcf19ee",
@@ -1932,7 +2041,7 @@
       "source": "The Guardian",
       "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
       "summary": "Large police presence in area ahead of event expected to draw about 15,000 peopleJewish community members are beginning to gather at Sydney’s Bondi beach where there is a major security and police presence to remember the victims of a terror attack last December.Some 15,000 people were expected to gather at Bondi Park on Sunday evening for the Chabad of Bondi’s event, titled “We Are One – From Darkness to Light”. The event was touted as an opportunity to remember those lives lost, and find a way through collective grief to a celebration of Jewish identity. Continue reading...",
-      "title_cn": "男子被捕 人群开始聚集悉尼邦迪海滩悼念恐袭遇难者",
+      "title_cn": "民众开始在悉尼邦迪海滩聚集，悼念恐怖袭击遇难者，一人被捕",
       "summary_cn": "活动预计将吸引约1.5万人，届时该地区将部署大量警力\n\n犹太社区成员开始聚集在悉尼邦迪海滩。那里戒备森严，警察人数众多，旨在纪念去年12月恐怖袭击的遇难者。\n\n周日晚，预计将有约1.5万人聚集在邦迪公园，参加邦迪查巴德犹太教会举办的活动。此次活动名为“我们同心——从黑暗走向光明”，旨在提供一个机会，让人们缅怀逝去的生命，并通过共同的悲伤找到通往庆祝犹太身份认同之路。\n\n继续阅读……",
       "published": "Sun, 06 Dec 2026 06:40:36 GMT",
       "published_at": "2026-12-06T06:40:36",
@@ -1948,7 +2057,7 @@
         0
       ],
       "fetched_at": "2026-12-06T14:49:26.837586",
-      "status": "local_summary",
+      "status": "translated",
       "score": 3.0,
       "category": "其他要闻",
       "relevance": true,
@@ -1959,8 +2068,8 @@
         "恐怖袭击"
       ],
       "tagged_at": "2026-12-06T15:51:11",
-      "ai_summary": "警方在悉尼邦迪海滩附近加强部署，准备迎接约15,000人参加纪念去年12月恐袭受害者的活动。犹太社区成员开始聚集在该海滩，警方和安保人员已加强巡逻。活动由邦迪奇巴德组织，名为“我们是一体——从黑暗走向光明”，旨在缅怀逝者并凝聚犹太身份认同。",
-      "summary_source": "local"
+      "ai_summary": "活动预计将吸引约1.5万人，附近部署了大量警力。  \n犹太社区成员开始聚集在悉尼的邦迪海滩。去年12月发生恐怖袭击后，为纪念遇难者，现场部署了大量安保人员和警察。周日晚，预计将有约1.5万人聚集在邦迪公园，参加邦迪犹太中心（Chabad of Bondi）举办的活动。此次活动名为“我们同在——从黑暗走向光明”，旨在纪念逝去的生命，并通过集体哀悼寻找途径，以庆祝犹太身份认同。继续阅读……",
+      "summary_source": "cloud"
     },
     {
       "id": "002d54db-1175-431d-b713-b00ad5bb4803",
@@ -2003,7 +2112,7 @@
       "source": "The Guardian",
       "url": "https://www.theguardian.com/australia-news/2026/dec/06/heatwaves-intensify-in-queensland-and-wa-as-bushfire-risk-spikes-in-australias-south-east",
       "summary": "South Australia endured temperatures as high as 46C on Sunday ahead of an expected cool changeGet our breaking news email, free app or daily news podcastAustralia’s south-east is facing heightened bushfire risk as high winds combine with scorching temperatures ahead of a cool change expected to bring relief to heatwave-affected areas.On Sunday, the Bureau of Meteorology forecast heatwaves to intensify in Australia’s north and west, with extreme heat expected across the Pilbara and in Queensland’s north on Tuesday and Wednesday. Continue reading...",
-      "title_cn": "昆士兰和西澳热浪加剧，东南部森林火灾风险上升",
+      "title_cn": "随着澳大利亚东南部山火风险飙升，昆士兰州和西澳大利亚州热浪加剧。",
       "summary_cn": "南澳大利亚州周日气温一度高达46摄氏度，预计随后将迎来降温。继续阅读……\n\n获取我们的突发新闻邮件、免费应用或每日新闻播客。\n\n澳大利亚东南部正面临加剧的山火风险。猛烈高温与强风叠加，而预计到来的降温将给受热浪影响的地区带来缓解。\n\n周日，澳大利亚气象局预计，澳大利亚北部和西部的热浪将加剧。周二和周三，皮尔巴拉地区及澳大利亚昆士兰州北部预计将出现极端高温。继续阅读……",
       "published": "Sun, 06 Dec 2026 06:33:20 GMT",
       "published_at": "2026-12-06T06:33:20",
@@ -2019,7 +2128,7 @@
         0
       ],
       "fetched_at": "2026-12-06T15:46:53.444263",
-      "status": "local_summary",
+      "status": "translated",
       "score": 3.0,
       "category": "其他要闻",
       "relevance": true,
@@ -2030,8 +2139,8 @@
         "山火"
       ],
       "tagged_at": "2026-12-06T15:48:33",
-      "ai_summary": "澳大利亚东南部面临更高的山火风险，因高温与强风结合，而昆士兰和西澳的热浪正在加剧。南澳大利亚周日气温高达46摄氏度，预计随后将有降温天气缓解热浪影响。气象局预测，北澳和西澳的热浪将在周二和周三达到顶峰。",
-      "summary_source": "local"
+      "ai_summary": "南澳大利亚州周日在预计降温之前经历了高达46摄氏度的气温。获取我们的突发新闻邮件、免费应用或每日新闻播客。随着强风与酷热叠加，澳大利亚东南部面临更高的山火风险；预计即将到来的冷空气将给受热浪影响的地区带来缓解。\n\n周日，澳大利亚气象局预计，澳大利亚北部和西部的热浪将加剧，周二和周三皮尔巴拉地区及昆士兰州北部将迎来极端高温。\n\n继续阅读……",
+      "summary_source": "cloud"
     },
     {
       "id": "07211d27-ea8b-44c4-a041-d722669b9dca",
@@ -2128,7 +2237,7 @@
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
       "summary": "The Conservative leader is calling for ministers to \"go back to the drawing board\" about how to fund the corporation.",
-      "title_cn": "BBC牌照费Netflix税点子错误且不公平，巴登奥奇称",
+      "title_cn": "巴德诺克称，对BBC牌照费征收“奈飞税”的想法既错误又不公平",
       "summary_cn": "保守党领袖呼吁部长们就如何为该机构筹资“重新从头规划”。",
       "published": "Sun, 06 Dec 2026 06:08:49 GMT",
       "published_at": "2026-12-06T06:08:49",
@@ -2144,7 +2253,7 @@
         0
       ],
       "fetched_at": "2026-12-06T14:46:08.102841",
-      "status": "local_summary",
+      "status": "translated",
       "score": 3.0,
       "category": "其他要闻",
       "relevance": true,
@@ -2155,8 +2264,8 @@
         "BBC"
       ],
       "tagged_at": "2026-12-06T15:51:13",
-      "ai_summary": "英国保守党领袖巴登-克劳奇称，BBC执照费作为Netflix税收的想法是错误且不公平的，呼吁政府重新考虑资助BBC的方式。",
-      "summary_source": "local"
+      "ai_summary": "保守党领袖呼吁各部长就如何为该公司提供资金“从头重新规划”。",
+      "summary_source": "cloud"
     },
     {
       "id": "3ce9c99c-1cd2-42c4-b510-e3d7cce3d7f9",
@@ -2191,7 +2300,7 @@
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-06/australia-house-auctions-struggle-as-property-downturn-deepens",
       "summary": "Australia’s housing market continued to struggle, with fewer than half of homes put up for auction finding buyers for a fourth straight week, underscoring the deepening property downturn.",
-      "title_cn": "澳大利亚房产拍卖遇冷，楼市下行持续加剧",
+      "title_cn": "澳大利亚房产拍卖市场陷入困境，楼市下行进一步恶化",
       "summary_cn": "澳大利亚房地产市场持续低迷，挂牌拍卖的住宅中连续第四周不到一半找到买家，凸显出房地产下行趋势进一步加深。",
       "published": "Sun, 06 Dec 2026 05:07:05 GMT",
       "published_at": "2026-12-06T05:07:05",
@@ -2207,7 +2316,7 @@
         0
       ],
       "fetched_at": "2026-12-06T14:44:28.970262",
-      "status": "local_summary",
+      "status": "translated",
       "score": 6.0,
       "category": "其他要闻",
       "relevance": true,
@@ -2218,8 +2327,8 @@
         "拍卖"
       ],
       "tagged_at": "2026-12-06T15:48:38",
-      "ai_summary": "澳大利亚房产市场持续低迷，连续第四周少于一半的拍卖房产找到买家，反映出房地产下行趋势进一步加深。",
-      "summary_source": "local"
+      "ai_summary": "澳大利亚住房市场持续低迷，连续第四周，挂牌拍卖的房屋中不到一半找到买家，凸显房地产下行趋势进一步加深。",
+      "summary_source": "cloud"
     },
     {
       "id": "5845455d-3a87-464a-8f7c-a2ae73463dea",
@@ -2349,6 +2458,34 @@
       "summary_source": "cloud"
     },
     {
+      "id": "9cb30e19-db5b-4b06-a05c-a7366175fdaf",
+      "title": "BCG ties promotions to Saudi relocation for Dubai staff",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/390aed63-e604-49b2-99e6-0aae0a1bac4f?syn-25a6b1a6=1",
+      "summary": "Firm urges UAE-based employees to move to Riyadh as pressure mounts on consultancies to shift operations",
+      "title_cn": "波士顿咨询将迪拜员工的晋升与迁往沙特挂钩",
+      "summary_cn": "公司敦促驻阿联酋员工迁往利雅得，咨询公司转移业务运营的压力日益加剧",
+      "published": "Sun, 06 Dec 2026 05:00:07 GMT",
+      "published_at": "2026-12-06T05:00:07",
+      "published_parsed": [
+        2026,
+        12,
+        6,
+        5,
+        0,
+        7,
+        6,
+        340,
+        0
+      ],
+      "fetched_at": "2026-12-06T17:00:32.864242",
+      "status": "translated",
+      "score": 4.0,
+      "category": "其他要闻",
+      "ai_summary": "随着咨询公司转移业务运营的压力加剧，一家公司敦促其驻阿联酋员工迁往利雅得",
+      "summary_source": "cloud"
+    },
+    {
       "id": "f10edf97-5370-4335-8e5f-cc056da42855",
       "title": "“蓝戒科技”完成千万级别天使轮融资",
       "source": "36氪",
@@ -2389,7 +2526,7 @@
       "source": "The Guardian",
       "url": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered",
       "summary": "Sir Rod Eddington to lead review into controversial transport development as new premier Jess Wilson asks whether SRL is in Victoria’s best interestsGet our daily political email, free app or daily news podcastVictoria’s Coalition government will investigate cancelling Melbourne’s controversial Suburban Rail Loop in a three-month review of the costly project already under construction.Jess Wilson said the review, one of her first acts as premier, would determine whether the project’s eastern arm was worth progressing without the rest of the proposed loop.Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
-      "title_cn": "威尔逊政府考虑取消墨尔本郊区铁路环线项目",
+      "title_cn": "威尔逊政府考虑取消墨尔本郊区铁路环线，并下令对该项目展开审查",
       "summary_cn": "罗德·埃丁顿爵士将主持对备受争议的交通开发项目的审查；新任州长杰丝·威尔逊质疑郊区铁路环线是否符合维多利亚州的最佳利益\n\n获取我们的每日政治邮件、免费应用或每日新闻播客\n\n维多利亚州联合政府将在为期三个月的审查中 investigate 是否取消墨尔本备受争议的郊区铁路环线。这个耗资巨大、目前已在施工的项目将接受审查。\n\n杰丝·威尔逊表示，此次审查是她出任州长后采取的首批举措之一，旨在确定该项目的东段是否值得在不包括拟议环线其他部分的情况下继续推进。\n\n在这里订阅《卫报》澳大利亚版《政治，真正》新闻通讯。继续阅读……",
       "published": "Sun, 06 Dec 2026 03:55:29 GMT",
       "published_at": "2026-12-06T03:55:29",
@@ -2405,7 +2542,7 @@
         0
       ],
       "fetched_at": "2026-12-06T15:02:18.174923",
-      "status": "local_summary",
+      "status": "translated",
       "score": 4.0,
       "category": "其他要闻",
       "relevance": true,
@@ -2416,8 +2553,8 @@
         "基础设施"
       ],
       "tagged_at": "2026-12-06T15:48:48",
-      "ai_summary": "澳大利亚维多利亚州联盟政府将对墨尔本郊区铁路环线项目进行为期三个月的审查，考虑是否取消该争议性工程。新任州长杰西·威尔逊表示，此次审查是其上任后的首项举措，旨在评估项目东段是否值得在不完成整个环线的情况下推进。审查将由罗德·埃丁顿爵士领导。",
-      "summary_source": "local"
+      "ai_summary": "罗德·埃丁顿爵士将主持对备受争议的交通开发项目的审查；新任州长杰丝·威尔逊质疑郊区铁路环线是否符合维多利亚州的最大利益\n\n订阅我们的每日政治邮件、免费应用或每日新闻播客\n\n维多利亚州联合政府将用三个月审查这个造价高昂、已在施工的项目，以决定是否取消墨尔本备受争议的郊区铁路环线。\n\n杰丝·威尔逊表示，此次审查是她出任州长后的首批行动之一，将确定该项目的东段是否值得在没有拟议环线其他部分的情况下继续推进。\n\n在此订阅《卫报》澳大利亚版“政治，真正”新闻邮件，继续阅读……",
+      "summary_source": "cloud"
     },
     {
       "id": "cc5ef9b9-04ad-4caa-9dfb-8eb16c1b733c",
@@ -2425,7 +2562,7 @@
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
       "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
-      "title_cn": "澳大利亚东部冲浪者遭鲨鱼袭击身亡",
+      "title_cn": "冲浪者在澳大利亚东部遭鲨鱼袭击身亡",
       "summary_cn": "警方表示，在新南威尔士州汉德克里夫海滩进行搜救行动时，发现了一名二十多岁男子的遗骸。",
       "published": "Sun, 06 Dec 2026 03:04:45 GMT",
       "published_at": "2026-12-06T03:04:45",
@@ -2441,7 +2578,7 @@
         0
       ],
       "fetched_at": "2026-12-06T15:43:48.707987",
-      "status": "local_summary",
+      "status": "translated",
       "score": 3.0,
       "category": "其他要闻",
       "relevance": true,
@@ -2452,8 +2589,8 @@
         "冲浪者"
       ],
       "tagged_at": "2026-12-06T15:48:50",
-      "ai_summary": "一名20多岁的男子在澳大利亚东部新南威尔士州汉克尼奇海滩的搜救行动中被发现身亡，警方确认其遗体。此次事件被确认为鲨鱼袭击所致。",
-      "summary_source": "local",
+      "ai_summary": "警方表示，在新南威尔士州手帕海滩开展的一次搜救行动中，发现了一名20多岁男子的遗骸。",
+      "summary_source": "cloud",
       "duplicate_of": "85af2699-4089-46ac-ad65-bce99747975a",
       "duplicate_of_title": "Surfer in his 20s killed in suspected shark attack on NSW south coast",
       "duplicate_of_source": "The Guardian"
@@ -2520,7 +2657,7 @@
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/cmrlg44gd28do?at_medium=RSS&at_campaign=rss",
       "summary": "Several of the papers look at a police investigation into “apparent inconsistencies\" in evidence given at Lucy Letby’s trial.",
-      "title_cn": "Letby医生法庭案件调查及伯纳姆未披露的曼城会议",
+      "title_cn": "莱特比文件庭审索赔案，以及伯纳姆与曼城“未公开”的会面",
       "summary_cn": "其中数篇论文探讨了警方对露西·莱特比审判中证据出现的“明显不一致”所进行的调查。",
       "published": "Sun, 06 Dec 2026 01:23:24 GMT",
       "published_at": "2026-12-06T01:23:24",
@@ -2536,7 +2673,7 @@
         0
       ],
       "fetched_at": "2026-12-06T15:43:48.707987",
-      "status": "local_summary",
+      "status": "translated",
       "score": 3.0,
       "category": "其他要闻",
       "relevance": true,
@@ -2547,8 +2684,8 @@
         "曼城"
       ],
       "tagged_at": "2026-12-06T15:48:52",
-      "ai_summary": "多家媒体关注警方对卢西·莱比医生审判中所谓“证据矛盾”展开的调查。同时，伯明翰市长伯纳姆的“未披露”曼城会议也引发关注。",
-      "summary_source": "local"
+      "ai_summary": "其中几篇论文探讨了警方对露西·莱特比庭审证据中“明显不一致之处”的调查。",
+      "summary_source": "cloud"
     },
     {
       "id": "1563aac7-80aa-4497-beb6-8b3d9438e218",
@@ -2584,7 +2721,7 @@
       "source": "BBC",
       "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
       "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
-      "title_cn": "你是否需要备用银行账户？为何数百万人都已拥有一个",
+      "title_cn": "你需要备用银行账户吗？为何数百万人已经拥有备用银行账户？",
       "summary_cn": "从存钱到让预算管理更轻松，人们拥有多个账户的原因有很多。",
       "published": "Sun, 06 Dec 2026 00:57:49 GMT",
       "published_at": "2026-12-06T00:57:49",
@@ -2600,7 +2737,7 @@
         0
       ],
       "fetched_at": "2026-12-06T14:46:08.102841",
-      "status": "local_summary",
+      "status": "translated",
       "score": 1.0,
       "category": "其他要闻",
       "relevance": true,
@@ -2611,8 +2748,8 @@
         "银行账户"
       ],
       "tagged_at": "2026-12-06T15:51:25",
-      "ai_summary": "越来越多的人拥有多个银行账户，以备不时之需或简化理财。文章指出，人们开设第二账户的原因多种多样，包括储蓄、预算管理等。数据显示，数以百万计的人已拥有备用银行账户，反映出这一现象的普遍性。",
-      "summary_source": "local"
+      "ai_summary": "从把钱存起来到让预算管理更轻松，人们拥有多个账户的理由有很多。",
+      "summary_source": "cloud"
     },
     {
       "id": "65a21405-f544-4268-806d-35f059db3d65",
@@ -2640,6 +2777,62 @@
       "score": 2.0,
       "category": "其他要闻",
       "ai_summary": "自2022年因病差点退出少年欧洲歌唱大赛以来，这位歌手的事业一路飙升。",
+      "summary_source": "cloud"
+    },
+    {
+      "id": "13a8cde8-24f6-4856-b369-02b98365a649",
+      "title": "King and Queen reveal 2026 Christmas card",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c893rwdrx26xo?at_medium=RSS&at_campaign=rss",
+      "summary": "They have chosen a photograph taken during Trooping the Colour, with Charles and Camilla seen waving from the Buckingham Palace balcony.",
+      "title_cn": "国王与王后公布2026年圣诞贺卡",
+      "summary_cn": "他们选了一张在阅兵仪式期间拍摄的照片，照片中查尔斯和卡米拉正在白金汉宫阳台上挥手。",
+      "published": "Sat, 05 Dec 2026 22:03:43 GMT",
+      "published_at": "2026-12-05T22:03:43",
+      "published_parsed": [
+        2026,
+        12,
+        5,
+        22,
+        3,
+        43,
+        5,
+        339,
+        0
+      ],
+      "fetched_at": "2026-12-06T17:00:39.861888",
+      "status": "translated",
+      "score": 1.0,
+      "category": "其他要闻",
+      "ai_summary": "他们选了一张在阅兵仪式期间拍摄的照片，照片中查尔斯和卡米拉正在白金汉宫阳台上挥手。",
+      "summary_source": "cloud"
+    },
+    {
+      "id": "f925108f-6039-464d-ae83-c2b80ffb638d",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "title_cn": "美军以枪决方式处决沃思霍德营袭击者",
+      "summary_cn": "这次处决是美国军方自1961年以来首次实施的处决，此前经历了长达数年的法律斗争。",
+      "published": "Sat, 05 Dec 2026 21:48:29 GMT",
+      "published_at": "2026-12-05T21:48:29",
+      "published_parsed": [
+        2026,
+        12,
+        5,
+        21,
+        48,
+        29,
+        5,
+        339,
+        0
+      ],
+      "fetched_at": "2026-12-06T17:00:39.861888",
+      "status": "translated",
+      "score": 1.0,
+      "category": "其他要闻",
+      "ai_summary": "这次处决是美国军方自1961年以来首次实施的，经历了长达数年的法律斗争。",
       "summary_source": "cloud"
     },
     {
@@ -2783,7 +2976,7 @@
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/videos/2026-12-05/americans-are-stacking-buy-now-pay-later-loans-video",
       "summary": "Bloomberg News reporter Josyana Joshua joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to explain how Americans are increasingly stacking buy now, pay later loans to cover everyday expenses, including groceries, utilities and rent. She examines how overlapping payment schedules, overspending and limited credit reporting can create hidden debt risks as consumers face growing financial pressures. (Source: Bloomberg)",
-      "title_cn": "美国人正大量使用“先买后付”贷款",
+      "title_cn": "美国人正在叠加“先买后付”贷款",
       "summary_cn": "彭博新闻记者乔西安娜·约书亚做客《彭博周末》节目，与主持人克里斯蒂娜·鲁菲尼和蒂姆·斯滕诺韦克一起，解释了美国人如何越来越多地叠加使用“先买后付”贷款来支付日常开支，包括食品杂货、水电费和房租。她探讨了还款日期重叠、过度消费以及信用报告有限，如何在消费者面临日益严峻的经济压力时造成隐性债务风险。（来源：彭博）",
       "published": "Sat, 05 Dec 2026 14:43:32 GMT",
       "published_at": "2026-12-05T14:43:32",
@@ -2799,7 +2992,7 @@
         0
       ],
       "fetched_at": "2026-12-06T15:33:03.861078",
-      "status": "local_summary",
+      "status": "translated",
       "score": 3.8,
       "category": "其他要闻",
       "relevance": true,
@@ -2810,8 +3003,8 @@
         "先买后付"
       ],
       "tagged_at": "2026-12-06T15:49:18",
-      "ai_summary": "美国消费者正越来越多地使用“先买后付”贷款来覆盖日常开支，包括食品杂货、水电费和房租。Bloomberg记者乔斯亚娜·乔舒亚在节目中解释了这一趋势，指出重叠的还款计划、过度消费以及信用报告有限可能带来隐藏的债务风险，使消费者面临更大的财务压力。",
-      "summary_source": "local"
+      "ai_summary": "彭博新闻记者乔西安娜·乔舒亚做客《彭博周末》节目，与主持人克里斯蒂娜·鲁菲尼和蒂姆·斯滕诺韦克一同探讨美国人如何越来越多地叠加使用“先买后付”贷款来支付日常开支，包括食品杂费、水电费和房租。她分析了还款时间重叠、过度消费以及信用报告有限等因素，如何在消费者面临日益严峻的经济压力时造成隐性债务风险。（来源：彭博）",
+      "summary_source": "cloud"
     },
     {
       "id": "2bed3b5e-5a5d-4783-9924-c34df05ac3e2",
@@ -2976,12 +3169,40 @@
       "ai_summary": "12月3日，昂跑（On）在上海世博展览馆举办的2026上海体博会上展示了LightSpray技术，并推出两款上海限定配色产品：LightSpray Cloudboom Strike 2和LightSpray Cloudmonster 3 Hyper。前者面向马拉松竞速，后者针对长距离训练。两款产品均采用纯白鞋面与樱桃木红外底，在12月3日至5日展期内开放试穿和销售。 相比推出限定配色，昂跑更值得关注的动作是扩大LightSpray的商业化规模。 LightSpray是昂跑近年来重点投入的鞋面制造技术。与传统鞋面需要经过裁剪、缝合、粘合等多道工序不同，这项技术通过机械臂喷织纱线，在约3分钟内完成一体式鞋面制造。按照昂跑披露的数据，机械臂能够喷织长达1.5公里的纱线，最终形成无缝、无胶水、无需鞋带的鞋面结构。 上海马拉松限定配色的Strike2 和Cloudmonster 3 Hyper 这不仅是一次材料和设计上的创新，也涉及生产方式的改变。昂跑表示，与品牌其他竞速跑鞋的制造工艺相比，LightSpray能把生产过程中的废料降至最低。昂跑还请第三方机构Vaayu验证其内部的生命周期评估，这项前瞻性评估显示，LightSpray鞋面相较昂跑其他竞速鞋款的鞋面，碳排放潜在降幅约为75%。 但技术创新能否成为商业优势，最终仍取决于生产效率、供应能力和消费者接受程度。 2025年7月，昂跑在瑞士苏黎世启用首座LightSpray生产设施，配置4台机器人。2026年2月，品牌在韩国釜山附近启用第二座生产设施，配置32台全自动机器人，首款产品是LightSpray Cloudmonster 3 Hyper；苏黎世工厂此后继续承担研发和试产。这意味着LightSpray正在从小规模创新项目，向具备更大产能的制造体系过渡。 产能是LightSpray此前最直接的约束。2024年LightSpray Cloudboom Strike首次在上海亮相时，昂跑全球只有两台自主开发的喷织设备，因此没有急于将这双鞋推向市场。釜山工厂投产后，昂跑计划在2026年把全球LightSpray产能提高到原来的30倍，该工厂每天可生产约1000双跑鞋。不过，LightSpray鞋款目前仍以限量形式发售，昂跑官网将LightSpray Cloudboom Strike 2标注为限量款。 昂跑在本次体博会展区 Cloudboom Strike 2本身也并非简单地将新鞋面技术移植到旧款产品上。根据昂跑公布的产品资料，新鞋搭载了升级后的Helion HF泡棉中底，材料重量较上一代减轻15%，并配备新的弧形碳纤维Speedboard和CloudTec Sphere缓震结构，整鞋重量为158克。LightSpray鞋面与中底、碳板共同构成了这款竞速产品的技术卖点。 渠道变化同样值得关注。 据渠道信息，接近昂跑人士向36氪透露，除了品牌自营渠道之外，两款新跑鞋也将在经销商门店有售。这些经销商主营业态是潮流运动鞋零售，而非传统跑步专业零售。这意味着，昂跑并不只希望通过跑步门店触达专业马拉松人群，也在尝试借助潮流运动鞋零售网络扩大产品覆盖面。 这与昂跑近年来在中国市场的品牌定位变化相吻合。品牌早期依靠专业跑步产品建立口碑，随后逐渐将产品线延伸至户外、网球、健身和运动生活方式。其鞋款的高辨识度设计和相对高昂的定价，也使其具备了进入潮流运动消费市场的条件。 从财务表现来看，中国所在的亚太市场已经成为昂跑增长的重要引擎。2026年前三季度，昂跑实现净销售额26.14亿瑞士法郎，同比增长15.1%，按固定汇率计算增长21.8%；亚太地区收入达到5.35亿瑞士法郎，同比增长39%，按固定汇率计算增幅为48.2%。其中第三季度单季，亚太收入同比增长31.1%。同期，集团直营渠道收入增长22.7%，明显快于批发渠道的10.2%。第三季度，直营渠道收入占比进一步达到42.2%。 这组数据说明，昂跑仍在强化直营渠道和品牌溢价，但批发渠道依然承担着重要的市场覆盖任务。对于LightSpray这样的高端技术产品而言，如何在直营体验与第三方零售之间找到平衡，将直接影响其商业化效率。 昂跑面临的挑战也在这里：一项制造技术的领先，并不自动等于消费者愿意持续支付更高价格。尤其是在国内跑鞋市场，碳板、超临界泡棉等技术已经相当普及，消费者对参数的敏感度越来越高，单纯依靠技术概念很难长期维持溢价。 因此，LightSpray真正需要验证的，不只是它能否帮助精英运动员跑得更快，还包括能否在规模化生产后保持产品性能、控制成本，并获得足够广泛的消费者认可。 从苏黎世的首座生产设施，到韩国釜山的第二座工厂，再到此次上海体博会上的限定配色，昂跑正在尝试把LightSpray从一项实验室技术，变成能够支撑品牌增长的产品平台。技术能否走出精英跑者的小圈层，将成为这项创新下一阶段的商业考题。"
     },
     {
+      "id": "a3e0f56c-ff9e-47a3-9c3a-a92b5fd10b70",
+      "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
+      "summary": "A new study reveals a few key molecular features that allow tardigrade cells to lose all their water without getting damaged.",
+      "title_cn": "科学家们越来越接近理解缓步动物的极端抗逆能力",
+      "summary_cn": "一项新研究揭示了缓步动物细胞失去全部水分而免受损伤的若干关键分子特征。",
+      "published": "Sat, 05 Dec 2026 11:00:00 +0000",
+      "published_at": "2026-12-05T11:00:00",
+      "published_parsed": [
+        2026,
+        12,
+        5,
+        11,
+        0,
+        0,
+        5,
+        339,
+        0
+      ],
+      "fetched_at": "2026-12-06T17:01:29.147893",
+      "status": "translated",
+      "score": 1.9,
+      "category": "其他要闻",
+      "ai_summary": "一项新研究揭示了缓步动物细胞失去全部水分而免受损伤的若干关键分子特征。",
+      "summary_source": "cloud"
+    },
+    {
       "id": "47647576-b89e-430e-ab36-71f603075ece",
       "title": "Keeping the UK’s Lights On Is Getting Harder and Costlier",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-05/keeping-the-uk-s-lights-on-is-getting-harder-and-costlier",
       "summary": "Late last month, after the UK’s power grid operator declared electricity supplies were secure for the winter, the country’s energy minister privately pressed for evidence.",
-      "title_cn": "维持英国电力供应愈发困难且成本高昂",
+      "title_cn": "维持英国供电正变得越来越困难，成本也越来越高",
       "summary_cn": "上月底，在英国电网运营商宣布冬季电力供应有保障后，该国能源部长私下要求提供证据。",
       "published": "Sat, 05 Dec 2026 10:59:54 GMT",
       "published_at": "2026-12-05T10:59:54",
@@ -2997,7 +3218,7 @@
         0
       ],
       "fetched_at": "2026-12-06T15:33:03.861078",
-      "status": "local_summary",
+      "status": "translated",
       "score": 3.8,
       "category": "其他要闻",
       "relevance": true,
@@ -3008,8 +3229,8 @@
         "能源"
       ],
       "tagged_at": "2026-12-06T15:49:35",
-      "ai_summary": "英国能源部长在去年底国家电网运营商宣布冬季电力供应安全后，私下要求提供更多证据，显示出保障国家电力供应正变得更具挑战性且成本更高。",
-      "summary_source": "local"
+      "ai_summary": "上月底，英国电网运营商宣布冬季电力供应已有保障后，该国能源部长私下敦促其提供证据。",
+      "summary_source": "cloud"
     },
     {
       "id": "8a06fac0-e499-42ea-a420-785bbff754f7",
@@ -3073,6 +3294,34 @@
       "score": 2.8499999999999996,
       "category": "其他要闻",
       "ai_summary": "史蒂文·米尔雷和他的狗于周五驾驶超轻型水上飞机飞越哈瓦那，随后返回佛罗里达机场。这名加拿大男子和他的狗周五驾驶超轻型水上飞机飞越哈瓦那，散发呼吁推翻古巴共产党政府的传单，并投下牛肉干条。\n\n这一行动激怒了古巴政府，总统米格尔·迪亚斯-卡内尔称其“是明确反革命挑衅的一部分，并且是不断升级的侵略行为模式的一部分”。据观察，至少有一架古巴军用飞机从城市上空疾驰而过，试图驱离米尔雷。继续阅读……",
+      "summary_source": "cloud"
+    },
+    {
+      "id": "c1dd575f-ca62-4449-a1c7-f84fae52400a",
+      "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/hungryroot-promo-code/",
+      "summary": "Get up to 30% off your first order and free gifts using a Hungryroot promo code today. Discover our best coupons and discounts to let you save on your healthy groceries as a new or returning customer.",
+      "title_cn": "Hungryroot 优惠券：2026年12月享受七折优惠",
+      "summary_cn": "今天使用 Hungryroot 优惠码，首单最高可享 30% 折扣并获赠免费礼品。探索我们最优惠的优惠券和折扣，无论您是新客户还是回头客，都能购买健康杂货并省钱。",
+      "published": "Sat, 05 Dec 2026 06:00:00 +0000",
+      "published_at": "2026-12-05T06:00:00",
+      "published_parsed": [
+        2026,
+        12,
+        5,
+        6,
+        0,
+        0,
+        5,
+        339,
+        0
+      ],
+      "fetched_at": "2026-12-06T17:01:29.147893",
+      "status": "translated",
+      "score": 1.9,
+      "category": "其他要闻",
+      "ai_summary": "使用 Hungryroot 促销码，立即享受首单最高 30% 的折扣并获赠免费礼品。探索我们精选的优惠券和折扣，无论您是新顾客还是回头客，都能在购买健康食品时节省更多。",
       "summary_source": "cloud"
     },
     {
@@ -3143,7 +3392,7 @@
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
       "summary": "Chocolate, beer, cigarettes and electrical goods were among items strewn along coast after cargo ship sank in stormThousands of people flocked this week to a stretch of beach west of Havana strewn with everything from chocolate gold coins to cans of beer, Marlboro cigarettes and rechargeable fans ⁠after a container ship sank 3 miles (4.8km) off Cuba’s north coast.The Cuban government announced on Thursday last week that Halima, carrying 208 containers and 16 crew members from Egypt and Indonesia, had been wrecked in a storm west of Mariel, the country’s largest container port ⁠and a hub for ⁠cargo entering Cuba. Two crew members are known to have died and one is missing. The cause of the wreck is under investigation. Continue reading...",
-      "title_cn": "数千人涌向古巴海滩寻觅沉船遗物",
+      "title_cn": "数千人涌向古巴海滩，寻找从沉船上冲上岸的货物",
       "summary_cn": "风暴导致货船沉没后，巧克力、啤酒、香烟和电子产品等物品散落在海岸上。\n\n本周，成千上万人涌向哈瓦那以西的一段海滩。那里散落着从巧克力金币到罐装啤酒、万宝路香烟和充电风扇等各种物品。此前，一艘集装箱船在古巴北部海岸外3英里（4.8公里）处沉没。\n\n古巴政府上周四宣布，载有208个集装箱以及16名分别来自埃及和印度尼西亚船员的“哈利玛”号，在该国最大的集装箱港口——马里埃尔港以西遭遇风暴并沉没。马里埃尔港也是货物进入古巴的重要枢纽。目前已知有两名船员死亡，另有两人失踪。沉船原因仍在调查中。继续阅读……",
       "published": "Fri, 04 Dec 2026 18:38:47 GMT",
       "published_at": "2026-12-04T18:38:47",
@@ -3159,7 +3408,7 @@
         0
       ],
       "fetched_at": "2026-12-06T15:02:18.174923",
-      "status": "local_summary",
+      "status": "translated",
       "score": 3.8,
       "category": "其他要闻",
       "relevance": true,
@@ -3171,8 +3420,8 @@
         "古巴"
       ],
       "tagged_at": "2026-12-06T15:49:55",
-      "ai_summary": "数千人涌向古巴海滩，搜寻沉船遗落物品。一艘载有208个集装箱和16名船员的货轮在古巴北海岸附近风暴中沉没，导致两名船员死亡，一名失踪。沉船地点位于马里埃尔港西偏，该港口是古巴主要的集装箱港口。大量货物如巧克力、啤酒、香烟和电器等被冲上岸，吸引大量民众前往捡拾。",
-      "summary_source": "local"
+      "ai_summary": "巧克力、啤酒、香烟和电子产品是货船在风暴中沉没后散落在海岸上的物品之一。\n\n本周，数万人涌向哈瓦那以西的一段海滩。那里散落着从巧克力、金币到罐装啤酒、万宝路香烟和充电风扇等各种物品。此前，一艘集装箱船在古巴北海岸外3英里（4.8公里）处沉没。\n\n古巴政府上周四宣布，“哈利玛号”货轮在马里尔以西的风暴中失事。马里尔是该国最大的集装箱港口，也是货物进入古巴的重要枢纽。“哈利玛号”载有来自埃及和印度尼西亚的208个集装箱，船上共有16名船员。已知有两名船员死亡，另有一人失踪。沉船原因仍在调查。继续阅读……",
+      "summary_source": "cloud"
     },
     {
       "id": "78d38752-aa21-48b8-83e3-ca5318e231d4",
@@ -3210,6 +3459,26 @@
       "tagged_at": "2026-12-06T15:51:44"
     },
     {
+      "id": "d9759f72-82da-48f9-afed-5be18690c015",
+      "title": "泰国总理佩通坦·钦那瓦一行参访华彬集团",
+      "source": "第一财经",
+      "url": "https://www.yicai.com/news/102464166.html",
+      "summary": "",
+      "title_cn": "泰国总理佩通坦·钦那瓦一行参访华彬集团",
+      "summary_cn": "",
+      "published": "",
+      "published_at": "2026-12-06T17:00:10",
+      "published_parsed": null,
+      "fetched_at": "2026-12-06T17:00:10.822098",
+      "status": "fallback",
+      "date_inferred": true,
+      "score": 0,
+      "category": "其他要闻",
+      "ai_summary": "",
+      "summary_source": "cloud_failed",
+      "summary_failed": true
+    },
+    {
       "id": "2a330547-be70-451e-8743-de5bca42949d",
       "title": "关于开设“涉企侵权投诉举报专区”的公告",
       "source": "第一财经",
@@ -3221,12 +3490,13 @@
       "published_at": "2026-12-06T16:21:22",
       "published_parsed": null,
       "fetched_at": "2026-12-06T16:21:22.286401",
-      "status": "local_fallback",
+      "status": "fallback",
       "date_inferred": true,
       "score": 0,
       "category": "其他要闻",
-      "ai_summary": "为进一步保护企业合法权益，某地市场监管部门将于近期开通“涉企侵权投诉举报专区”，专门受理企业对侵权行为的投诉与举报。该专区将提供在线提交、进度查询及结果反馈等功能，提升投诉处理效率。企业可通过官方网站或相关平台访问该专区，具体开通时间及操作指南将另行公告。",
-      "summary_source": "local_fallback"
+      "ai_summary": "",
+      "summary_source": "cloud_failed",
+      "summary_failed": true
     },
     {
       "id": "c883e064-7ed3-4385-b706-6791fe4cd4e5",
@@ -3240,12 +3510,13 @@
       "published_at": "2026-12-06T16:21:22",
       "published_parsed": null,
       "fetched_at": "2026-12-06T16:21:22.291859",
-      "status": "local_fallback",
+      "status": "fallback",
       "date_inferred": true,
       "score": 0,
       "category": "其他要闻",
-      "ai_summary": "普洛斯算力中心近日引入浙江国资战略股东，标志着该数据中心在资本与资源方面的进一步深化合作。此次引入旨在提升算力中心的运营效率与市场竞争力，同时推动区域数字经济的发展。浙江国资的加入将为普洛斯算力中心带来更广泛的产业资源与政策支持，助力其在云计算和人工智能等领域实现更快速的发展。",
-      "summary_source": "local_fallback"
+      "ai_summary": "",
+      "summary_source": "cloud_failed",
+      "summary_failed": true
     },
     {
       "id": "914ebc0d-c148-4cb3-b56d-becb587c5361",
@@ -3259,12 +3530,13 @@
       "published_at": "2026-12-06T16:21:22",
       "published_parsed": null,
       "fetched_at": "2026-12-06T16:21:22.287774",
-      "status": "local_fallback",
+      "status": "fallback",
       "date_inferred": true,
       "score": 0,
       "category": "其他要闻",
-      "ai_summary": "第一财经网络举报受理和处置规则近日正式发布，明确举报渠道、处理流程及反馈机制。该规则旨在规范网络举报管理，提升信息真实性与处理效率。根据规定，用户可通过官网或指定平台提交举报内容，平台将在规定时间内进行核查并反馈结果。同时，规则强调举报人信息保密，防止恶意举报。此次规则的实施将有助于维护网络环境的清朗，保障用户合法权益。",
-      "summary_source": "local_fallback"
+      "ai_summary": "",
+      "summary_source": "cloud_failed",
+      "summary_failed": true
     },
     {
       "id": "698bebc7-d05c-4ae9-bd9c-ed159c88bb2a",
@@ -3278,12 +3550,13 @@
       "published_at": "2026-12-06T16:21:22",
       "published_parsed": null,
       "fetched_at": "2026-12-06T16:21:22.269974",
-      "status": "local_fallback",
+      "status": "fallback",
       "date_inferred": true,
       "score": 0,
       "category": "其他要闻",
-      "ai_summary": "城区初中在校生五年内增长超过三成，全国高中预计在2029年迎来入学高峰。数据显示，随着人口持续增长和教育资源配置变化，初中阶段学生人数显著上升，预计未来高中阶段将面临更大招生压力。这一趋势反映出我国基础教育体系正经历结构性调整，为教育部门制定相关政策提供重要参考。",
-      "summary_source": "local_fallback"
+      "ai_summary": "",
+      "summary_source": "cloud_failed",
+      "summary_failed": true
     },
     {
       "id": "fd6cddd9-c85d-46dd-972f-bca80788bbb5",
@@ -3297,7 +3570,7 @@
       "published_at": "2026-12-06T15:47:49",
       "published_parsed": null,
       "fetched_at": "2026-12-06T15:47:49.440786",
-      "status": "local_fallback",
+      "status": "fallback",
       "date_inferred": true,
       "score": 3,
       "category": "其他要闻",
@@ -3309,8 +3582,9 @@
         "美团"
       ],
       "tagged_at": "2026-12-06T15:50:04",
-      "ai_summary": "美团核心本地商业CEO王莆中在独家对话中表示，外卖大战可能有多种结局，包括一方被击败、双方僵持后议和，或由更高维度力量介入结束竞争。他提到过去滴滴与快的的战争曾出现双方互相喊话的局面，但当前环境可能已不同。王莆中强调，美团不希望卷入无休止的竞争，但也不得不进行反击。",
-      "summary_source": "local_fallback"
+      "ai_summary": "",
+      "summary_source": "cloud_failed",
+      "summary_failed": true
     },
     {
       "id": "158d24d2-cca0-4d2a-b621-e80af96e2e32",
@@ -3324,7 +3598,7 @@
       "published_at": "2026-12-06T15:47:49",
       "published_parsed": null,
       "fetched_at": "2026-12-06T15:47:49.437010",
-      "status": "local_summary",
+      "status": "fallback",
       "date_inferred": true,
       "score": 3,
       "category": "其他要闻",
@@ -3336,8 +3610,9 @@
         "企业经营"
       ],
       "tagged_at": "2026-12-06T15:50:01",
-      "ai_summary": "与爱为舞创始人、CEO张怀亭在对话中表示，大哥创业与小天才创业的最大区别在于路径更清晰。他提到，多数公司创业两年半后需调整方向和路径，早期员工可能流失，团队也可能解散。而与爱为舞成立两年半，联创团队保持稳定，方向和路径未发生改变。",
-      "summary_source": "local"
+      "ai_summary": "",
+      "summary_source": "cloud_failed",
+      "summary_failed": true
     },
     {
       "id": "d8d398a4-7e16-4510-b92e-723002d7bd39",
@@ -3351,7 +3626,7 @@
       "published_at": "2026-12-06T15:47:49",
       "published_parsed": null,
       "fetched_at": "2026-12-06T15:47:49.435741",
-      "status": "local_summary",
+      "status": "fallback",
       "date_inferred": true,
       "score": 3,
       "category": "其他要闻",
@@ -3363,8 +3638,9 @@
         "供应链"
       ],
       "tagged_at": "2026-12-06T15:49:59",
-      "ai_summary": "药明康德作为全球领先的医药研发企业，近期在应对全球供应链安全挑战的同时，展现出中国商业效率的优势。公司通过优化生产流程、加强本地化布局，有效保障了药品供应的稳定性。其在新冠疫苗及创新药物领域的表现，体现了中国企业在复杂国际环境下维持高效运营的能力。药明康德的策略为全球制药行业提供了应对供应链风险的参考模式。",
-      "summary_source": "local"
+      "ai_summary": "",
+      "summary_source": "cloud_failed",
+      "summary_failed": true
     },
     {
       "id": "a646ad6e-1043-4333-8048-10357576195a",
@@ -3378,7 +3654,7 @@
       "published_at": "2026-12-06T15:47:49",
       "published_parsed": null,
       "fetched_at": "2026-12-06T15:47:49.426137",
-      "status": "local_fallback",
+      "status": "fallback",
       "date_inferred": true,
       "score": 3,
       "category": "其他要闻",
@@ -3390,8 +3666,9 @@
         "广告投放"
       ],
       "tagged_at": "2026-12-06T15:49:57",
-      "ai_summary": "字节、阿里和腾讯计划投入10亿元用于AI办公相关广告推广，旨在提升产品市场认知度。目前，这些企业的销售团队仍在等待实际订单，反映出市场对AI办公产品的接受度尚未完全打开。此次大规模广告投入显示出企业对AI办公市场的重视，但实际转化效果仍需观察。",
-      "summary_source": "local_fallback"
+      "ai_summary": "",
+      "summary_source": "cloud_failed",
+      "summary_failed": true
     },
     {
       "id": "3a5f9544-2a58-4125-9426-4e24f24fb7ca",
@@ -3405,7 +3682,7 @@
       "published_at": "2026-12-06T15:45:09",
       "published_parsed": null,
       "fetched_at": "2026-12-06T15:45:09.731197",
-      "status": "local_fallback",
+      "status": "fallback",
       "date_inferred": true,
       "score": 3,
       "category": "其他要闻",
@@ -3417,8 +3694,9 @@
         "爆炸案"
       ],
       "tagged_at": "2026-12-06T15:50:06",
-      "ai_summary": "俄罗斯当局逮捕了一名涉嫌参与圣彼得堡咖啡馆爆炸案的嫌疑人。据官方消息，该嫌疑人已被拘留，目前案件正在进一步调查中。爆炸事件发生在当地时间周二，造成多人伤亡。警方表示，正在追查爆炸的具体原因及幕后主使。此次事件再次引发对俄罗斯安全局势的关注。",
-      "summary_source": "local_fallback"
+      "ai_summary": "",
+      "summary_source": "cloud_failed",
+      "summary_failed": true
     },
     {
       "id": "756b3fce-6f7d-4efe-94da-209b74f47c98",
@@ -3432,7 +3710,7 @@
       "published_at": "2026-12-06T15:39:07",
       "published_parsed": null,
       "fetched_at": "2026-12-06T15:39:07.051890",
-      "status": "local_fallback",
+      "status": "fallback",
       "date_inferred": true,
       "score": 3,
       "category": "其他要闻",
@@ -3444,8 +3722,9 @@
         "AI芯片"
       ],
       "tagged_at": "2026-12-06T15:50:08",
-      "ai_summary": "黄仁勋出席美国众议院听证会，就英伟达在人工智能领域的技术发展和市场影响作证。听证会聚焦于AI技术的监管、竞争格局及对国家安全的影响。黄仁勋作为英伟达创始人兼CEO，被问及公司技术对全球科技竞争的作用。他强调英伟达致力于推动AI创新，同时支持合理的监管框架以确保技术安全与公平竞争。听证会持续数小时，多位议员就AI伦理、数据隐私及技术出口等问题提出质询。",
-      "summary_source": "local_fallback"
+      "ai_summary": "",
+      "summary_source": "cloud_failed",
+      "summary_failed": true
     },
     {
       "id": "f5b71115-bbc6-4647-84c8-e35fa9bdf2b3",
@@ -3459,7 +3738,7 @@
       "published_at": "2026-12-06T15:39:07",
       "published_parsed": null,
       "fetched_at": "2026-12-06T15:39:07.054474",
-      "status": "local_fallback",
+      "status": "fallback",
       "date_inferred": true,
       "score": 3,
       "category": "其他要闻",
@@ -3471,8 +3750,9 @@
         "Personal Agent"
       ],
       "tagged_at": "2026-12-06T15:50:10",
-      "ai_summary": "Personal Agent 项目通过提供情感陪伴服务，探索AI在人际互动中的新应用场景。该项目由100个AI创业者之一发起，旨在利用人工智能技术满足用户在情感需求方面的需求。其核心在于通过自然语言处理和情感计算技术，实现与用户的情感交流与支持。目前，该项目已进入实际应用阶段，为用户提供个性化的陪伴体验。",
-      "summary_source": "local_fallback"
+      "ai_summary": "",
+      "summary_source": "cloud_failed",
+      "summary_failed": true
     },
     {
       "id": "61dfd602-4c1d-4c64-8656-423fc6d47064",
@@ -3486,7 +3766,7 @@
       "published_at": "2026-12-06T15:32:46",
       "published_parsed": null,
       "fetched_at": "2026-12-06T15:32:46.975222",
-      "status": "local_fallback",
+      "status": "fallback",
       "date_inferred": true,
       "score": 3,
       "category": "其他要闻",
@@ -3498,8 +3778,9 @@
         "智能诊断"
       ],
       "tagged_at": "2026-12-06T15:50:14",
-      "ai_summary": "近日，一位养猫人士因猫咪生病产生万元医疗费用，引发对AI养宠产业的关注。目前市场上已出现陪伴机器人、智能喂食器、健康监测设备等产品，部分企业还提供AI诊断服务。这些技术通过数据分析和智能提醒，帮助主人更好地照顾宠物。随着养宠人群增加，AI养宠市场逐渐扩大，但相关产品仍处于发展初期，技术成熟度和用户接受度有待提升。",
-      "summary_source": "local_fallback"
+      "ai_summary": "",
+      "summary_source": "cloud_failed",
+      "summary_failed": true
     },
     {
       "id": "9478782c-53d8-41b3-889e-818ebcbad95b",
@@ -3513,7 +3794,7 @@
       "published_at": "2026-12-06T15:32:46",
       "published_parsed": null,
       "fetched_at": "2026-12-06T15:32:46.973850",
-      "status": "local_fallback",
+      "status": "fallback",
       "date_inferred": true,
       "score": 3,
       "category": "其他要闻",
@@ -3525,8 +3806,9 @@
         "利率"
       ],
       "tagged_at": "2026-12-06T15:50:12",
-      "ai_summary": "年末以来，中小银行持续推出存款降息措施，部分长期限存款产品的利率已低于国有大型银行同类产品，出现利率倒挂现象。多家地方性银行调整了定期存款和大额存单的利率，下调幅度在0.1%至0.5%之间。市场分析认为，此举主要受制于年末流动性压力及净息差收窄的影响。存款利率调整对储户收益产生一定影响，同时也反映出中小银行在竞争中的策略变化。",
-      "summary_source": "local_fallback"
+      "ai_summary": "",
+      "summary_source": "cloud_failed",
+      "summary_failed": true
     },
     {
       "id": "34407a27-277f-42d8-8341-9b4929b30095",
@@ -3540,7 +3822,7 @@
       "published_at": "2026-12-06T14:58:53",
       "published_parsed": null,
       "fetched_at": "2026-12-06T14:58:53.773758",
-      "status": "local_fallback",
+      "status": "fallback",
       "date_inferred": true,
       "score": 6,
       "category": "其他要闻",
@@ -3552,8 +3834,9 @@
         "Salesforce"
       ],
       "tagged_at": "2026-12-06T15:50:16",
-      "ai_summary": "第四范式发布财报，展示其盈利前景，并将自身定位为AI时代的Salesforce。公司表示，随着AI技术的深入应用，其在企业服务领域持续扩展，推动业务增长。财报数据显示，公司收入稳步上升，客户数量不断增加，显示出市场对其解决方案的认可。第四范式强调，未来将继续加大在AI研发和行业应用上的投入，以巩固其在智能商业领域的领先地位。",
-      "summary_source": "local_fallback"
+      "ai_summary": "",
+      "summary_source": "cloud_failed",
+      "summary_failed": true
     },
     {
       "id": "90b33932-9215-4307-8a49-b3933dcadda8",
@@ -3567,10 +3850,10 @@
       "published_at": "2026-12-06T04:00:12",
       "published_parsed": null,
       "fetched_at": "2026-12-06T04:00:12.316028",
-      "status": "local_fallback",
+      "status": "fallback",
       "score": 3,
       "category": "其他要闻",
-      "ai_summary": "美银发布报告指出，当前市场出现了一些与2008年金融危机及日本房地产泡沫破裂前相似的信号，引发投资者关注。报告提到，部分资产价格快速上涨，杠杆使用增加，以及市场情绪过度乐观，可能预示潜在风险。美银提醒市场参与者需警惕这些迹象，避免重蹈历史覆辙。",
+      "ai_summary": "",
       "date_inferred": true,
       "relevance": true,
       "ai_category": "投资参考",
@@ -3580,17 +3863,18 @@
         "金融危机"
       ],
       "tagged_at": "2026-12-06T15:51:48",
-      "summary_source": "local_fallback"
+      "summary_source": "cloud_failed",
+      "summary_failed": true
     }
   ],
   "meta": {
     "date": "2026-12-06",
-    "updated_at": "2026-12-06T16:23:54",
+    "updated_at": "2026-12-06T17:02:09",
     "created_at": "2026-12-06T14:55:32",
-    "item_count": 113,
+    "item_count": 123,
     "last_run_new_items": 10,
-    "last_run_raw_fetched": 246,
-    "last_run_skipped_known": 85,
+    "last_run_raw_fetched": 226,
+    "last_run_skipped_known": 69,
     "last_run_skipped_discarded": 126,
     "dedup_threshold": 0.5,
     "dedup_removed": 1,
@@ -3616,15 +3900,15 @@
       }
     ],
     "rebucket_enabled": true,
-    "rebucket_at": "2026-12-06T16:23:54",
-    "rebucket_pool_size": 109,
+    "rebucket_at": "2026-12-06T17:02:09",
+    "rebucket_pool_size": 119,
     "rebucket_counts": {
       "must-read": 10,
-      "AI前沿": 20,
+      "AI前沿": 21,
       "大国博弈": 3,
       "产业趋势": 7,
       "投资参考": 10,
-      "其他要闻": 59,
+      "其他要闻": 68,
       "noise": 4
     }
   },
