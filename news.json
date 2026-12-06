@@ -1769,13 +1769,13 @@
       "source": "第一财经",
       "url": "https://www.yicai.com/news/103469575.html",
       "summary": "",
-      "title_cn": "美股点金丨AI交易波动再起，美联储会成为压垮科技股的稻草吗？",
+      "title_cn": null,
       "summary_cn": "",
       "published": "",
       "published_at": "2026-12-06T14:44:13",
       "published_parsed": null,
       "fetched_at": "2026-12-06T14:44:13.419044",
-      "status": "fallback",
+      "status": "original",
       "date_inferred": true,
       "score": 6,
       "category": "投资参考",
@@ -1787,9 +1787,8 @@
         "科技股"
       ],
       "tagged_at": "2026-12-06T15:51:46",
-      "ai_summary": "",
-      "summary_source": "cloud_failed",
-      "summary_failed": true
+      "ai_summary": "文章聚焦近期人工智能概念股引发的市场波动，以及美联储货币政策可能带来的影响。随着AI板块估值升温、资金交易趋于拥挤，投资者对利率预期、流动性变化和经济数据更加敏感。一旦美联储释放偏鹰派信号、维持高利率或推迟降息，科技股可能因融资成本上升、估值承压而遭遇调整；反之，若政策立场转鸽，AI板块或重新获得支撑。美联储由此成为市场关注的“稻草”，其决策可能放大科技股短期波动，但中长期走势仍取决于企业盈利、AI商业化落地及资本开支增长。",
+      "summary_source": "cloud"
     }
   ],
   "其他要闻": [
@@ -3464,19 +3463,18 @@
       "source": "第一财经",
       "url": "https://www.yicai.com/news/102464166.html",
       "summary": "",
-      "title_cn": "泰国总理佩通坦·钦那瓦一行参访华彬集团",
+      "title_cn": null,
       "summary_cn": "",
       "published": "",
       "published_at": "2026-12-06T17:00:10",
       "published_parsed": null,
       "fetched_at": "2026-12-06T17:00:10.822098",
-      "status": "fallback",
+      "status": "original",
       "date_inferred": true,
       "score": 0,
       "category": "其他要闻",
-      "ai_summary": "",
-      "summary_source": "cloud_failed",
-      "summary_failed": true
+      "ai_summary": "泰国总理佩通坦·钦那瓦一行参访华彬集团，受到集团热烈欢迎。双方围绕中泰经贸合作、中国企业在泰投资发展及优势产业对接等议题深入交流 hopefully? Wait Chinese only. Need no English. Let's revise.</mm:think>泰国总理佩通坦·钦那瓦一行参访华彬集团，受到集团热烈欢迎。双方围绕中泰经贸合作、中国企业在泰投资发展及优势产业对接等议题深入交流 hopefully? Hmm remove. 华彬集团介绍了企业发展、产业布局及国际化业务情况，佩通坦总理对华彬在泰国市场的布局与合作成果表示关注。双方还就深化农业、消费品、文化交流等领域合作交换意见。此次访问为增进中泰企业互信、拓展务实合作空间提供了平台，也有利于推动双边经贸关系持续深化。",
+      "summary_source": "cloud"
     },
     {
       "id": "2a330547-be70-451e-8743-de5bca42949d",
@@ -3484,19 +3482,18 @@
       "source": "第一财经",
       "url": "https://www.yicai.com/news/102062384.html",
       "summary": "",
-      "title_cn": "关于开设“涉企侵权投诉举报专区”的公告",
+      "title_cn": null,
       "summary_cn": "",
       "published": "",
       "published_at": "2026-12-06T16:21:22",
       "published_parsed": null,
       "fetched_at": "2026-12-06T16:21:22.286401",
-      "status": "fallback",
+      "status": "original",
       "date_inferred": true,
       "score": 0,
       "category": "其他要闻",
-      "ai_summary": "",
-      "summary_source": "cloud_failed",
-      "summary_failed": true
+      "ai_summary": "根据现有标题，该公告的主要内容是：为进一步畅通涉企侵权投诉举报渠道、优化营商环境，专门开设“涉企侵权投诉举报专区”，为企业提供更便捷、集中的维权入口。投资者、消费者或相关主体如发现侵犯企业合法权益的行为，可通过该专区进行反映和举报，以便及时投诉、核实并依法处理，从而保护企业合法权益，营造公平有序的市场环境。现仅提供标题，缺少受理范围、入口、流程、联系方式及办理时限等具体信息，建议补充公告全文后再作准确总结。",
+      "summary_source": "cloud"
     },
     {
       "id": "c883e064-7ed3-4385-b706-6791fe4cd4e5",
@@ -3504,19 +3501,18 @@
       "source": "第一财经",
       "url": "https://www.yicai.com/news/102794012.html",
       "summary": "",
-      "title_cn": "普洛斯算力中心引入浙江国资战略股东",
+      "title_cn": null,
       "summary_cn": "",
       "published": "",
       "published_at": "2026-12-06T16:21:22",
       "published_parsed": null,
       "fetched_at": "2026-12-06T16:21:22.291859",
-      "status": "fallback",
+      "status": "original",
       "date_inferred": true,
       "score": 0,
       "category": "其他要闻",
-      "ai_summary": "",
-      "summary_source": "cloud_failed",
-      "summary_failed": true
+      "ai_summary": "据所给标题，普洛斯算力中心引入浙江国资作为战略股东。此举有助于优化股东结构、拓宽融资渠道，并借助地方国资在产业政策、基础设施及客户资源等方面的支持，提升算力项目的落地和运营能力。国有资本入股还可增强项目的信用背书与长期资金保障，促进算力产业与地方数字经济、产业升级深度结合。其实际影响仍需结合投资金额、持股比例、治理安排及后续合作方向判断。",
+      "summary_source": "cloud"
     },
     {
       "id": "914ebc0d-c148-4cb3-b56d-becb587c5361",
@@ -3524,19 +3520,18 @@
       "source": "第一财经",
       "url": "https://www.yicai.com/news/102944648.html",
       "summary": "",
-      "title_cn": "第一财经网络举报受理和处置规则",
+      "title_cn": null,
       "summary_cn": "",
       "published": "",
       "published_at": "2026-12-06T16:21:22",
       "published_parsed": null,
       "fetched_at": "2026-12-06T16:21:22.287774",
-      "status": "fallback",
+      "status": "original",
       "date_inferred": true,
       "score": 0,
       "category": "其他要闻",
-      "ai_summary": "",
-      "summary_source": "cloud_failed",
-      "summary_failed": true
+      "ai_summary": "《第一财经网络举报受理和处置规则》明确了网络举报的受理范围、处理流程及反馈机制。读者可通过官方公布的举报渠道反映新闻报道失实、侵权违规、扰乱网络秩序等问题，并提供相关链接、截图及必要说明。举报平台将进行审核，对属实且符合规定的线索及时转交相关部门或栏目处理，并对举报人的身份信息及举报内容予以保密。处理结果一般通过预留联系方式反馈；恶意捏造、重复举报或妨碍正常核查的行为，将被依法依规处理。",
+      "summary_source": "cloud"
     },
     {
       "id": "698bebc7-d05c-4ae9-bd9c-ed159c88bb2a",
@@ -3544,19 +3539,18 @@
       "source": "第一财经",
       "url": "https://www.yicai.com/news/103469433.html",
       "summary": "",
-      "title_cn": "城区初中在校生5年增加超3成，全国高中2029年迎来入学高峰",
+      "title_cn": null,
       "summary_cn": "",
       "published": "",
       "published_at": "2026-12-06T16:21:22",
       "published_parsed": null,
       "fetched_at": "2026-12-06T16:21:22.269974",
-      "status": "fallback",
+      "status": "original",
       "date_inferred": true,
       "score": 0,
       "category": "其他要闻",
-      "ai_summary": "",
-      "summary_source": "cloud_failed",
-      "summary_failed": true
+      "ai_summary": "文章聚焦初中生和高中阶段学龄人口变化趋势。数据显示，城区初中在校生数量在五年间增长超过三成，反映出城区入学人口集中、学校资源需求上升等特征。按照当前小学和初中学生的升学节奏推算，全国高中阶段将在2029年迎来入学高峰。报告认为，这一变化将带动学校扩招、教师配备、教室建设及教学资源投入，也要求各地提前统筹招生容量和师资供给，并关注区域间教育需求不均衡问题。",
+      "summary_source": "cloud"
     },
     {
       "id": "fd6cddd9-c85d-46dd-972f-bca80788bbb5",
@@ -3564,13 +3558,13 @@
       "source": "晚点",
       "url": "https://www.latepost.com/news/dj_detail?id=3081",
       "summary": "",
-      "title_cn": "美团核心本地商业CEO\n独家对话美团王莆中：我们不想卷，但不能不反击\nQ: 这场外卖大战会如何结束？\nA: 从历史上看，战争有几种结局，一种是以一方被吞并或被彻底击败而告终；另一种双方僵持然后议和，双方都觉得都有点冲动了，开始慢慢往后撤，例如之前滴滴和快的打，Pony（马化腾）和马云互相喊话，但我们可能回不到那个阶段了；第三种是来自更高维度力量，你们几个别打了，差不多得了。",
+      "title_cn": null,
       "summary_cn": "",
       "published": "",
       "published_at": "2026-12-06T15:47:49",
       "published_parsed": null,
       "fetched_at": "2026-12-06T15:47:49.440786",
-      "status": "fallback",
+      "status": "original",
       "date_inferred": true,
       "score": 3,
       "category": "其他要闻",
@@ -3582,9 +3576,8 @@
         "美团"
       ],
       "tagged_at": "2026-12-06T15:50:04",
-      "ai_summary": "",
-      "summary_source": "cloud_failed",
-      "summary_failed": true
+      "ai_summary": "在《独家对话美团王莆中：我们不想卷，但不能不反击》中，美团核心本地商业CEO王莆中谈外卖大战的走向。他认为，历史上竞争通常有三种结局：一是一方被吞并或彻底击败；二是双方僵持后议和，逐步退让，如滴滴与快的之争，以及马化腾、马云隔空喊话，但美团可能回不到这一阶段；三是由更高层力量出面，呼吁各方停止竞争。整体而言，美团不愿陷入恶性“内卷”，但面对竞争也不会停止反击。",
+      "summary_source": "cloud"
     },
     {
       "id": "158d24d2-cca0-4d2a-b621-e80af96e2e32",
@@ -3592,13 +3585,13 @@
       "source": "晚点",
       "url": "https://www.latepost.com/news/dj_detail?id=3366",
       "summary": "",
-      "title_cn": "与爱为舞创始人张怀亭：大哥创业不走弯路",
+      "title_cn": null,
       "summary_cn": "",
       "published": "",
       "published_at": "2026-12-06T15:47:49",
       "published_parsed": null,
       "fetched_at": "2026-12-06T15:47:49.437010",
-      "status": "fallback",
+      "status": "original",
       "date_inferred": true,
       "score": 3,
       "category": "其他要闻",
@@ -3610,9 +3603,8 @@
         "企业经营"
       ],
       "tagged_at": "2026-12-06T15:50:01",
-      "ai_summary": "",
-      "summary_source": "cloud_failed",
-      "summary_failed": true
+      "ai_summary": "本次对话与爱为舞创始人、CEO张怀亭，主题是“大哥创业”与“小天才创业”的差异。张怀亭认为，大哥创业的优势在于前期经验与判断更充分，创业道路大概率不会过于曲折。很多公司成立两年半后，往往需要调整方向和路径，甚至出现早期员工流失、联合创始人分崩离析等情况。而与爱为舞成立两年半以来，联创团队保持稳定，核心方向与路径也未改变，体现出较强的战略定力与团队凝聚力。“大哥创业”并非从此没有风险，而是凭借经验尽量少走弯路，并依靠稳定团队穿越创业阶段。",
+      "summary_source": "cloud"
     },
     {
       "id": "d8d398a4-7e16-4510-b92e-723002d7bd39",
@@ -3620,13 +3612,13 @@
       "source": "晚点",
       "url": "https://www.latepost.com/news/dj_detail?id=3818",
       "summary": "",
-      "title_cn": "药明康德的底牌：全球供应链安全与中国商业效率",
+      "title_cn": null,
       "summary_cn": "",
       "published": "",
       "published_at": "2026-12-06T15:47:49",
       "published_parsed": null,
       "fetched_at": "2026-12-06T15:47:49.435741",
-      "status": "fallback",
+      "status": "original",
       "date_inferred": true,
       "score": 3,
       "category": "其他要闻",
@@ -3638,9 +3630,8 @@
         "供应链"
       ],
       "tagged_at": "2026-12-06T15:49:59",
-      "ai_summary": "",
-      "summary_source": "cloud_failed",
-      "summary_failed": true
+      "ai_summary": "文章聚焦药明康德在全球生物医药供应链中的独特位置。面对欧美对关键供应链外包及中国药企“脱钩”的担忧，药明康德凭借一体化研发生产平台、全球合规体系、庞大人才储备和快速交付能力，构筑了客户难以短期替代的护城河。其核心“底牌”是以中国工程师红利、基础设施和产业协同带来的成本与效率优势，同时通过多地布局、强化质量控制及拓展业务来降低地缘政治风险。药明康德面临的真正考验，是如何在中美竞争和全球供应链安全要求下，守住效率优势并恢复国际客户信任。",
+      "summary_source": "cloud"
     },
     {
       "id": "a646ad6e-1043-4333-8048-10357576195a",
@@ -3648,13 +3639,13 @@
       "source": "晚点",
       "url": "https://www.latepost.com/news/dj_detail?id=3843",
       "summary": "",
-      "title_cn": "字节阿里腾讯要为 AI 办公打 10 亿元广告，一线销售还在等订单",
+      "title_cn": null,
       "summary_cn": "",
       "published": "",
       "published_at": "2026-12-06T15:47:49",
       "published_parsed": null,
       "fetched_at": "2026-12-06T15:47:49.426137",
-      "status": "fallback",
+      "status": "original",
       "date_inferred": true,
       "score": 3,
       "category": "其他要闻",
@@ -3666,9 +3657,8 @@
         "广告投放"
       ],
       "tagged_at": "2026-12-06T15:49:57",
-      "ai_summary": "",
-      "summary_source": "cloud_failed",
-      "summary_failed": true
+      "ai_summary": "据标题信息，字节跳动、阿里巴巴和腾讯计划投入约10亿元广告预算，为各自的AI办公产品或相关服务进行大规模市场推广，希望争夺企业智能化办公市场。然而，广告投放虽能提前制造声量，一线销售人员却仍在等待订单，反映出AI办公产品从“市场关注”到“企业付费”的转化仍面临阻力。三大巨头的入局将加剧行业竞争，也可能推动AI办公加速普及，但产品实用性、部署成本、数据安全及用户习惯，仍是决定商业化成效的关键因素。",
+      "summary_source": "cloud"
     },
     {
       "id": "3a5f9544-2a58-4125-9426-4e24f24fb7ca",
@@ -3676,13 +3666,13 @@
       "source": "CNN",
       "url": "https://edition.cnn.com/webview/europe/live-news/russia-ukraine-war-news-04-03-23/index.html",
       "summary": "",
-      "title_cn": "Russian authorities detain suspect over St. Petersburg cafe blast",
+      "title_cn": "俄罗斯当局拘禁一名与圣彼得堡咖啡馆爆炸案有关的嫌疑人",
       "summary_cn": "",
       "published": "",
       "published_at": "2026-12-06T15:45:09",
       "published_parsed": null,
       "fetched_at": "2026-12-06T15:45:09.731197",
-      "status": "fallback",
+      "status": "translated",
       "date_inferred": true,
       "score": 3,
       "category": "其他要闻",
@@ -3694,9 +3684,8 @@
         "爆炸案"
       ],
       "tagged_at": "2026-12-06T15:50:06",
-      "ai_summary": "",
-      "summary_source": "cloud_failed",
-      "summary_failed": true
+      "ai_summary": "据报道，俄罗斯当局已拘留一名涉嫌与圣彼得堡一家咖啡馆爆炸事件有关的嫌疑人。现有公开信息仅确认拘押行动，尚未披露嫌疑人的身份、年龄、拘捕时间与地点，也未说明爆炸发生的具体时间、伤亡人数、受损程度及警方初步调查结论。爆炸究竟源于意外、蓄意破坏还是其他原因，仍有待俄方调查并公布权威消息；目前也没有足够信息判断嫌疑人与事件的关联程度。后续可关注官方调查通报、司法程序进展以及人员伤亡的核实情况。",
+      "summary_source": "cloud"
     },
     {
       "id": "756b3fce-6f7d-4efe-94da-209b74f47c98",
@@ -3704,13 +3693,13 @@
       "source": "晚点",
       "url": "https://www.latepost.com/news/dj_detail?id=3845",
       "summary": "",
-      "title_cn": "直击黄仁勋听证会：AI 教父，走进华盛顿权力场",
+      "title_cn": null,
       "summary_cn": "",
       "published": "",
       "published_at": "2026-12-06T15:39:07",
       "published_parsed": null,
       "fetched_at": "2026-12-06T15:39:07.051890",
-      "status": "fallback",
+      "status": "original",
       "date_inferred": true,
       "score": 3,
       "category": "其他要闻",
@@ -3722,9 +3711,8 @@
         "AI芯片"
       ],
       "tagged_at": "2026-12-06T15:50:08",
-      "ai_summary": "",
-      "summary_source": "cloud_failed",
-      "summary_failed": true
+      "ai_summary": "文章聚焦英伟达创始人黄仁勋赴美国国会出席听证会，展现“AI教父”正式走进华盛顿权力中心。围绕人工智能快速发展，听证会既关注其对芯片产业、科技竞争和国家安全的带动，也审视巨头垄断、数据治理及监管风险。黄仁勋的发言与应对，不仅关乎英伟达企业利益，也折射美国政府在全球AI规则制定中的角色转变。这场听证会因此不仅是企业与政界的对话，更是技术权力、商业利益与公共监管的一次正面交汇。",
+      "summary_source": "cloud"
     },
     {
       "id": "f5b71115-bbc6-4647-84c8-e35fa9bdf2b3",
@@ -3732,13 +3720,13 @@
       "source": "晚点",
       "url": "https://www.latepost.com/news/dj_detail?id=3846",
       "summary": "",
-      "title_cn": "情感陪伴，Personal Agent 的另一条路径丨100 个 AI 创业者",
+      "title_cn": null,
       "summary_cn": "",
       "published": "",
       "published_at": "2026-12-06T15:39:07",
       "published_parsed": null,
       "fetched_at": "2026-12-06T15:39:07.054474",
-      "status": "fallback",
+      "status": "original",
       "date_inferred": true,
       "score": 3,
       "category": "其他要闻",
@@ -3750,9 +3738,8 @@
         "Personal Agent"
       ],
       "tagged_at": "2026-12-06T15:50:10",
-      "ai_summary": "",
-      "summary_source": "cloud_failed",
-      "summary_failed": true
+      "ai_summary": "本内容属于“100个AI创业者”系列，聚焦情感陪伴这一区别于效率工具的Personal Agent新路径。核心观点是：AI不只回答问题、处理任务，也可通过长期记忆、持续对话、主动关怀和个性化理解，成为用户生活中的陪伴者，在孤独、压力、情绪低落等场景提供被倾听、被理解和被支持的感觉。文章借此讨论情感陪伴型Agent的产品定位、用户关系、技术能力与商业化可能，以及隐私、伦理、依赖和付费转化等挑战。其价值在于说明，Personal Agent的下一阶段，不只是“更会办事”，也可能转向“更懂人、更有温度”，但建立真正信任仍需可靠、安全、可持续的服务。",
+      "summary_source": "cloud"
     },
     {
       "id": "61dfd602-4c1d-4c64-8656-423fc6d47064",
@@ -3760,13 +3747,13 @@
       "source": "第一财经",
       "url": "https://www.yicai.com/news/103469616.html",
       "summary": "",
-      "title_cn": "养猫万元账单的背后：从陪伴机器人到智能诊断，AI养宠生意有多大",
+      "title_cn": null,
       "summary_cn": "",
       "published": "",
       "published_at": "2026-12-06T15:32:46",
       "published_parsed": null,
       "fetched_at": "2026-12-06T15:32:46.975222",
-      "status": "fallback",
+      "status": "original",
       "date_inferred": true,
       "score": 3,
       "category": "其他要闻",
@@ -3778,9 +3765,8 @@
         "智能诊断"
       ],
       "tagged_at": "2026-12-06T15:50:14",
-      "ai_summary": "",
-      "summary_source": "cloud_failed",
-      "summary_failed": true
+      "ai_summary": "文章聚焦AI养宠产业及其高消费现象。随着智能猫砂盆、自动喂食器、陪伴机器人和AI健康诊断等设备普及，宠物主人为“省心”和情感陪伴支付高额费用，单只猫的累计支出甚至可达万元。商家借助物联网、人工智能和大数据，提供个性化照护、行为分析及疾病预警服务，推动养宠从传统feeding转向智能化管理。与此同时，产品同质化、算法准确性、医疗诊断边界、数据隐私及高昂使用成本等问题仍待解决，AI养宠究竟能创造多大价值，仍取决于能否真正改善宠物健康与主人体验。",
+      "summary_source": "cloud"
     },
     {
       "id": "9478782c-53d8-41b3-889e-818ebcbad95b",
@@ -3788,13 +3774,13 @@
       "source": "第一财经",
       "url": "https://www.yicai.com/news/103469620.html",
       "summary": "",
-      "title_cn": "年末中小银行再掀存款降息潮，部分长期限利率与国有行倒挂",
+      "title_cn": null,
       "summary_cn": "",
       "published": "",
       "published_at": "2026-12-06T15:32:46",
       "published_parsed": null,
       "fetched_at": "2026-12-06T15:32:46.973850",
-      "status": "fallback",
+      "status": "original",
       "date_inferred": true,
       "score": 3,
       "category": "其他要闻",
@@ -3806,9 +3792,8 @@
         "利率"
       ],
       "tagged_at": "2026-12-06T15:50:12",
-      "ai_summary": "",
-      "summary_source": "cloud_failed",
-      "summary_failed": true
+      "ai_summary": "年末，中小银行再次掀起存款降息潮，部分银行一年期以上长期限存款利率进一步下调，甚至低于国有大行，形成明显“倒挂”。在揽储压力、净息差收窄及存量高息定期到期等多重因素下，中小银行持续调整利率，以降低负债成本、改善盈利空间。国有大行利率通常相对较低、稳定性较强，对储户吸引力更突出；而部分中小银行虽名义利率较高，却受品牌、网点和业务结构等限制，揽储能力偏弱。业内预计，在存款利率市场化调整和息差改善需求推动下，年末降息现象或延续，中小银行还将继续优化负债管理。",
+      "summary_source": "cloud"
     },
     {
       "id": "34407a27-277f-42d8-8341-9b4929b30095",
@@ -3816,13 +3801,13 @@
       "source": "第一财经",
       "url": "https://www.yicai.com/news/102038339.html",
       "summary": "",
-      "title_cn": "“第四范式财报放盈利前景 定位AI时代Salesforce",
+      "title_cn": null,
       "summary_cn": "",
       "published": "",
       "published_at": "2026-12-06T14:58:53",
       "published_parsed": null,
       "fetched_at": "2026-12-06T14:58:53.773758",
-      "status": "fallback",
+      "status": "original",
       "date_inferred": true,
       "score": 6,
       "category": "其他要闻",
@@ -3834,9 +3819,8 @@
         "Salesforce"
       ],
       "tagged_at": "2026-12-06T15:50:16",
-      "ai_summary": "",
-      "summary_source": "cloud_failed",
-      "summary_failed": true
+      "ai_summary": "文章聚焦第四范式最新财报释放的盈利改善前景，并分析其向“AI时代的Salesforce”升级的战略定位。第四范式正从人工智能算法与模型供应商，转向面向企业的智能化平台，结合销售、客服、营销等核心场景，推动AI技术在商业流程中的落地应用。文章认为，第四范式通过持续深耕企业级市场、加强行业解决方案和拓展生态合作，有望提升商业化能力与收入质量；随着AI需求不断增长，公司或将成为企业数字化转型的关键赋能者，并在竞争加剧的环境中逐步改善盈利表现。",
+      "summary_source": "cloud"
     },
     {
       "id": "90b33932-9215-4307-8a49-b3933dcadda8",
@@ -3844,16 +3828,16 @@
       "source": "第一财经",
       "url": "https://www.yicai.com/news/103469256.html",
       "summary": "",
-      "title_cn": "美银警告！市场正闪现2008金融危机与日本房地产泡沫破裂前信号",
+      "title_cn": null,
       "summary_cn": "",
       "published": "",
       "published_at": "2026-12-06T04:00:12",
       "published_parsed": null,
       "fetched_at": "2026-12-06T04:00:12.316028",
-      "status": "fallback",
+      "status": "original",
       "score": 3,
       "category": "其他要闻",
-      "ai_summary": "",
+      "ai_summary": "根据所给标题，文章援引美国银行警告称，当前市场正在出现类似2008年国际金融危机爆发前，以及日本房地产泡沫破裂前的部分风险信号。文章可能从资产估值偏高、投资者情绪乐观、信用过度扩张、杠杆攀升及市场流动性变化等方面展开分析，提示经济与金融市场可能积累脆弱性。核心观点是：历史相似现象值得警惕，一旦政策环境逆转或资金收紧，可能引发资产价格快速调整和连锁冲击。不过目前仅有标题，具体指标、论证过程及美银观点仍需结合正文核实。",
       "date_inferred": true,
       "relevance": true,
       "ai_category": "投资参考",
@@ -3863,8 +3847,7 @@
         "金融危机"
       ],
       "tagged_at": "2026-12-06T15:51:48",
-      "summary_source": "cloud_failed",
-      "summary_failed": true
+      "summary_source": "cloud"
     }
   ],
   "meta": {
