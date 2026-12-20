@@ -1,69 +1,119 @@
 {
   "must-read": [
     {
-      "id": "54011393-5a80-4fe7-be15-8ca80dd61229",
-      "title": "How Iran fought back",
-      "source": "Financial Times",
-      "url": "https://ig.ft.com/iran-fightback?syn-25a6b1a6=1",
-      "summary": "The US and Israeli assaults have left Tehran badly damaged. But these are the reasons it is still fighting",
-      "title_cn": "伊朗如何反击",
-      "summary_cn": "美国和以色列的袭击使德黑兰遭受严重破坏。但这些也正是它仍在战斗的原因。",
-      "published": "Sun, 20 Dec 2026 05:00:02 GMT",
-      "published_at": "2026-12-20T13:00:02+08:00",
+      "id": "476eda24-6c76-4e1d-bf0d-5bc8026123c7",
+      "title": "香港IPO热潮降温，600宗交易悬而未决",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+      "summary": "Hong Kong’s biggest fundraising boom in years is losing steam, raising questions over whether the city can sustain its revival as a global listing hub as the artificial intelligence trade falters and regulatory scrutiny intensifies.",
+      "title_cn": "香港IPO热潮降温，600宗交易悬而未决",
+      "summary_cn": "香港多年来规模最大的融资热潮正逐渐降温。随着人工智能产业陷入困境、监管审查日益加强，香港能否维持其作为全球上市中心的复苏势头，也因此受到质疑。",
+      "published": "Sun, 20 Dec 2026 01:00:00 GMT",
+      "published_at": "2026-12-20T09:00:00+08:00",
       "published_parsed": [
         2026,
         12,
         20,
-        5,
+        1,
         0,
-        2,
+        0,
         6,
         354,
         0
       ],
-      "fetched_at": "2026-12-20T17:00:32+08:00",
+      "fetched_at": "2026-12-20T11:00:26+08:00",
       "status": "translated",
       "is_opinion": false,
       "category": "must-read",
       "is_paywalled": true,
       "kw_strong": [
-        "iran"
+        "IPO",
+        "ipo"
       ],
       "kw_weak": [
-        "US",
-        "us"
+        "IPO",
+        "artificial intelligence",
+        "trade"
       ],
       "score_tier": 3,
-      "source_weight": 3.0,
-      "score_base": 9.0,
-      "time_factor": 1.0,
-      "hours_ago": 4.56,
-      "score": 9.0,
+      "source_weight": 2.0,
+      "score_base": 6.0,
+      "time_factor": 0.8,
+      "hours_ago": 11.58,
+      "score": 4.8,
       "category_evidence": {
         "strong_hits": [
-          "iran"
+          "IPO",
+          "ipo"
         ],
         "strong_title_hits": [
-          "iran"
+          "IPO",
+          "ipo"
+        ],
+        "weak_hits": []
+      },
+      "must_read_reason": "score=4.8 = tier3×w2.0×tf0.8; strong=IPO,ipo",
+      "paywalled": true,
+      "rank": 4,
+      "published_cn": "12-20 09:00",
+      "why": "Bloomberg 独家，9 小时前，今天还没见别家跟进",
+      "conflict": false,
+      "i": 5,
+      "ai_summary": "香港近年来规模最大的筹资热潮正逐渐降温。随着人工智能产业陷入困境、监管审查日益加强，人们开始质疑，这座城市能否维持其作为全球上市中心的复苏势头。",
+      "summary_source": "cloud"
+    },
+    {
+      "id": "8bf18411-84de-4b28-bc3c-6ae4f26ba990",
+      "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
+      "source": "爱范儿",
+      "url": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "数学进入了一个新纪元。",
+      "title_cn": null,
+      "summary_cn": "数学进入了一个新纪元。",
+      "published": "Sun, 20 Dec 2026 03:11:08 +0000",
+      "published_at": "2026-12-20T11:11:08+08:00",
+      "published_parsed": [
+        2026,
+        12,
+        20,
+        3,
+        11,
+        8,
+        6,
+        354,
+        0
+      ],
+      "fetched_at": "2026-12-20T17:00:26+08:00",
+      "status": "original",
+      "is_opinion": false,
+      "category": "must-read",
+      "is_paywalled": false,
+      "kw_strong": [
+        "openai"
+      ],
+      "kw_weak": [
+        "AI",
+        "ai"
+      ],
+      "score_tier": 3,
+      "source_weight": 2.0,
+      "score_base": 6.0,
+      "time_factor": 0.8,
+      "hours_ago": 9.4,
+      "score": 4.8,
+      "category_evidence": {
+        "strong_hits": [
+          "openai"
+        ],
+        "strong_title_hits": [
+          "openai"
         ],
         "weak_hits": [
-          "us"
+          "ai"
         ]
       },
-      "must_read_reason": "score=9.0 = tier3×w3.0×tf1.0; strong=iran",
-      "ai_summary": "美国和以色列的袭击使德黑兰遭到严重破坏，但它仍在战斗的原因如下。",
-      "paywalled": true,
-      "summary_source": "cloud",
-      "cluster_conflict": false,
-      "cluster_id": "c1",
-      "cluster_size": 2,
-      "cluster_sources": [
-        "Financial Times"
-      ],
-      "cluster_cross_source": false,
-      "cluster_score": 9.0,
-      "cluster_primary": true,
-      "cluster_label": "伊朗如何反击"
+      "must_read_reason": "score=4.8 = tier3×w2.0×tf0.8; strong=openai",
+      "ai_summary": "数学进入了一个新纪元。"
     },
     {
       "id": "a6a279a8-d2f3-42a1-9cef-e0b3ca335b65",
@@ -106,7 +156,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 1.0,
-      "hours_ago": 2.38,
+      "hours_ago": 5.4,
       "score": 6.0,
       "category_evidence": {
         "strong_hits": [
@@ -124,22 +174,77 @@
       },
       "must_read_reason": "score=6.0 = tier3×w2.0×tf1.0; strong=大语言模型,anthropic,claude",
       "ai_summary": "针对Anthropic宣布将在下一代Opus模型中限制用户开展大语言模型预训练研究，开源社区有人推出名为MITNC（MIT + NO CLAUDE）的新许可证。",
-      "rank": 3,
+      "rank": 2,
       "published_cn": "12-20 15:10",
-      "why": "开源社区给白嫖者加了条“禁Claude”的许可，限制Anthropic训练成果，AI公司跟开发者第一次把话说开了",
+      "why": "36氪 独家，2 小时前，今天还没见别家跟进",
       "paywalled": false,
       "conflict": false,
-      "i": 4,
-      "cluster_conflict": false,
-      "cluster_id": "c2",
-      "cluster_size": 2,
-      "cluster_sources": [
-        "36氪"
+      "i": 1,
+      "summary_source": "summary_cn"
+    },
+    {
+      "id": "1a53a231-d29a-48bc-9cb4-94db7e7eb9b5",
+      "title": "美国在线券商罗宾汉将智能体交易功能接入ChatGPT、Grok等平台",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4119830466810118?f=rss",
+      "summary": "当地时间12月17日，美国在线券商罗宾汉（Robinhood）宣布推出智能体交易服务，用户可通过其Muse连接器及ChatGPT、Grok Bot插件，将AI智能体接入罗宾汉交易MCP服务器，用于资产研究、投资组合分析及提出或执行交易。通过Muse和ChatGPT进行的智能体交易目前均需人工批准，Grok用户则可自行选择是否启用人工审批。罗宾汉称，自今年5月推出相关服务以来，已有超过25万名客户开设智能体交易账户，智能体每日工具调用量超过1亿次。（界面）",
+      "title_cn": null,
+      "summary_cn": "当地时间12月17日，美国在线券商罗宾汉（Robinhood）宣布推出智能体交易服务，用户可通过其Muse连接器及ChatGPT、Grok Bot插件，将AI智能体接入罗宾汉交易MCP服务器，用于资产研究、投资组合分析及提出或执行交易。通过Muse和ChatGPT进行的智能体交易目前均需人工批准，Grok用户则可自行选择是否启用人工审批。罗宾汉称，自今年5月推出相关服务以来，已有超过25万名客户开设智能体交易账户，智能体每日工具调用量超过1亿次。（界面）",
+      "published": "2026-12-20 08:28:16  +0800",
+      "published_at": "2026-12-20T08:28:16+08:00",
+      "published_parsed": [
+        2026,
+        12,
+        20,
+        0,
+        28,
+        16,
+        6,
+        354,
+        0
       ],
-      "cluster_cross_source": false,
-      "cluster_score": 6.0,
-      "cluster_primary": true,
-      "cluster_label": "开源社区推出“MIT+禁止Claude”许可证，限制Anthropic使用相关成果",
+      "fetched_at": "2026-12-20T11:00:03+08:00",
+      "status": "original",
+      "is_opinion": false,
+      "category": "AI前沿",
+      "is_paywalled": false,
+      "kw_strong": [
+        "智能体",
+        "chatgpt"
+      ],
+      "kw_weak": [
+        "AI",
+        "投资",
+        "用户",
+        "ai"
+      ],
+      "score_tier": 3,
+      "source_weight": 2.0,
+      "score_base": 6.0,
+      "time_factor": 0.5,
+      "hours_ago": 12.11,
+      "score": 3.0,
+      "category_evidence": {
+        "strong_hits": [
+          "chatgpt",
+          "智能体"
+        ],
+        "strong_title_hits": [
+          "chatgpt",
+          "智能体"
+        ],
+        "weak_hits": [
+          "ai"
+        ]
+      },
+      "must_read_reason": "score=6.0 = tier3×w2.0×tf1.0; strong=智能体,chatgpt",
+      "ai_summary": "当地时间12月17日，美国在线券商罗宾汉（Robinhood）宣布推出智能体交易服务，用户可通过其Muse连接器及ChatGPT、Grok Bot插件，将AI智能体接入罗宾汉交易MCP服务器，用于资产研究、投资组合分析及提出或执行交易。",
+      "rank": 3,
+      "published_cn": "12-20 08:28",
+      "why": "券商把下单功能放进ChatGPT和Grok，散户一句话就能交易，监管还没跟上",
+      "paywalled": false,
+      "conflict": false,
+      "i": 8,
       "summary_source": "summary_cn"
     },
     {
@@ -182,229 +287,47 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 1.0,
-      "hours_ago": 4.48,
-      "score": 6.0,
-      "must_read_reason": "score=6.0 = tier3×w2.0×tf1.0; strong=财政",
+      "time_factor": 0.8,
+      "hours_ago": 7.5,
+      "score": 4.8,
+      "must_read_reason": "score=4.8 = tier3×w2.0×tf0.8; strong=财政",
       "ai_summary": "第18届中国经济年会（2026—2027）今天在北京举办。",
-      "rank": 2,
+      "rank": 3,
       "published_cn": "12-20 13:05",
-      "why": "中央财办韩文秀提出要盯住AI对就业的冲击，2.1万亿产业扩张后，下一步看配套的就业和培训安排",
+      "why": "36氪 独家，4 小时前，今天还没见别家跟进",
       "paywalled": false,
       "conflict": false,
-      "i": 1,
-      "cluster_conflict": false,
-      "cluster_id": "c3",
-      "cluster_size": 2,
-      "cluster_sources": [
-        "36氪"
-      ],
-      "cluster_cross_source": false,
-      "cluster_score": 6.0,
-      "cluster_primary": true,
-      "cluster_label": "韩文秀：关注就业结构性矛盾 加强对人工智能就业影响监测应对",
+      "i": 2,
       "summary_source": "summary_cn"
     },
     {
-      "id": "476eda24-6c76-4e1d-bf0d-5bc8026123c7",
-      "title": "香港IPO热潮降温，600宗交易悬而未决",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
-      "summary": "Hong Kong’s biggest fundraising boom in years is losing steam, raising questions over whether the city can sustain its revival as a global listing hub as the artificial intelligence trade falters and regulatory scrutiny intensifies.",
-      "title_cn": "香港IPO热潮降温，600宗交易悬而未决",
-      "summary_cn": "香港多年来规模最大的融资热潮正逐渐降温。随着人工智能产业陷入困境、监管审查日益加强，香港能否维持其作为全球上市中心的复苏势头，也因此受到质疑。",
-      "published": "Sun, 20 Dec 2026 01:00:00 GMT",
-      "published_at": "2026-12-20T09:00:00+08:00",
-      "published_parsed": [
-        2026,
-        12,
-        20,
-        1,
-        0,
-        0,
-        6,
-        354,
-        0
-      ],
-      "fetched_at": "2026-12-20T11:00:26+08:00",
-      "status": "translated",
-      "is_opinion": false,
-      "category": "must-read",
-      "is_paywalled": true,
-      "kw_strong": [
-        "IPO",
-        "ipo"
-      ],
-      "kw_weak": [
-        "IPO",
-        "artificial intelligence",
-        "trade"
-      ],
-      "score_tier": 3,
-      "source_weight": 2.0,
-      "score_base": 6.0,
-      "time_factor": 0.8,
-      "hours_ago": 8.56,
-      "score": 4.8,
-      "category_evidence": {
-        "strong_hits": [
-          "IPO",
-          "ipo"
-        ],
-        "strong_title_hits": [
-          "IPO",
-          "ipo"
-        ],
-        "weak_hits": []
-      },
-      "must_read_reason": "score=4.8 = tier3×w2.0×tf0.8; strong=IPO,ipo",
-      "paywalled": true,
-      "rank": 1,
-      "published_cn": "12-20 09:00",
-      "why": "香港积压600宗上市申请，IPO窗口转冷，发不出去的这批公司估值要往下砍",
-      "conflict": false,
-      "i": 5,
-      "ai_summary": "香港近年来规模最大的筹资热潮正逐渐降温。随着人工智能产业陷入困境、监管审查日益加强，人们开始质疑，这座城市能否维持其作为全球上市中心的复苏势头。",
-      "summary_source": "cloud",
-      "cluster_conflict": false,
-      "cluster_id": "c4",
-      "cluster_size": 2,
-      "cluster_sources": [
-        "Bloomberg"
-      ],
-      "cluster_cross_source": false,
-      "cluster_score": 4.8,
-      "cluster_primary": true,
-      "cluster_label": "香港IPO热潮降温，600宗交易悬而未决"
-    },
-    {
-      "id": "063607f3-51f3-4bcd-8837-d905209f28ab",
-      "title": "韩文秀：要扎实有序化解地方政府债务风险",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4120101744070912?f=rss",
-      "summary": "第18届中国经济年会（2026—2027）今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，要有序化解存量风险，有效防范增量风险，实现高质量发展和高水平安全良性互动。韩文秀介绍，要扎实有序化解地方政府债务风险，对地方政府隐性债务于2028年底之前清零、地方政府融资平台于2027年6月底之前退出都有明确的时间节点要求，要实施好一揽子化债方案，严防新增隐性债务、虚假化债、变相举债，建立健全政府债务管理长效机制。要针对地方政府融资平台退出后转型难的问题，优化完善相关的金融支持政策。(央视新闻)",
-      "title_cn": null,
-      "summary_cn": "第18届中国经济年会（2026—2027）今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，要有序化解存量风险，有效防范增量风险，实现高质量发展和高水平安全良性互动。韩文秀介绍，要扎实有序化解地方政府债务风险，对地方政府隐性债务于2028年底之前清零、地方政府融资平台于2027年6月底之前退出都有明确的时间节点要求，要实施好一揽子化债方案，严防新增隐性债务、虚假化债、变相举债，建立健全政府债务管理长效机制。要针对地方政府融资平台退出后转型难的问题，优化完善相关的金融支持政策。(央视新闻)",
-      "published": "2026-12-20 13:04:13  +0800",
-      "published_at": "2026-12-20T13:04:13+08:00",
-      "published_parsed": [
-        2026,
-        12,
-        20,
-        5,
-        4,
-        13,
-        6,
-        354,
-        0
-      ],
-      "fetched_at": "2026-12-20T17:00:06+08:00",
-      "status": "original",
-      "is_opinion": false,
-      "category": "must-read",
-      "is_paywalled": false,
-      "kw_strong": [
-        "融资"
-      ],
-      "kw_weak": [
-        "政策",
-        "经济",
-        "融资"
-      ],
-      "score_tier": 3,
-      "source_weight": 2.0,
-      "score_base": 6.0,
-      "time_factor": 1.0,
-      "hours_ago": 4.49,
-      "score": 6.0,
-      "must_read_reason": "score=6.0 = tier3×w2.0×tf1.0; strong=融资",
-      "ai_summary": "第18届中国经济年会（2026—2027）今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，要有序化解存量风险，有效防范增量风险，实现高质量发展和高水平安全良性互动。"
-    },
-    {
-      "id": "8bf18411-84de-4b28-bc3c-6ae4f26ba990",
-      "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
-      "source": "爱范儿",
-      "url": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "数学进入了一个新纪元。",
-      "title_cn": null,
-      "summary_cn": "数学进入了一个新纪元。",
-      "published": "Sun, 20 Dec 2026 03:11:08 +0000",
-      "published_at": "2026-12-20T11:11:08+08:00",
-      "published_parsed": [
-        2026,
-        12,
-        20,
-        3,
-        11,
-        8,
-        6,
-        354,
-        0
-      ],
-      "fetched_at": "2026-12-20T17:00:26+08:00",
-      "status": "original",
-      "is_opinion": false,
-      "category": "must-read",
-      "is_paywalled": false,
-      "kw_strong": [
-        "openai"
-      ],
-      "kw_weak": [
-        "AI",
-        "ai"
-      ],
-      "score_tier": 3,
-      "source_weight": 2.0,
-      "score_base": 6.0,
-      "time_factor": 0.8,
-      "hours_ago": 6.38,
-      "score": 4.8,
-      "category_evidence": {
-        "strong_hits": [
-          "openai"
-        ],
-        "strong_title_hits": [
-          "openai"
-        ],
-        "weak_hits": [
-          "ai"
-        ]
-      },
-      "must_read_reason": "score=4.8 = tier3×w2.0×tf0.8; strong=openai",
-      "ai_summary": "数学进入了一个新纪元。"
-    },
-    {
-      "id": "fefd8474-61e6-4cbd-bf59-368b9064f14e",
-      "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+      "id": "54011393-5a80-4fe7-be15-8ca80dd61229",
+      "title": "伊朗如何反击",
       "source": "Financial Times",
-      "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
-      "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
-      "title_cn": "伊朗僵局可能使美国国防法案65年来首次面临夭折。",
-      "summary_cn": "议员们因民主党试图限制唐纳德·特朗普对伊朗的军事行动而陷入僵局。",
-      "published": "Sat, 19 Dec 2026 11:00:00 GMT",
-      "published_at": "2026-12-19T19:00:00+08:00",
+      "url": "https://ig.ft.com/iran-fightback?syn-25a6b1a6=1",
+      "summary": "The US and Israeli assaults have left Tehran badly damaged. But these are the reasons it is still fighting",
+      "title_cn": "伊朗如何反击",
+      "summary_cn": "美国和以色列的袭击使德黑兰遭受严重破坏。但这些也正是它仍在战斗的原因。",
+      "published": "Sun, 20 Dec 2026 05:00:02 GMT",
+      "published_at": "2026-12-20T13:00:02+08:00",
       "published_parsed": [
         2026,
         12,
-        19,
-        11,
-        0,
-        0,
+        20,
         5,
-        353,
+        0,
+        2,
+        6,
+        354,
         0
       ],
-      "fetched_at": "2026-12-20T05:32:05.793491",
+      "fetched_at": "2026-12-20T17:00:32+08:00",
       "status": "translated",
-      "score": 4.5,
+      "is_opinion": false,
       "category": "must-read",
-      "is_continuation": true,
-      "ai_summary": "议员们在民主党推动限制特朗普对伊朗伊斯兰共和国采取军事行动的问题上陷入僵局。",
-      "summary_source": "cloud",
       "is_paywalled": true,
       "kw_strong": [
-        "defence bill",
-        "iran"
+        "伊朗"
       ],
       "kw_weak": [
         "US",
@@ -413,34 +336,29 @@
       "score_tier": 3,
       "source_weight": 3.0,
       "score_base": 9.0,
-      "time_factor": 0.5,
-      "hours_ago": 22.56,
+      "time_factor": 0.8,
+      "hours_ago": 7.58,
+      "score": 7.2,
       "category_evidence": {
         "strong_hits": [
-          "defence bill",
-          "iran"
+          "伊朗"
         ],
         "strong_title_hits": [
-          "defence bill",
-          "iran"
+          "伊朗"
         ],
         "weak_hits": [
-          "military",
           "us"
         ]
       },
-      "must_read_reason": "score=4.5 = tier3×w3.0×tf0.5; strong=defence bill,iran",
+      "must_read_reason": "score=7.2 = tier3×w3.0×tf0.8; strong=伊朗",
+      "ai_summary": "美国和以色列的袭击使德黑兰遭到严重破坏，但它仍在战斗的原因如下。",
       "paywalled": true,
-      "cluster_conflict": false,
-      "cluster_id": "c1",
-      "cluster_size": 2,
-      "cluster_sources": [
-        "Financial Times"
-      ],
-      "cluster_cross_source": false,
-      "cluster_score": 9.0,
-      "cluster_primary": false,
-      "cluster_label": "伊朗如何反击"
+      "summary_source": "cloud",
+      "rank": 1,
+      "published_cn": "12-20 13:00",
+      "why": "Financial Times 独家，5 小时前，今天还没见别家跟进",
+      "conflict": false,
+      "i": 0
     },
     {
       "id": "4b0128d5-cd18-41da-8203-6c0e274ad4e8",
@@ -484,7 +402,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.5,
-      "hours_ago": 18.56,
+      "hours_ago": 21.58,
       "must_read_reason": "score=3.0 = tier3×w2.0×tf0.5; strong=bitcoin",
       "paywalled": true
     },
@@ -532,7 +450,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.5,
-      "hours_ago": 18.61,
+      "hours_ago": 21.63,
       "category_evidence": {
         "strong_hits": [
           "hormuz",
@@ -546,6 +464,65 @@
         ]
       },
       "must_read_reason": "score=3.0 = tier3×w2.0×tf0.5; strong=hormuz,opec",
+      "paywalled": true
+    },
+    {
+      "id": "fefd8474-61e6-4cbd-bf59-368b9064f14e",
+      "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+      "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
+      "title_cn": "伊朗僵局可能使美国国防法案65年来首次面临夭折。",
+      "summary_cn": "议员们因民主党试图限制唐纳德·特朗普对伊朗的军事行动而陷入僵局。",
+      "published": "Sat, 19 Dec 2026 11:00:00 GMT",
+      "published_at": "2026-12-19T19:00:00+08:00",
+      "published_parsed": [
+        2026,
+        12,
+        19,
+        11,
+        0,
+        0,
+        5,
+        353,
+        0
+      ],
+      "fetched_at": "2026-12-20T05:32:05.793491",
+      "status": "translated",
+      "score": 1.8,
+      "category": "must-read",
+      "is_continuation": true,
+      "ai_summary": "议员们在民主党推动限制特朗普对伊朗伊斯兰共和国采取军事行动的问题上陷入僵局。",
+      "summary_source": "cloud",
+      "is_paywalled": true,
+      "kw_strong": [
+        "defence bill",
+        "iran"
+      ],
+      "kw_weak": [
+        "US",
+        "us"
+      ],
+      "score_tier": 3,
+      "source_weight": 3.0,
+      "score_base": 9.0,
+      "time_factor": 0.2,
+      "hours_ago": 25.58,
+      "category_evidence": {
+        "strong_hits": [
+          "defence bill",
+          "iran"
+        ],
+        "strong_title_hits": [
+          "defence bill",
+          "iran"
+        ],
+        "weak_hits": [
+          "military",
+          "us"
+        ]
+      },
+      "must_read_reason": "score=1.8 = tier3×w3.0×tf0.2; strong=defence bill,iran",
       "paywalled": true
     },
     {
@@ -586,7 +563,7 @@
       "source_weight": 1.0,
       "score_base": 3.0,
       "time_factor": 0.5,
-      "hours_ago": 16.18,
+      "hours_ago": 19.21,
       "category_evidence": {
         "strong_hits": [
           "nato",
@@ -651,7 +628,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.8,
-      "hours_ago": 8.37,
+      "hours_ago": 11.39,
       "score": 4.8,
       "category_evidence": {
         "strong_hits": [
@@ -668,71 +645,6 @@
       },
       "must_read_reason": "score=6.0 = tier3×w2.0×tf1.0; strong=具身智能,大模型,并购",
       "ai_summary": "赛迪顾问预计，2027年，中国人工智能核心产业规模将达到2.1万亿元左右，增长的来源发生置换。",
-      "summary_source": "summary_cn"
-    },
-    {
-      "id": "1a53a231-d29a-48bc-9cb4-94db7e7eb9b5",
-      "title": "美国在线券商罗宾汉将智能体交易功能接入ChatGPT、Grok等平台",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4119830466810118?f=rss",
-      "summary": "当地时间12月17日，美国在线券商罗宾汉（Robinhood）宣布推出智能体交易服务，用户可通过其Muse连接器及ChatGPT、Grok Bot插件，将AI智能体接入罗宾汉交易MCP服务器，用于资产研究、投资组合分析及提出或执行交易。通过Muse和ChatGPT进行的智能体交易目前均需人工批准，Grok用户则可自行选择是否启用人工审批。罗宾汉称，自今年5月推出相关服务以来，已有超过25万名客户开设智能体交易账户，智能体每日工具调用量超过1亿次。（界面）",
-      "title_cn": null,
-      "summary_cn": "当地时间12月17日，美国在线券商罗宾汉（Robinhood）宣布推出智能体交易服务，用户可通过其Muse连接器及ChatGPT、Grok Bot插件，将AI智能体接入罗宾汉交易MCP服务器，用于资产研究、投资组合分析及提出或执行交易。通过Muse和ChatGPT进行的智能体交易目前均需人工批准，Grok用户则可自行选择是否启用人工审批。罗宾汉称，自今年5月推出相关服务以来，已有超过25万名客户开设智能体交易账户，智能体每日工具调用量超过1亿次。（界面）",
-      "published": "2026-12-20 08:28:16  +0800",
-      "published_at": "2026-12-20T08:28:16+08:00",
-      "published_parsed": [
-        2026,
-        12,
-        20,
-        0,
-        28,
-        16,
-        6,
-        354,
-        0
-      ],
-      "fetched_at": "2026-12-20T11:00:03+08:00",
-      "status": "original",
-      "is_opinion": false,
-      "category": "AI前沿",
-      "is_paywalled": false,
-      "kw_strong": [
-        "智能体",
-        "chatgpt"
-      ],
-      "kw_weak": [
-        "AI",
-        "投资",
-        "用户",
-        "ai"
-      ],
-      "score_tier": 3,
-      "source_weight": 2.0,
-      "score_base": 6.0,
-      "time_factor": 0.8,
-      "hours_ago": 9.09,
-      "score": 4.8,
-      "category_evidence": {
-        "strong_hits": [
-          "chatgpt",
-          "智能体"
-        ],
-        "strong_title_hits": [
-          "chatgpt",
-          "智能体"
-        ],
-        "weak_hits": [
-          "ai"
-        ]
-      },
-      "must_read_reason": "score=6.0 = tier3×w2.0×tf1.0; strong=智能体,chatgpt",
-      "ai_summary": "当地时间12月17日，美国在线券商罗宾汉（Robinhood）宣布推出智能体交易服务，用户可通过其Muse连接器及ChatGPT、Grok Bot插件，将AI智能体接入罗宾汉交易MCP服务器，用于资产研究、投资组合分析及提出或执行交易。",
-      "rank": 3,
-      "published_cn": "12-20 08:28",
-      "why": "券商把下单功能放进ChatGPT和Grok，散户一句话就能交易，监管还没跟上",
-      "paywalled": false,
-      "conflict": false,
-      "i": 8,
       "summary_source": "summary_cn"
     },
     {
@@ -773,9 +685,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 0.8,
-      "hours_ago": 9.13,
-      "score": 4.8,
+      "time_factor": 0.5,
+      "hours_ago": 12.15,
+      "score": 3.0,
       "category_evidence": {
         "strong_hits": [
           "anthropic",
@@ -830,7 +742,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 25.45,
+      "hours_ago": 28.47,
       "category_evidence": {
         "strong_hits": [
           "anthropic"
@@ -881,7 +793,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 27.03,
+      "hours_ago": 30.06,
       "category_evidence": {
         "strong_hits": [
           "qwen",
@@ -937,7 +849,7 @@
       "source_weight": 3.0,
       "score_base": 9.0,
       "time_factor": 0.2,
-      "hours_ago": 28.55,
+      "hours_ago": 31.57,
       "category_evidence": {
         "strong_hits": [
           "claude"
@@ -991,7 +903,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 31.73,
+      "hours_ago": 34.75,
       "category_evidence": {
         "strong_hits": [
           "chatgpt",
@@ -1078,7 +990,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 31.99,
+      "hours_ago": 35.01,
       "category_evidence": {
         "strong_hits": [
           "gpu",
@@ -1163,7 +1075,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 32.55,
+      "hours_ago": 35.57,
       "category_evidence": {
         "strong_hits": [
           "chatgpt",
@@ -1220,7 +1132,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 32.73,
+      "hours_ago": 35.75,
       "category_evidence": {
         "strong_hits": [
           "gemini"
@@ -1272,9 +1184,9 @@
       "score_tier": 3,
       "source_weight": 1.0,
       "score_base": 3.0,
-      "time_factor": 0.2,
-      "hours_ago": 35.33,
-      "score": 0.6,
+      "time_factor": 0.0,
+      "hours_ago": 38.36,
+      "score": 0.0,
       "category_evidence": {
         "strong_hits": [
           "anthropic"
@@ -1325,7 +1237,7 @@
       "source_weight": 1.0,
       "score_base": 3.0,
       "time_factor": 0.0,
-      "hours_ago": 36.13,
+      "hours_ago": 39.15,
       "score": 0.0,
       "category_evidence": {
         "strong_hits": [
@@ -1388,7 +1300,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 41.56,
+      "hours_ago": 44.58,
       "category_evidence": {
         "strong_hits": [
           "ai chips",
@@ -1442,7 +1354,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 43.61,
+      "hours_ago": 46.63,
       "category_evidence": {
         "strong_hits": [
           "智驾"
@@ -1491,7 +1403,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 47.5,
+      "hours_ago": 50.52,
       "category_evidence": {
         "strong_hits": [
           "智驾"
@@ -1542,7 +1454,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 47.51,
+      "hours_ago": 50.53,
       "category_evidence": {
         "strong_hits": [
           "chatgpt"
@@ -1604,7 +1516,7 @@
       "source_weight": 3.0,
       "score_base": 9.0,
       "time_factor": 0.0,
-      "hours_ago": 47.56,
+      "hours_ago": 50.58,
       "category_evidence": {
         "strong_hits": [
           "ai computing",
@@ -1789,7 +1701,7 @@
       "source_weight": 1.0,
       "score_base": 3.0,
       "time_factor": 0.5,
-      "hours_ago": 17.56,
+      "hours_ago": 20.58,
       "category_evidence": {
         "strong_hits": [
           "ukraine"
@@ -1836,7 +1748,7 @@
       "source_weight": 1.0,
       "score_base": 3.0,
       "time_factor": 0.2,
-      "hours_ago": 27.56,
+      "hours_ago": 30.58,
       "score": 0.6,
       "category_evidence": {
         "strong_hits": [
@@ -1897,7 +1809,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 32.28,
+      "hours_ago": 35.3,
       "category_evidence": {
         "strong_hits": [
           "north korea",
@@ -1948,7 +1860,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.8,
-      "hours_ago": 8.41,
+      "hours_ago": 11.43,
       "score": 1.6,
       "category_evidence": {
         "strong_hits": [
@@ -2002,7 +1914,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.8,
-      "hours_ago": 8.54,
+      "hours_ago": 11.56,
       "score": 4.8,
       "category_evidence": {
         "strong_hits": [
@@ -2064,7 +1976,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 26.88,
+      "hours_ago": 29.9,
       "category_evidence": {
         "strong_hits": [
           "融资"
@@ -2160,7 +2072,7 @@
       "source_weight": 1.0,
       "score_base": 3.0,
       "time_factor": 0.0,
-      "hours_ago": 40.38,
+      "hours_ago": 43.4,
       "score": 0.0,
       "category_evidence": {
         "strong_hits": [
@@ -2298,9 +2210,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 1.0,
-      "hours_ago": 4.47,
-      "score": 6.0,
+      "time_factor": 0.8,
+      "hours_ago": 7.49,
+      "score": 4.8,
       "category_evidence": {
         "strong_hits": [
           "财政"
@@ -2313,7 +2225,7 @@
           "经济"
         ]
       },
-      "must_read_reason": "score=6.0 = tier3×w2.0×tf1.0; strong=财政",
+      "must_read_reason": "score=4.8 = tier3×w2.0×tf0.8; strong=财政",
       "ai_summary": "第18届中国经济年会（2026—2027）今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，2027年，我国将实施更加积极有效的财政政策，要从量和质两方面更好发力。"
     }
   ],
@@ -2353,13 +2265,13 @@
       "source_weight": 3.0,
       "score_base": 3.0,
       "time_factor": 1.0,
-      "hours_ago": 0.86,
+      "hours_ago": 3.88,
       "score": 3.0,
       "ai_summary": "内塔尼亚胡的支持者与警察发生冲突，封锁主要高速公路并纵火",
       "paywalled": true,
       "summary_source": "cloud",
       "cluster_conflict": false,
-      "cluster_id": "c5",
+      "cluster_id": "c1",
       "cluster_size": 2,
       "cluster_sources": [
         "BBC",
@@ -2405,7 +2317,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 1.0,
-      "hours_ago": 2.06,
+      "hours_ago": 5.08,
       "score": 2.0,
       "ai_summary": "针对总台报道的部分线上女装店“境外直邮”实为青岛发货的问题，中通当天成立专项组，全面自查自纠，并全力配合相关部门调查，坚决维护消费者合法权益。1.停止与涉事商家的全部合作，暂停涉事网点国际业务。2.相关国际业务责任人停职接受调查。"
     },
@@ -2447,7 +2359,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 1.0,
-      "hours_ago": 2.23,
+      "hours_ago": 5.25,
       "score": 2.0,
       "ai_summary": "12月20日，国家数据局综合司向社会公开征求《国家数据基础设施建设行动计划（公开征求意见稿）》意见。“十五五”时期数据基础设施建设分两阶段安排。"
     },
@@ -2483,7 +2395,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 1.0,
-      "hours_ago": 2.29,
+      "hours_ago": 5.31,
       "score": 0.0,
       "ai_summary": "据央视新闻，记者从上海市交通管理部门获悉，今天（12月20日），新修订的《上海市出租汽车条例》正式施行，标志着上海对传统巡游出租车和新兴的网约出租车开启一体化法治化管理。（央视新闻）"
     },
@@ -2527,7 +2439,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 1.0,
-      "hours_ago": 2.35,
+      "hours_ago": 5.37,
       "score": 2.0,
       "ai_summary": "12月20日，国家数据局综合司向社会公开征求《国家数据基础设施建设行动计划（公开征求意见稿）》意见。其中提到，强化数据可信流通利用能力。深化隐私计算、数据沙箱等公共服务平台应用，提升联合计算效率，推广标准化服务。"
     },
@@ -2562,8 +2474,8 @@
       "score_tier": 0,
       "source_weight": 2.0,
       "score_base": 0.0,
-      "time_factor": 1.0,
-      "hours_ago": 3.54,
+      "time_factor": 0.8,
+      "hours_ago": 6.57,
       "score": 0.0,
       "ai_summary": "肯尼亚原住民奥吉克少数群体谴责研究人员在未经同意的情况下发表传统知识。一篇讲述大象利用药物自我治疗并因此登上国际头条的学术论文，遭到肯尼亚原住民奥吉克少数群体成员的谴责。他们表示，涉及其传统知识的研究成果未经集体同意便已发表。",
       "summary_source": "cloud"
@@ -2601,9 +2513,9 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 1.0,
-      "hours_ago": 3.94,
-      "score": 1.0,
+      "time_factor": 0.8,
+      "hours_ago": 6.96,
+      "score": 0.8,
       "ai_summary": "多家报纸的头版报道了安迪·伯纳姆谴责其政府内部针对国王的攻击。",
       "summary_source": "cloud"
     },
@@ -2638,13 +2550,13 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 1.0,
-      "hours_ago": 4.12,
+      "time_factor": 0.8,
+      "hours_ago": 7.14,
       "score": 0.0,
       "ai_summary": "最近几周，全国接连发生网络攻击，多个组织受到影响。",
       "summary_source": "cloud",
       "cluster_conflict": false,
-      "cluster_id": "c9",
+      "cluster_id": "c4",
       "cluster_size": 2,
       "cluster_sources": [
         "BBC",
@@ -2690,9 +2602,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 1.0,
-      "hours_ago": 4.43,
-      "score": 2.0,
+      "time_factor": 0.8,
+      "hours_ago": 7.45,
+      "score": 1.6,
       "ai_summary": "，在今日举办的NIO DAY 2026媒体沟通会上，李斌表示，蔚来有信心实现全年Non-GAAP盈利。",
       "summary_source": "summary_cn"
     },
@@ -2730,9 +2642,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 1.0,
-      "hours_ago": 4.5,
-      "score": 2.0,
+      "time_factor": 0.8,
+      "hours_ago": 7.53,
+      "score": 1.6,
       "ai_summary": "第18届中国经济年会（2026—2027）今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，2027年，国家将适当提高城乡居民基础养老金和退休人员基本养老金，并向待遇较低的群体倾斜。"
     },
     {
@@ -2766,8 +2678,8 @@
       "score_tier": 0,
       "source_weight": 3.0,
       "score_base": 0.0,
-      "time_factor": 1.0,
-      "hours_ago": 4.56,
+      "time_factor": 0.8,
+      "hours_ago": 7.58,
       "score": 0.0,
       "ai_summary": "2027年总统大选竞争开放，总统候选人提前为支持者准备节日餐桌辩论说辞",
       "paywalled": true,
@@ -2804,8 +2716,8 @@
       "score_tier": 0,
       "source_weight": 3.0,
       "score_base": 0.0,
-      "time_factor": 1.0,
-      "hours_ago": 4.56,
+      "time_factor": 0.8,
+      "hours_ago": 7.58,
       "score": 0.0,
       "ai_summary": "现在正是提醒自己的好时节：充分把握人生的能力，一半掌握在你手中。",
       "paywalled": true,
@@ -2851,9 +2763,9 @@
       "score_tier": 1,
       "source_weight": 3.0,
       "score_base": 3.0,
-      "time_factor": 1.0,
-      "hours_ago": 4.56,
-      "score": 3.0,
+      "time_factor": 0.8,
+      "hours_ago": 7.58,
+      "score": 2.4,
       "ai_summary": "挪威的挪威投资银行（Norges Investment Bank）和新加坡政府投资公司（GIC）等房地产主要投资者会考虑其对未来项目的影响",
       "paywalled": true,
       "summary_source": "cloud"
@@ -2892,9 +2804,9 @@
       "score_tier": 1,
       "source_weight": 3.0,
       "score_base": 3.0,
-      "time_factor": 1.0,
-      "hours_ago": 4.56,
-      "score": 3.0,
+      "time_factor": 0.8,
+      "hours_ago": 7.58,
+      "score": 2.4,
       "ai_summary": "对人类在人工智能末日中生存概率的准统计性评估",
       "paywalled": true,
       "summary_source": "cloud"
@@ -2935,9 +2847,9 @@
       "score_tier": 1,
       "source_weight": 3.0,
       "score_base": 3.0,
-      "time_factor": 1.0,
-      "hours_ago": 4.56,
-      "score": 3.0,
+      "time_factor": 0.8,
+      "hours_ago": 7.58,
+      "score": 2.4,
       "ai_summary": "专家警告，随着更多就业岗位被自动化，政府必须“迫切”制定如何替代劳动收入的政策方案。",
       "paywalled": true,
       "must_read_reason": "score=3.0 = tier1×w3.0×tf1.0; strong=",
@@ -2979,8 +2891,8 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 1.0,
-      "hours_ago": 5.31,
+      "time_factor": 0.8,
+      "hours_ago": 8.33,
       "score": 0.0,
       "ai_summary": "这位副总统正在美国 fest 上发表演讲，该活动由“转折点美国”主办；该组织此前由他的密友查理·柯克管理。查理·柯克于2025年遭枪击身亡。",
       "summary_source": "cloud"
@@ -3017,7 +2929,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.8,
-      "hours_ago": 6.22,
+      "hours_ago": 9.24,
       "score": 0.0,
       "ai_summary": "今年冬至是12月21日——但这意味着什么？",
       "summary_source": "cloud"
@@ -3054,7 +2966,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.8,
-      "hours_ago": 6.23,
+      "hours_ago": 9.25,
       "score": 0.0,
       "ai_summary": "旷日持久的劳资纠纷影响澳航旗下18架空客A220飞机，占该航空公司国内航班约12%由于澳航与其部分飞行员之间的劳资纠纷持续已久，圣诞节假期期间部分澳航航班被取消。这场纠纷仅影响澳航旗下18架空客A220飞机。",
       "summary_source": "cloud"
@@ -3097,7 +3009,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.8,
-      "hours_ago": 7.1,
+      "hours_ago": 10.13,
       "score": 1.6,
       "ai_summary": "已有数十家企业受到影响，数百万客户的数据遭到泄露，澳大利亚民众被警告预计将出现更多由人工智能引发的数据泄露事件。读者热线：请告诉我们您在使用 Woolworths 在线服务时遭遇中断以及经历其他网络攻击的经过。",
       "summary_source": "cloud"
@@ -3138,7 +3050,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.8,
-      "hours_ago": 7.26,
+      "hours_ago": 10.29,
       "score": 1.6,
       "ai_summary": "自接替蒂姆 · 库克（Tim Cook）出任苹果 CEO 以来，约翰 · 特努斯（John Ternus）首次到访伦敦，并在巴特西发电站内新近开业的 Apple Music Hall 接受了设计媒体 Dezeen 的专访，采访内容于当地时间",
       "must_read_reason": "score=2.0 = tier1×w2.0×tf1.0; strong=",
@@ -3185,7 +3097,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.8,
-      "hours_ago": 7.55,
+      "hours_ago": 10.57,
       "score": 0.8,
       "ai_summary": "塞尔维亚表示，目前尚不能排除爆炸的任何原因；据称，美国官员将责任归咎于俄罗斯间谍。",
       "summary_source": "cloud"
@@ -3222,7 +3134,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.8,
-      "hours_ago": 8.3,
+      "hours_ago": 11.33,
       "score": 0.0,
       "ai_summary": "随着越来越多的肯尼亚人开始徒步旅行，事故数量甚至死亡人数也在上升。",
       "summary_source": "cloud"
@@ -3261,7 +3173,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.8,
-      "hours_ago": 8.45,
+      "hours_ago": 11.47,
       "score": 0.8,
       "category_evidence": {
         "strong_hits": [
@@ -3313,7 +3225,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.8,
-      "hours_ago": 8.52,
+      "hours_ago": 11.54,
       "score": 4.8,
       "must_read_reason": "score=6.0 = tier3×w2.0×tf1.0; strong=供应链",
       "ai_summary": "国家安全部微信公众号发文，近日，有攻击者利用网站优化平台Optimizely的漏洞，向BBC、CNN、汇丰银行、Zoom、宜家等178个机构的官网注入了恶意代码。",
@@ -3353,7 +3265,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.8,
-      "hours_ago": 8.7,
+      "hours_ago": 11.72,
       "score": 0.8,
       "ai_summary": "这位澳大利亚明星正在与儿童合唱团录制唱片，并计划庆祝其音乐生涯40周年。",
       "summary_source": "cloud"
@@ -3398,7 +3310,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.8,
-      "hours_ago": 8.73,
+      "hours_ago": 11.75,
       "score": 1.6,
       "category_evidence": {
         "strong_hits": [
@@ -3450,7 +3362,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.8,
-      "hours_ago": 8.73,
+      "hours_ago": 11.75,
       "score": 0.8,
       "ai_summary": "如果一些年轻男子经历的是家庭生活而非监狱生活，他们能否被阻止再次犯罪？",
       "summary_source": "cloud"
@@ -3490,7 +3402,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.8,
-      "hours_ago": 8.89,
+      "hours_ago": 11.91,
       "score": 0.8,
       "ai_summary": "AI 智能体正代表人类拨打数百万通电话——但其中存在一个问题。",
       "summary_source": "cloud"
@@ -3526,13 +3438,13 @@
       "score_tier": 0,
       "source_weight": 2.0,
       "score_base": 0.0,
-      "time_factor": 0.8,
-      "hours_ago": 9.07,
+      "time_factor": 0.5,
+      "hours_ago": 12.09,
       "score": 0.0,
       "ai_summary": "随着大范围黑客攻击的影响持续发酵，政府部门表示已于周日下线了一些在线表格和门户。随着网络攻击持续影响澳大利亚企业和机构，内政部已下线部分服务，Kmart和Aldi是最新受影响的商家之一。",
       "summary_source": "cloud",
       "cluster_conflict": false,
-      "cluster_id": "c9",
+      "cluster_id": "c4",
       "cluster_size": 2,
       "cluster_sources": [
         "BBC",
@@ -3576,9 +3488,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.8,
-      "hours_ago": 9.16,
-      "score": 1.6,
+      "time_factor": 0.5,
+      "hours_ago": 12.18,
+      "score": 1.0,
       "ai_summary": "36氪获悉，据灯塔专业版发布的实时数据，截至12月20日0时0分，影片《复仇者联盟5》票房突破7亿。​​​"
     },
     {
@@ -3612,8 +3524,8 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 0.8,
-      "hours_ago": 9.26,
+      "time_factor": 0.5,
+      "hours_ago": 12.29,
       "score": 0.0,
       "ai_summary": "BBC的维多利亚·吉尔探讨了鸟鸣如何为人类带来慰藉背后的科学原理。",
       "summary_source": "cloud"
@@ -3651,16 +3563,16 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 0.8,
-      "hours_ago": 9.47,
-      "score": 0.8,
+      "time_factor": 0.5,
+      "hours_ago": 12.49,
+      "score": 0.5,
       "ai_summary": "在内塔尼亚胡呼吁后，数千人涌上特拉维夫街头。",
       "summary_source": "cloud",
       "duplicate_of": "efd643c1-29bb-4234-ad80-00fd6be83565",
       "duplicate_of_title": "Dozens injured in Israel as anti-government protests turn violent",
       "duplicate_of_source": "Financial Times",
       "cluster_conflict": false,
-      "cluster_id": "c5",
+      "cluster_id": "c1",
       "cluster_size": 2,
       "cluster_sources": [
         "BBC",
@@ -3702,8 +3614,8 @@
       "score_tier": 0,
       "source_weight": 2.0,
       "score_base": 0.0,
-      "time_factor": 0.8,
-      "hours_ago": 9.56,
+      "time_factor": 0.5,
+      "hours_ago": 12.58,
       "score": 0.0,
       "ai_summary": "旨在提振日本规模极小的上市期权市场的努力，可能终于会开始见效。",
       "summary_source": "cloud",
@@ -3740,14 +3652,14 @@
       "score_tier": 0,
       "source_weight": 2.0,
       "score_base": 0.0,
-      "time_factor": 0.8,
-      "hours_ago": 9.9,
+      "time_factor": 0.5,
+      "hours_ago": 12.92,
       "score": 0.0,
       "ai_summary": "凯莉·米洛、杰辛达·阿德恩和罗伯特·欧文对这一宣布表示欢迎；全球正积极推动环境领导力悉尼已揭晓，成为2027年“地球奖”主办城市。“地球奖”是由威廉王子创立的著名环境奖项。",
       "summary_source": "cloud",
       "must_read_reason": "score=2.0 = tier1×w2.0×tf1.0; strong=",
       "cluster_conflict": false,
-      "cluster_id": "c10",
+      "cluster_id": "c5",
       "cluster_size": 2,
       "cluster_sources": [
         "BBC",
@@ -3792,9 +3704,9 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 0.8,
-      "hours_ago": 10.2,
-      "score": 0.8,
+      "time_factor": 0.5,
+      "hours_ago": 13.23,
+      "score": 0.5,
       "ai_summary": "一名未具名的政府消息人士批评君主后，保守党曾呼吁展开调查。",
       "summary_source": "cloud"
     },
@@ -3833,9 +3745,9 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 0.8,
-      "hours_ago": 10.47,
-      "score": 0.8,
+      "time_factor": 0.5,
+      "hours_ago": 13.49,
+      "score": 0.5,
       "ai_summary": "升学指导师李进宇之死，凸显了考试在决定韩国年轻人未来方面所发挥的巨大作用。",
       "summary_source": "cloud"
     },
@@ -3870,8 +3782,8 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 0.8,
-      "hours_ago": 11.52,
+      "time_factor": 0.5,
+      "hours_ago": 14.54,
       "score": 0.0,
       "ai_summary": "国王经常在圣诞节来临前的这段日子里，在格洛斯特郡的私人住所度过时光。",
       "summary_source": "cloud"
@@ -3907,8 +3819,8 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 0.8,
-      "hours_ago": 11.74,
+      "time_factor": 0.5,
+      "hours_ago": 14.77,
       "score": 0.0,
       "ai_summary": "剩下的三对搭档于周六在BBC One节目的决赛中登上舞池。",
       "summary_source": "cloud"
@@ -3947,7 +3859,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 12.92
+      "hours_ago": 15.95
     },
     {
       "id": "263dfcbb-366b-452a-9766-15c3313da3bd",
@@ -3990,7 +3902,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 13.56,
+      "hours_ago": 16.58,
       "category_evidence": {
         "strong_hits": [
           "bond",
@@ -4041,7 +3953,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 14.55
+      "hours_ago": 17.57
     },
     {
       "id": "b7e6d0cf-8eb1-41af-8386-22d1bc6f7204",
@@ -4077,7 +3989,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 15.01
+      "hours_ago": 18.03
     },
     {
       "id": "ad381e92-1206-4e81-b7b4-e813ea9e5faf",
@@ -4114,7 +4026,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 15.1
+      "hours_ago": 18.12
     },
     {
       "id": "1e69e614-77c7-4ee1-a982-b2c66a78aed2",
@@ -4151,7 +4063,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.5,
-      "hours_ago": 15.23,
+      "hours_ago": 18.25,
       "score": 0.5,
       "ai_summary": "上周的市场波动凸显了保持充足现金并在他人抛售时果断投入的价值。",
       "summary_source": "cloud"
@@ -4191,7 +4103,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 16.28
+      "hours_ago": 19.3
     },
     {
       "id": "5fd457b1-4181-4320-8972-02d0bd4cf06b",
@@ -4229,7 +4141,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.5,
-      "hours_ago": 18.06,
+      "hours_ago": 21.08,
       "score": 0.5,
       "ai_summary": "友谊专家安娜·戈德法布分享了如何应对自己对朋友的成功所产生的复杂情绪的最佳建议。",
       "summary_source": "cloud"
@@ -4271,7 +4183,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 18.55
+      "hours_ago": 21.57
     },
     {
       "id": "77fd9c3d-f162-42cb-9b3f-6df071802520",
@@ -4311,7 +4223,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.5,
-      "hours_ago": 18.57,
+      "hours_ago": 21.59,
       "score": 0.5,
       "ai_summary": "在官方尚未发售的情况下，玩家正利用人工智能让《GTA VI》在PC上运行，但分析师预计这对该平台未来的销量影响不大。",
       "summary_source": "cloud"
@@ -4351,7 +4263,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 18.74
+      "hours_ago": 21.76
     },
     {
       "id": "e9a84b47-c3d3-41d1-89e0-d70c38471f0b",
@@ -4387,7 +4299,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.5,
-      "hours_ago": 19.06,
+      "hours_ago": 22.08,
       "score": 0.5,
       "ai_summary": "国会可能在下一届会议期间重新审议退休储蓄问题，其中包括有关参与计划、自动个人退休账户（IRA）、退休金转移和应急储蓄等方面的提案。",
       "summary_source": "cloud"
@@ -4431,10 +4343,10 @@
       "source_weight": 3.0,
       "score_base": 3.0,
       "time_factor": 0.5,
-      "hours_ago": 19.14,
+      "hours_ago": 22.16,
       "paywalled": true,
       "cluster_conflict": false,
-      "cluster_id": "c6",
+      "cluster_id": "c2",
       "cluster_size": 2,
       "cluster_sources": [
         "CNBC",
@@ -4479,7 +4391,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 19.53,
+      "hours_ago": 22.55,
       "paywalled": true
     },
     {
@@ -4521,7 +4433,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 19.55
+      "hours_ago": 22.57
     },
     {
       "id": "e4abbc8f-1c12-47fb-8e0f-3c94358eddb9",
@@ -4559,7 +4471,7 @@
       "source_weight": 3.0,
       "score_base": 3.0,
       "time_factor": 0.5,
-      "hours_ago": 19.56,
+      "hours_ago": 22.58,
       "paywalled": true
     },
     {
@@ -4601,7 +4513,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 19.56,
+      "hours_ago": 22.58,
       "paywalled": true,
       "must_read_reason": "score=1.0 = tier1×w2.0×tf0.5; strong=",
       "rank": 5,
@@ -4644,7 +4556,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 19.8
+      "hours_ago": 22.82
     },
     {
       "id": "75b0694a-d90e-41b2-b783-8f80122b1108",
@@ -4678,7 +4590,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 20.39,
+      "hours_ago": 23.42,
       "score": 0.0,
       "ai_summary": "CNBC Make It向500多名即将年满30岁的Z世代询问，“成年生活”是否如他们所想。",
       "summary_source": "cloud"
@@ -4718,9 +4630,9 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 20.54,
+      "hours_ago": 23.56,
       "cluster_conflict": false,
-      "cluster_id": "c10",
+      "cluster_id": "c5",
       "cluster_size": 2,
       "cluster_sources": [
         "BBC",
@@ -4765,7 +4677,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.5,
-      "hours_ago": 20.56,
+      "hours_ago": 23.58,
       "score": 0.5,
       "ai_summary": "CNBC最近的一项调查显示，认同美国民主社会主义者组织的选民与其他民主党选民之间存在政策分歧。",
       "summary_source": "cloud"
@@ -4802,7 +4714,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 20.56,
+      "hours_ago": 23.58,
       "score": 0.0,
       "ai_summary": "卡特里娜·理查森是一名美国邮政署邮递员，同时利用业余时间创作内容赚钱。",
       "summary_source": "cloud"
@@ -4843,7 +4755,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 20.56
+      "hours_ago": 23.58
     },
     {
       "id": "a78f4566-4d9e-449f-9074-5f58750129d7",
@@ -4882,7 +4794,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.5,
-      "hours_ago": 20.93
+      "hours_ago": 23.95
     },
     {
       "id": "8e46471d-e18d-4b43-8030-efd623094c69",
@@ -4907,7 +4819,7 @@
       ],
       "fetched_at": "2026-12-20T05:36:33.864632",
       "status": "translated",
-      "score": 1.0,
+      "score": 0.4,
       "category": "其他要闻",
       "ai_summary": "丹尼斯·维伦纽瓦的最后一部《沙丘》电影视觉效果惊艳，但角色和叙事都缺乏深度，未能使其成为真正史诗级的作品。",
       "summary_source": "cloud",
@@ -4919,8 +4831,8 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.5,
-      "hours_ago": 21.06
+      "time_factor": 0.2,
+      "hours_ago": 24.08
     },
     {
       "id": "fdb47093-f24f-4767-983d-6a0c3146543e",
@@ -4956,9 +4868,9 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 0.5,
-      "hours_ago": 21.56,
-      "score": 0.5,
+      "time_factor": 0.2,
+      "hours_ago": 24.58,
+      "score": 0.2,
       "ai_summary": "华尔街分析师表示，迪士尼的飞轮效应和用户参与度的提升将推动热门特许经营系列相关收入的增长，但归根结底，内容仍是其增长引擎。",
       "summary_source": "cloud"
     },
@@ -4995,8 +4907,8 @@
       "score_tier": 0,
       "source_weight": 2.0,
       "score_base": 0.0,
-      "time_factor": 0.5,
-      "hours_ago": 21.56
+      "time_factor": 0.2,
+      "hours_ago": 24.58
     },
     {
       "id": "3ac58fcd-f141-4fac-b86c-79e9ff6c16c7",
@@ -5021,7 +4933,7 @@
       ],
       "fetched_at": "2026-12-20T05:32:05.793491",
       "status": "translated",
-      "score": 1.5,
+      "score": 0.6,
       "category": "其他要闻",
       "is_continuation": true,
       "ai_summary": "与服装设计师的采访相关的取消活动，该设计师称影片中的服装灵感来自达赖喇嘛的袈裟",
@@ -5034,8 +4946,8 @@
       "score_tier": 1,
       "source_weight": 3.0,
       "score_base": 3.0,
-      "time_factor": 0.5,
-      "hours_ago": 21.91,
+      "time_factor": 0.2,
+      "hours_ago": 24.93,
       "title_cn_fixed": true,
       "paywalled": true,
       "must_read_reason": "score=1.5 = tier1×w3.0×tf0.5; strong="
@@ -5063,7 +4975,7 @@
       ],
       "fetched_at": "2026-12-20T05:32:42.854579",
       "status": "translated",
-      "score": 0.5,
+      "score": 0.2,
       "category": "其他要闻",
       "is_continuation": true,
       "ai_summary": "此次《信息自由法》信息披露源于苏格兰首席大臣约翰·斯温尼乘坐类似航班所引发的争议。",
@@ -5076,8 +4988,8 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 0.5,
-      "hours_ago": 22.05
+      "time_factor": 0.2,
+      "hours_ago": 25.07
     },
     {
       "id": "63554a29-3389-4c77-b524-065b03726d59",
@@ -5102,7 +5014,7 @@
       ],
       "fetched_at": "2026-12-20T05:36:33.864632",
       "status": "translated",
-      "score": 1.0,
+      "score": 0.4,
       "category": "其他要闻",
       "ai_summary": "我们介绍所有选项，并为不同人群推荐最适合的 AT&T 套餐。",
       "summary_source": "cloud",
@@ -5115,8 +5027,8 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.5,
-      "hours_ago": 22.06
+      "time_factor": 0.2,
+      "hours_ago": 25.08
     },
     {
       "id": "86649277-f868-4e22-a099-088c72a5379d",
@@ -5152,8 +5064,8 @@
       "score_tier": 0,
       "source_weight": 2.0,
       "score_base": 0.0,
-      "time_factor": 0.5,
-      "hours_ago": 22.55
+      "time_factor": 0.2,
+      "hours_ago": 25.57
     },
     {
       "id": "332f4112-b649-4346-b2c8-1473de5e8f0a",
@@ -5178,7 +5090,7 @@
       ],
       "fetched_at": "2026-12-20T05:36:33.864632",
       "status": "translated",
-      "score": 1.0,
+      "score": 0.4,
       "category": "其他要闻",
       "ai_summary": "弗兰克·赫伯特的《沙丘》系列小说发生在一个禁止“思考机器”的宇宙中。也许，21世纪的人类应该对此加以重视。",
       "summary_source": "cloud",
@@ -5191,8 +5103,8 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.5,
-      "hours_ago": 22.56
+      "time_factor": 0.2,
+      "hours_ago": 25.58
     },
     {
       "id": "46b7c885-e4cc-4208-b62b-39cef5821437",
@@ -5217,7 +5129,7 @@
       ],
       "fetched_at": "2026-12-20T05:30:26.068771",
       "status": "translated",
-      "score": 1.0,
+      "score": 0.4,
       "category": "其他要闻",
       "is_continuation": true,
       "ai_summary": "国际货币基金组织向刚果民主共和国提供的资金增加了约5.3亿美元，使其两个贷款项目的总额超过30亿美元。目前，该国正努力应对埃博拉疫情，以及其资源丰富的东部地区发生的武装冲突。",
@@ -5231,8 +5143,8 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.5,
-      "hours_ago": 22.6,
+      "time_factor": 0.2,
+      "hours_ago": 25.62,
       "paywalled": true
     },
     {
@@ -5269,8 +5181,8 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 0.5,
-      "hours_ago": 23.21
+      "time_factor": 0.2,
+      "hours_ago": 26.23
     },
     {
       "id": "54e5b2a7-ed73-4eda-9e4b-bcae43ab4719",
@@ -5295,7 +5207,7 @@
       ],
       "fetched_at": "2026-12-20T05:36:33.864632",
       "status": "translated",
-      "score": 1.0,
+      "score": 0.4,
       "category": "其他要闻",
       "ai_summary": "我谢绝了 CES 寄来的评测样机。三个月后，摔断腿的经历让我迅速了解了智能轮椅和无障碍技术。",
       "summary_source": "cloud",
@@ -5308,8 +5220,8 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.5,
-      "hours_ago": 23.56
+      "time_factor": 0.2,
+      "hours_ago": 26.58
     },
     {
       "id": "227efb12-6abc-4433-b250-0a81c28fd545",
@@ -5344,8 +5256,8 @@
       "score_tier": 0,
       "source_weight": 2.0,
       "score_base": 0.0,
-      "time_factor": 0.5,
-      "hours_ago": 23.56
+      "time_factor": 0.2,
+      "hours_ago": 26.58
     },
     {
       "id": "d165d571-d6a3-4331-84f0-4baed7cc9e0d",
@@ -5370,7 +5282,7 @@
       ],
       "fetched_at": "2026-12-20T05:30:26.068771",
       "status": "translated",
-      "score": 1.0,
+      "score": 0.4,
       "category": "其他要闻",
       "is_continuation": true,
       "ai_summary": "津巴布韦最大贷款机构CBZ控股有限公司表示，该机构已自愿放弃其南非牌照，因为该牌照不允许CBZ在邻国南非开展商业银行业务。",
@@ -5383,8 +5295,8 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.5,
-      "hours_ago": 23.67,
+      "time_factor": 0.2,
+      "hours_ago": 26.69,
       "paywalled": true
     },
     {
@@ -5428,7 +5340,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 24.23,
+      "hours_ago": 27.26,
       "summary_source": "summary_cn"
     },
     {
@@ -5465,7 +5377,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.2,
-      "hours_ago": 24.53
+      "hours_ago": 27.55
     },
     {
       "id": "f5a7bf36-f573-4d3c-b67e-21d2f638f054",
@@ -5503,7 +5415,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.2,
-      "hours_ago": 25.23,
+      "hours_ago": 28.25,
       "summary_source": "summary_cn"
     },
     {
@@ -5549,7 +5461,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 25.56,
+      "hours_ago": 28.58,
       "must_read_reason": "score=3.0 = tier3×w2.0×tf0.5; strong=stock market",
       "paywalled": true
     },
@@ -5592,10 +5504,10 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.2,
-      "hours_ago": 25.88,
+      "hours_ago": 28.9,
       "paywalled": true,
       "cluster_conflict": false,
-      "cluster_id": "c8",
+      "cluster_id": "c3",
       "cluster_size": 2,
       "cluster_sources": [
         "36氪",
@@ -5642,7 +5554,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.2,
-      "hours_ago": 25.93
+      "hours_ago": 28.95
     },
     {
       "id": "e10b37af-05e0-457b-b569-37123d22efe1",
@@ -5680,9 +5592,9 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.2,
-      "hours_ago": 26.18,
+      "hours_ago": 29.2,
       "cluster_conflict": false,
-      "cluster_id": "c8",
+      "cluster_id": "c3",
       "cluster_size": 2,
       "cluster_sources": [
         "36氪",
@@ -5729,7 +5641,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.2,
-      "hours_ago": 26.45
+      "hours_ago": 29.47
     },
     {
       "id": "a3d53b72-85a8-4e54-a785-dea694963ba0",
@@ -5766,7 +5678,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.2,
-      "hours_ago": 26.73
+      "hours_ago": 29.75
     },
     {
       "id": "d51091ab-2145-4fbb-8aa8-8451ff3d0a2d",
@@ -5807,7 +5719,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.2,
-      "hours_ago": 27.3
+      "hours_ago": 30.32
     },
     {
       "id": "1618bfec-723b-414f-8d6f-bf3a339e4dd8",
@@ -5844,7 +5756,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.2,
-      "hours_ago": 27.61
+      "hours_ago": 30.63
     },
     {
       "id": "36b1964c-417d-4c3b-99f3-f3f42eb1f731",
@@ -5884,7 +5796,7 @@
       "source_weight": 3.0,
       "score_base": 3.0,
       "time_factor": 0.2,
-      "hours_ago": 28.55,
+      "hours_ago": 31.57,
       "paywalled": true
     },
     {
@@ -5922,7 +5834,7 @@
       "source_weight": 3.0,
       "score_base": 0.0,
       "time_factor": 0.2,
-      "hours_ago": 28.55,
+      "hours_ago": 31.57,
       "paywalled": true
     },
     {
@@ -5959,7 +5871,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.2,
-      "hours_ago": 29.08,
+      "hours_ago": 32.1,
       "score": 0.2,
       "duplicate_of": "aea29494-0947-4a6a-9c6d-4b6297344bdc",
       "duplicate_of_title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
@@ -5967,7 +5879,7 @@
       "ai_summary": "加农·肯·范戴克被宣判与其被控进行的交易有关的另外四项指控不成立。",
       "summary_source": "cloud",
       "cluster_conflict": false,
-      "cluster_id": "c6",
+      "cluster_id": "c2",
       "cluster_size": 2,
       "cluster_sources": [
         "CNBC",
@@ -6015,7 +5927,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.2,
-      "hours_ago": 32.03
+      "hours_ago": 35.05
     },
     {
       "id": "e83e5d70-a4e9-4b0b-9c3a-3ce64e729811",
@@ -6052,7 +5964,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.2,
-      "hours_ago": 32.33
+      "hours_ago": 35.35
     },
     {
       "id": "ab597322-e008-4f3c-a490-17cdba3c85a2",
@@ -6147,7 +6059,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 32.38,
+      "hours_ago": 35.4,
       "summary_source": "summary_cn"
     },
     {
@@ -6187,7 +6099,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.2,
-      "hours_ago": 32.41
+      "hours_ago": 35.43
     },
     {
       "id": "e1d3d8b7-092d-497c-8b01-9f20f99e494c",
@@ -6212,7 +6124,7 @@
       ],
       "fetched_at": "2026-12-20T05:34:08.653347",
       "status": "translated",
-      "score": 0.4,
+      "score": 0.0,
       "category": "其他要闻",
       "is_continuation": true,
       "ai_summary": "科学部长蒂姆·艾尔斯表示，政府向欧洲航天局（ESA）提出的资助方案体现了“充满挑战的财政环境”。澳大利亚政府未能与欧洲航天局（ESA）达成资助协议，无法将“澳大利亚年度人物”、宇航员凯瑟琳·贝内尔-佩格送往国际空间站。",
@@ -6225,8 +6137,8 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.2,
-      "hours_ago": 33.29
+      "time_factor": 0.0,
+      "hours_ago": 36.32
     },
     {
       "id": "6f4bcf71-e658-41e2-a021-d4e3bfb03440",
@@ -6251,7 +6163,7 @@
       ],
       "fetched_at": "2026-12-20T05:32:42.854579",
       "status": "translated",
-      "score": 0.2,
+      "score": 0.0,
       "category": "其他要闻",
       "is_continuation": true,
       "ai_summary": "从奥利维亚·罗德里戈到加拿大委员会，经由菲比·布里杰斯和Fontaines DC，这些艺人定义了2026年的音乐。",
@@ -6264,8 +6176,8 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 0.2,
-      "hours_ago": 33.56
+      "time_factor": 0.0,
+      "hours_ago": 36.58
     },
     {
       "id": "4fa25571-c7f7-4e24-ad9f-b97aebb181c2",
@@ -6301,8 +6213,8 @@
       "score_tier": 0,
       "source_weight": 2.0,
       "score_base": 0.0,
-      "time_factor": 0.2,
-      "hours_ago": 33.86,
+      "time_factor": 0.0,
+      "hours_ago": 36.88,
       "must_read_reason": "score=0.4 = tier1×w2.0×tf0.2; strong=",
       "rank": 1,
       "published_cn": "12-19 07:41",
@@ -6344,9 +6256,9 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 0.2,
-      "hours_ago": 34.33,
-      "score": 0.2,
+      "time_factor": 0.0,
+      "hours_ago": 37.35,
+      "score": 0.0,
       "ai_summary": "CNBC的吉姆·克莱默分享了他在华尔街数十年历练中总结出的两个教训。",
       "summary_source": "cloud"
     },
@@ -6384,8 +6296,8 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 0.2,
-      "hours_ago": 34.53
+      "time_factor": 0.0,
+      "hours_ago": 37.55
     },
     {
       "id": "7b539afb-242d-40c8-b2f5-86e4d82a7ea6",
@@ -6422,9 +6334,9 @@
       "score_tier": 3,
       "source_weight": 1.0,
       "score_base": 3.0,
-      "time_factor": 0.2,
-      "hours_ago": 34.84,
-      "score": 0.6,
+      "time_factor": 0.0,
+      "hours_ago": 37.87,
+      "score": 0.0,
       "ai_summary": "议员就美国芯片出口管制问题质询商务部长霍华德·卢特尼克。唐纳德·特朗普总统表示，卢特尼克为自己的辩护很出色。",
       "summary_source": "cloud",
       "cluster_conflict": false,
@@ -6461,7 +6373,7 @@
       ],
       "fetched_at": "2026-12-20T05:36:33.864632",
       "status": "translated",
-      "score": 0.4,
+      "score": 0.0,
       "category": "其他要闻",
       "is_continuation": true,
       "ai_summary": "Verizon 的限时优惠包括两款我们喜爱的 Android 手机，以及一台平板电脑和一块智能手表。",
@@ -6475,8 +6387,8 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.2,
-      "hours_ago": 35.06
+      "time_factor": 0.0,
+      "hours_ago": 38.08
     },
     {
       "id": "17e41cc2-d860-48bf-999a-e527e87bc0ca",
@@ -6515,9 +6427,9 @@
       "score_tier": 3,
       "source_weight": 1.0,
       "score_base": 3.0,
-      "time_factor": 0.2,
-      "hours_ago": 35.93,
-      "score": 0.6,
+      "time_factor": 0.0,
+      "hours_ago": 38.95,
+      "score": 0.0,
       "ai_summary": "商务部因将先进的英伟达芯片转运至中国而受到批评。",
       "summary_source": "cloud",
       "cluster_conflict": false,
@@ -6567,7 +6479,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.0,
-      "hours_ago": 36.1,
+      "hours_ago": 39.12,
       "score": 0.0,
       "ai_summary": "美光预计，本季度营收同比将增至近三倍，并暗示放缓迹象尚未显现。",
       "summary_source": "cloud"
@@ -6609,7 +6521,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 36.76
+      "hours_ago": 39.78
     },
     {
       "id": "242fa78a-30c4-43a1-9744-c8e8f7b8f196",
@@ -6650,7 +6562,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 37.45
+      "hours_ago": 40.48
     },
     {
       "id": "bdb8b240-e5fd-498c-8811-05b1035b127a",
@@ -6687,7 +6599,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.0,
-      "hours_ago": 37.58,
+      "hours_ago": 40.6,
       "score": 0.0,
       "ai_summary": "美国国家安全局对人工智能领域的发现提出警示，同时敦促供应商加快采用抗量子加密系统。",
       "summary_source": "cloud"
@@ -6730,7 +6642,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 38.33,
+      "hours_ago": 41.35,
       "cluster_conflict": false,
       "cluster_id": "c2",
       "cluster_size": 3,
@@ -6785,7 +6697,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 39.58
+      "hours_ago": 42.6
     },
     {
       "id": "09406801-b10e-41b1-bc6d-31efd6d10d6a",
@@ -6825,7 +6737,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 40.26
+      "hours_ago": 43.28
     },
     {
       "id": "7db4afc5-99be-481d-b385-510773eb73a5",
@@ -6862,7 +6774,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.0,
-      "hours_ago": 42.21,
+      "hours_ago": 45.23,
       "score": 0.0,
       "ai_summary": "包括联合航空和达美航空在内的航空公司表示，高端客运业务是未来保持稳定利润的关键。",
       "summary_source": "cloud"
@@ -6899,7 +6811,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.0,
-      "hours_ago": 42.3,
+      "hours_ago": 45.33,
       "score": 0.0,
       "ai_summary": "文章指出，当前金融市场在迈向规模空前的期权到期日之际，正显现出与1929年股灾前相似的迹象。大量投机交易、杠杆资金及仓位集中，可能在到期结算时放大波动，引发连锁平仓和流动性压力。",
       "summary_source": "cloud"
@@ -6938,7 +6850,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.0,
-      "hours_ago": 43.2,
+      "hours_ago": 46.22,
       "summary_source": "title_only"
     },
     {
@@ -6978,7 +6890,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 43.56
+      "hours_ago": 46.58
     },
     {
       "id": "b440c11f-8434-4932-8f9a-cbf23f72edde",
@@ -7015,7 +6927,7 @@
       "source_weight": 3.0,
       "score_base": 0.0,
       "time_factor": 0.0,
-      "hours_ago": 44.39
+      "hours_ago": 47.42
     },
     {
       "id": "ee1c52a2-b7d5-42ba-a581-88ae859cb2e6",
@@ -7061,7 +6973,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 44.6,
+      "hours_ago": 47.62,
       "summary_source": "summary_cn"
     },
     {
@@ -7102,7 +7014,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 45.29,
+      "hours_ago": 48.31,
       "summary_source": "title_only"
     },
     {
@@ -7145,7 +7057,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 45.56
+      "hours_ago": 48.58
     },
     {
       "id": "89243fbf-211d-4bbd-ae96-fc603320fc7b",
@@ -7185,7 +7097,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 46.06
+      "hours_ago": 49.08
     },
     {
       "id": "f8e82d9d-bbab-4e87-9acd-37206e9790cf",
@@ -7222,7 +7134,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.0,
-      "hours_ago": 46.06
+      "hours_ago": 49.08
     },
     {
       "id": "4523afd4-9397-46aa-9055-62bc24ca4f6c",
@@ -7264,7 +7176,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 46.28
+      "hours_ago": 49.3
     },
     {
       "id": "49fda246-9b30-45e0-b2a0-d28075894796",
@@ -7307,7 +7219,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 46.56
+      "hours_ago": 49.58
     },
     {
       "id": "31177f21-35fb-4178-8612-1d36b662cbae",
@@ -7346,7 +7258,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 46.56
+      "hours_ago": 49.58
     },
     {
       "id": "e2f84d53-3c9c-490f-a990-31106c7d96a4",
@@ -7392,7 +7304,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 46.56
+      "hours_ago": 49.58
     },
     {
       "id": "8c6d9846-718c-4c47-8a3a-780bf7a53e36",
@@ -7433,7 +7345,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 46.56,
+      "hours_ago": 49.58,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "最好的电影要么让我们更紧密地把握被科技加速的现实，要么让我们心甘情愿地彻底脱离它。",
@@ -7480,7 +7392,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 46.56,
+      "hours_ago": 49.58,
       "duplicate_of": "e2f84d53-3c9c-490f-a990-31106c7d96a4",
       "duplicate_of_title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
       "duplicate_of_source": "Wired"
@@ -7532,7 +7444,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 47.46,
+      "hours_ago": 50.48,
       "summary_source": "summary_cn"
     },
     {
@@ -7597,7 +7509,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 47.48
+      "hours_ago": 50.5
     },
     {
       "id": "d3beca9a-f9df-464f-91ca-b86510a67ecc",
@@ -7634,7 +7546,7 @@
       "source_weight": 3.0,
       "score_base": 0.0,
       "time_factor": 0.0,
-      "hours_ago": 47.56
+      "hours_ago": 50.58
     },
     {
       "id": "a94e083e-149c-4505-ba6d-db292684e85a",
@@ -7672,7 +7584,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 47.67
+      "hours_ago": 50.69
     },
     {
       "id": "2defaaab-82ac-4e17-872e-07b7954a5bd8",
@@ -7730,7 +7642,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 47.8
+      "hours_ago": 50.82
     },
     {
       "id": "b2d75b81-f2f4-4506-81f1-f41c0505aeba",
@@ -7815,7 +7727,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 49.39
+      "hours_ago": 52.41
     },
     {
       "id": "7973861e-598f-45c1-9c12-3475760fb8ef",
@@ -7855,7 +7767,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 51.33
+      "hours_ago": 54.35
     },
     {
       "id": "baf80629-508d-4a63-827d-bee38bccdf35",
@@ -7898,7 +7810,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 51.67,
+      "hours_ago": 54.7,
       "summary_source": "summary_cn"
     },
     {
@@ -8745,170 +8657,51 @@
       "score": 0.0,
       "ai_summary": "韩文秀就当前经济运行中的重点问题发声，强调统筹发展和安全，持续巩固经济回升向好基础。",
       "summary_source": "cloud"
+    },
+    {
+      "id": "063607f3-51f3-4bcd-8837-d905209f28ab",
+      "title": "韩文秀：要扎实有序化解地方政府债务风险",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4120101744070912?f=rss",
+      "summary": "第18届中国经济年会（2026—2027）今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，要有序化解存量风险，有效防范增量风险，实现高质量发展和高水平安全良性互动。韩文秀介绍，要扎实有序化解地方政府债务风险，对地方政府隐性债务于2028年底之前清零、地方政府融资平台于2027年6月底之前退出都有明确的时间节点要求，要实施好一揽子化债方案，严防新增隐性债务、虚假化债、变相举债，建立健全政府债务管理长效机制。要针对地方政府融资平台退出后转型难的问题，优化完善相关的金融支持政策。(央视新闻)",
+      "title_cn": null,
+      "summary_cn": "第18届中国经济年会（2026—2027）今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，要有序化解存量风险，有效防范增量风险，实现高质量发展和高水平安全良性互动。韩文秀介绍，要扎实有序化解地方政府债务风险，对地方政府隐性债务于2028年底之前清零、地方政府融资平台于2027年6月底之前退出都有明确的时间节点要求，要实施好一揽子化债方案，严防新增隐性债务、虚假化债、变相举债，建立健全政府债务管理长效机制。要针对地方政府融资平台退出后转型难的问题，优化完善相关的金融支持政策。(央视新闻)",
+      "published": "2026-12-20 13:04:13  +0800",
+      "published_at": "2026-12-20T13:04:13+08:00",
+      "published_parsed": [
+        2026,
+        12,
+        20,
+        5,
+        4,
+        13,
+        6,
+        354,
+        0
+      ],
+      "fetched_at": "2026-12-20T17:00:06+08:00",
+      "status": "original",
+      "is_opinion": false,
+      "category": "must-read",
+      "is_paywalled": false,
+      "kw_strong": [
+        "融资"
+      ],
+      "kw_weak": [
+        "政策",
+        "经济",
+        "融资"
+      ],
+      "score_tier": 3,
+      "source_weight": 2.0,
+      "score_base": 6.0,
+      "time_factor": 0.8,
+      "hours_ago": 7.51,
+      "score": 4.8,
+      "must_read_reason": "score=4.8 = tier3×w2.0×tf0.8; strong=融资",
+      "ai_summary": "第18届中国经济年会（2026—2027）今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，要有序化解存量风险，有效防范增量风险，实现高质量发展和高水平安全良性互动。"
     }
   ],
-  "meta": {
-    "date": "2026-12-20",
-    "updated_at": "2026-12-20T17:25:14",
-    "created_at": "2026-12-20T05:38:27",
-    "item_count": 218,
-    "last_run_new_items": 0,
-    "last_run_raw_fetched": 0,
-    "last_run_skipped_known": 0,
-    "last_run_skipped_discarded": 0,
-    "dedup_threshold": 0.5,
-    "dedup_removed": 3,
-    "dedup_log": [
-      {
-        "category": "其他要闻",
-        "title": "Police officers injured as Israel anti-government protests turn violent",
-        "source": "BBC",
-        "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-        "duplicate_of_title": "Dozens injured in Israel as anti-government protests turn violent",
-        "duplicate_of_source": "Financial Times",
-        "duplicate_of_id": "efd643c1-29bb-4234-ad80-00fd6be83565"
-      },
-      {
-        "category": "其他要闻",
-        "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-        "duplicate_of_title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
-        "duplicate_of_source": "Financial Times",
-        "duplicate_of_id": "aea29494-0947-4a6a-9c6d-4b6297344bdc"
-      },
-      {
-        "category": "其他要闻",
-        "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-        "source": "Wired",
-        "url": "https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time/",
-        "duplicate_of_title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-        "duplicate_of_source": "Wired",
-        "duplicate_of_id": "e2f84d53-3c9c-490f-a990-31106c7d96a4"
-      },
-      {
-        "category": "其他要闻",
-        "title": "‘Avengers’ and ‘Dune’ Eye Box Office Records",
-        "source": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-19/-avengers-and-dune-eye-box-office-records-video",
-        "duplicate_of_title": "《复仇者联盟5》票房突破7亿",
-        "duplicate_of_source": "36氪",
-        "duplicate_of_id": "24e1668b-64ea-46b1-8eb7-ae5ef0e9bfe8"
-      },
-      {
-        "category": "其他要闻",
-        "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-        "source": "Wired",
-        "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-        "duplicate_of_title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-        "duplicate_of_source": "Wired",
-        "duplicate_of_id": "5903d64f-7bc7-4a74-9153-c4cbdb5abaf4"
-      }
-    ],
-    "rebucket_enabled": true,
-    "rebucket_at": "2026-12-20T17:25:14",
-    "rebucket_pool_size": 200,
-    "rebucket_counts": {
-      "must-read": 10,
-      "AI前沿": 20,
-      "大国博弈": 4,
-      "产业趋势": 4,
-      "投资参考": 3,
-      "其他要闻": 159,
-      "noise": 18
-    },
-    "noise_rule_removed": 0,
-    "selection": {
-      "selected": 10,
-      "blocked": 183,
-      "cut": 7,
-      "reasons": {
-        "无强关键词": 93,
-        "score 1.2 < min_score 1.5": 10,
-        "标题命中必须排除规则": 4,
-        "评论/观点稿": 2,
-        "score 0.6 < min_score 1.5": 5,
-        "time_unknown": 33,
-        "超 36h 硬闸": 36
-      }
-    },
-    "focus_generated_at": "2026-12-20T17:33:40+08:00",
-    "focus_model": "heuristic",
-    "focus_source": "heuristic",
-    "focus_candidates": 32,
-    "focus_rejected_count": 0,
-    "focus_tokens": {
-      "in": 0,
-      "out": 0,
-      "calls": 0
-    },
-    "focus_threshold": 0.26,
-    "focus_cluster_stats": {
-      "threshold": 0.26,
-      "clusters": 10,
-      "cross_source_clusters": 5,
-      "cross_lang_clusters": 1,
-      "clustered_items": 20,
-      "cross_source_items": 10,
-      "max_cluster_size": 2,
-      "conflict_clusters": 0,
-      "edges": 10,
-      "idf_fallback": false,
-      "fp_sample": [
-        {
-          "pair": [
-            "How Iran fought back",
-            "Iran stand-off threatens to derail US defence bill for first time in 65 years"
-          ],
-          "score": 0.295
-        },
-        {
-          "pair": [
-            "开源社区推出“MIT+禁止Claude”许可证，限制Anthropic使用相关成果",
-            "开源社区推出“MIT+禁止Claude”许可证，限制Anthropic使用相关成果"
-          ],
-          "score": 0.75
-        },
-        {
-          "pair": [
-            "韩文秀：关注就业结构性矛盾 加强对人工智能就业影响监测应对",
-            "韩文秀：关注就业结构性矛盾 加强对人工智能就业影响监测应对"
-          ],
-          "score": 0.55
-        },
-        {
-          "pair": [
-            "香港IPO热潮降温，600宗交易悬而未决",
-            "香港IPO热潮降温，600宗交易悬而未决"
-          ],
-          "score": 0.55
-        },
-        {
-          "pair": [
-            "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-            "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing"
-          ],
-          "score": 0.358
-        }
-      ]
-    },
-    "focus_cache_hit": false,
-    "focus_calls_today": 2,
-    "must_read_cross_source": 0,
-    "must_read_total": 10,
-    "focus_display_in": 203,
-    "focus_display_out": 200,
-    "focus_conservation_ok": false,
-    "focus_must_read_dropped": 0,
-    "focus_must_read_backfilled": 0,
-    "focus_conflict_clusters": 0,
-    "cluster_threshold": 0.26,
-    "must_read_max_per_source": 3,
-    "source_cap_breach": false,
-    "must_read_max_source_count": 3,
-    "voice_why_hits": 4,
-    "voice_summary_review": 120
-  },
   "noise": [
     {
       "id": "48af0b99-f9d9-4a08-a563-d78af43feccd",
@@ -9662,34 +9455,179 @@
       "noise_reason": "title_blacklist"
     }
   ],
+  "meta": {
+    "date": "2026-12-20",
+    "updated_at": "2026-12-20T20:34:43",
+    "created_at": "2026-12-20T05:38:27",
+    "item_count": 218,
+    "last_run_new_items": 0,
+    "last_run_raw_fetched": 0,
+    "last_run_skipped_known": 0,
+    "last_run_skipped_discarded": 0,
+    "dedup_threshold": 0.5,
+    "dedup_removed": 2,
+    "dedup_log": [
+      {
+        "category": "其他要闻",
+        "title": "Police officers injured as Israel anti-government protests turn violent",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+        "duplicate_of_title": "Dozens injured in Israel as anti-government protests turn violent",
+        "duplicate_of_source": "Financial Times",
+        "duplicate_of_id": "efd643c1-29bb-4234-ad80-00fd6be83565"
+      },
+      {
+        "category": "其他要闻",
+        "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+        "source": "Wired",
+        "url": "https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time/",
+        "duplicate_of_title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+        "duplicate_of_source": "Wired",
+        "duplicate_of_id": "e2f84d53-3c9c-490f-a990-31106c7d96a4"
+      },
+      {
+        "category": "其他要闻",
+        "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+        "duplicate_of_title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+        "duplicate_of_source": "Financial Times",
+        "duplicate_of_id": "aea29494-0947-4a6a-9c6d-4b6297344bdc"
+      },
+      {
+        "category": "其他要闻",
+        "title": "‘Avengers’ and ‘Dune’ Eye Box Office Records",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-19/-avengers-and-dune-eye-box-office-records-video",
+        "duplicate_of_title": "《复仇者联盟5》票房突破7亿",
+        "duplicate_of_source": "36氪",
+        "duplicate_of_id": "24e1668b-64ea-46b1-8eb7-ae5ef0e9bfe8"
+      },
+      {
+        "category": "其他要闻",
+        "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+        "source": "Wired",
+        "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+        "duplicate_of_title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+        "duplicate_of_source": "Wired",
+        "duplicate_of_id": "5903d64f-7bc7-4a74-9153-c4cbdb5abaf4"
+      }
+    ],
+    "rebucket_enabled": true,
+    "rebucket_at": "2026-12-20T20:34:43",
+    "rebucket_pool_size": 200,
+    "rebucket_counts": {
+      "must-read": 10,
+      "AI前沿": 20,
+      "大国博弈": 4,
+      "产业趋势": 4,
+      "投资参考": 3,
+      "其他要闻": 159,
+      "noise": 18
+    },
+    "noise_rule_removed": 0,
+    "selection": {
+      "selected": 10,
+      "blocked": 183,
+      "cut": 7,
+      "reasons": {
+        "无强关键词": 87,
+        "score 1.2 < min_score 1.5": 10,
+        "标题命中必须排除规则": 3,
+        "评论/观点稿": 2,
+        "超 36h 硬闸": 47,
+        "score 0.6 < min_score 1.5": 1,
+        "time_unknown": 33
+      }
+    },
+    "focus_generated_at": "2026-12-20T20:34:59+08:00",
+    "focus_model": "deepseek/deepseek-chat",
+    "focus_source": "llm",
+    "focus_candidates": 28,
+    "focus_rejected_count": 15,
+    "focus_tokens": {
+      "in": 7470,
+      "out": 967,
+      "calls": 7
+    },
+    "focus_threshold": 0.26,
+    "focus_cluster_stats": {
+      "threshold": 0.26,
+      "clusters": 5,
+      "cross_source_clusters": 5,
+      "cross_lang_clusters": 1,
+      "clustered_items": 10,
+      "cross_source_items": 10,
+      "max_cluster_size": 2,
+      "conflict_clusters": 0,
+      "edges": 5,
+      "idf_fallback": false,
+      "fp_sample": []
+    },
+    "focus_cache_hit": false,
+    "focus_calls_today": 7,
+    "focus_budget": 7,
+    "focus_budget_source": "env:FOCUS_BUDGET",
+    "must_read_cross_source": 0,
+    "must_read_total": 10,
+    "focus_display_in": 200,
+    "focus_display_out": 200,
+    "focus_conservation_ok": true,
+    "focus_must_read_dropped": 1,
+    "focus_must_read_backfilled": 1,
+    "focus_conflict_clusters": 0,
+    "cluster_threshold": 0.26,
+    "must_read_max_per_source": 3,
+    "source_cap_breach": false,
+    "must_read_max_source_count": 3,
+    "voice_why_hits": 3,
+    "voice_summary_review": 119
+  },
   "focus": [
     {
       "rank": 1,
-      "title": "伊朗如何反击",
-      "url": "https://ig.ft.com/iran-fightback?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "published_at": "2026-12-20T13:00:02+08:00",
-      "published_cn": "12-20 13:00",
-      "why": "Financial Times 独家，5 小时前，今天还没见别家跟进",
-      "cluster_id": "c1",
-      "cluster_size": 2,
+      "title": "香港IPO热潮降温，600宗交易悬而未决",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+      "source": "Bloomberg",
+      "published_at": "2026-12-20T09:00:00+08:00",
+      "published_cn": "12-20 09:00",
+      "why": "600宗香港IPO排队却遇上AI淡季和监管收紧，这批发不出去，募资价得往下调。",
+      "cluster_id": null,
+      "cluster_size": null,
       "cluster_sources": [
-        "Financial Times"
+        "Bloomberg"
       ],
       "paywalled": true,
       "conflict": false,
-      "i": 0
+      "i": 2
     },
     {
       "rank": 2,
+      "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
+      "url": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "published_at": "2026-12-20T11:11:08+08:00",
+      "published_cn": "12-20 11:11",
+      "why": "OpenAI称AI证出了BSD秩猜想，千禧年难题若真被攻破，数学家得重写基础教材",
+      "cluster_id": null,
+      "cluster_size": null,
+      "cluster_sources": [
+        "爱范儿"
+      ],
+      "paywalled": false,
+      "conflict": false,
+      "i": 5
+    },
+    {
+      "rank": 3,
       "title": "开源社区推出“MIT+禁止Claude”许可证，限制Anthropic使用相关成果",
       "url": "https://36kr.com/newsflashes/4120226075627525?f=rss",
       "source": "36氪",
       "published_at": "2026-12-20T15:10:42+08:00",
       "published_cn": "12-20 15:10",
-      "why": "36氪 独家，2 小时前，今天还没见别家跟进",
-      "cluster_id": "c2",
-      "cluster_size": 2,
+      "why": "有人推出「MIT+禁止Claude」许可证反制Anthropic限制预训练，开源协议第一次被当武器用",
+      "cluster_id": null,
+      "cluster_size": null,
       "cluster_sources": [
         "36氪"
       ],
@@ -9698,38 +9636,38 @@
       "i": 1
     },
     {
-      "rank": 3,
-      "title": "韩文秀：关注就业结构性矛盾 加强对人工智能就业影响监测应对",
-      "url": "https://36kr.com/newsflashes/4120102555111688?f=rss",
+      "rank": 4,
+      "title": "美国在线券商罗宾汉将智能体交易功能接入ChatGPT、Grok等平台",
+      "url": "https://36kr.com/newsflashes/4119830466810118?f=rss",
       "source": "36氪",
-      "published_at": "2026-12-20T13:05:03+08:00",
-      "published_cn": "12-20 13:05",
-      "why": "36氪 独家，4 小时前，今天还没见别家跟进",
-      "cluster_id": "c3",
-      "cluster_size": 2,
+      "published_at": "2026-12-20T08:28:16+08:00",
+      "published_cn": "12-20 08:28",
+      "why": "Robinhood让用户在ChatGPT里一句话下单，券商的下单风控和隐私责任都得重新定义，就看监管跟不跟。",
+      "cluster_id": null,
+      "cluster_size": null,
       "cluster_sources": [
         "36氪"
       ],
       "paywalled": false,
       "conflict": false,
-      "i": 2
+      "i": 12
     },
     {
-      "rank": 4,
-      "title": "香港IPO热潮降温，600宗交易悬而未决",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
-      "source": "Bloomberg",
-      "published_at": "2026-12-20T09:00:00+08:00",
-      "published_cn": "12-20 09:00",
-      "why": "Bloomberg 独家，9 小时前，今天还没见别家跟进",
-      "cluster_id": "c4",
-      "cluster_size": 2,
+      "rank": 5,
+      "title": "韩文秀：关注就业结构性矛盾 加强对人工智能就业影响监测应对",
+      "url": "https://36kr.com/newsflashes/4120102555111688?f=rss",
+      "source": "36氪",
+      "published_at": "2026-12-20T13:05:03+08:00",
+      "published_cn": "12-20 13:05",
+      "why": "中央财办韩文秀点名AI对就业的冲击要提前监测，明年政策既要保就业又要化地方债，两头都不能松",
+      "cluster_id": null,
+      "cluster_size": null,
       "cluster_sources": [
-        "Bloomberg"
+        "36氪"
       ],
-      "paywalled": true,
+      "paywalled": false,
       "conflict": false,
-      "i": 5
+      "i": 3
     }
   ]
 }
