@@ -38,7 +38,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.2,
-      "hours_ago": 29.84,
+      "hours_ago": 29.91,
       "cluster_conflict": true,
       "cluster_id": "c3",
       "cluster_size": 2,
@@ -53,74 +53,80 @@
       "must_read_reason": "score=0.4 = tier1×w2.0×tf0.2; strong="
     },
     {
-      "id": "c987b594-896a-4a7c-8fc3-c7ded4c0cb10",
-      "title": "纳斯达克100指数年度调整下周一生效：Anthropic、通用汽车等5家公司获纳入",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4118780136542217?f=rss",
-      "summary": "纳斯达克公布纳斯达克100指数年度重组结果，Anthropic、通用汽车、希尔顿、金佰利和Medline将被纳入指数，Alnylam Pharmaceuticals、CoreWeave、DexCom、Microchip Technology和Old Dominion Freight Line将被剔除。调整将于2026年12月21日（周一）开盘前生效。纳斯达克表示，Anthropic此次纳入依据指数快速纳入规则实施。（财联社）",
-      "title_cn": null,
-      "summary_cn": "纳斯达克公布纳斯达克100指数年度重组结果，Anthropic、通用汽车、希尔顿、金佰利和Medline将被纳入指数，Alnylam Pharmaceuticals、CoreWeave、DexCom、Microchip Technology和Old Dominion Freight Line将被剔除。调整将于2026年12月21日（周一）开盘前生效。纳斯达克表示，Anthropic此次纳入依据指数快速纳入规则实施。（财联社）",
-      "published": "2026-12-19 16:06:43  +0800",
-      "published_at": "2026-12-19T16:06:43+08:00",
-      "published_parsed": [
-        2026,
-        12,
-        19,
-        8,
-        6,
-        43,
-        5,
-        353,
-        0
-      ],
-      "fetched_at": "2026-12-20T05:30:02.895459",
-      "status": "original",
-      "score": 3.0,
-      "category": "AI前沿",
-      "is_continuation": true,
-      "ai_summary": "纳斯达克公布纳斯达克100指数年度重组结果，Anthropic、通用汽车、希尔顿、金佰利和Medline将被纳入指数，Alnylam Pharmaceuticals、CoreWeave、DexCom、Microchip Technology和Old Dominion Freight Line将被剔除。调整将于2026年12月21日（周一）开盘前生效。纳斯达克表示，Anthropic此次纳入依据指数快速纳入规则实施。（财联社）",
-      "is_paywalled": false,
-      "kw_strong": [
-        "anthropic"
-      ],
-      "kw_weak": [
-        "公司",
-        "年度",
-        "technology"
-      ],
-      "score_tier": 3,
-      "source_weight": 2.0,
-      "score_base": 6.0,
-      "time_factor": 0.5,
-      "hours_ago": 21.42,
-      "category_evidence": {
-        "strong_hits": [
-          "anthropic"
-        ],
-        "strong_title_hits": [
-          "anthropic"
-        ],
-        "weak_hits": []
-      },
-      "must_read_reason": "score=3.0 = tier3×w2.0×tf0.5; strong=anthropic"
-    },
-    {
-      "id": "c5152adf-edfb-47f4-ad0d-4859537c6c44",
-      "title": "正牌官网也会藏“毒”？国家安全部提示",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4119863955738887?f=rss",
-      "summary": "国家安全部微信公众号发文，近日，有攻击者利用网站优化平台Optimizely的漏洞，向BBC、CNN、汇丰银行、Zoom、宜家等178个机构的官网注入了恶意代码。这些网站的服务器并未被攻破，但恶意脚本却随着网站正常调用的第三方服务，进入了用户的浏览器。链上交易记录显示，攻击者的钱包已收到多笔加密货币，而有多少银行卡号和登录凭据流向攻击者的服务器，目前仍不得而知。这起事件再次为我们敲响了警钟：数字时代的软件供应链安全不容忽视。（界面）",
-      "title_cn": null,
-      "summary_cn": "国家安全部微信公众号发文，近日，有攻击者利用网站优化平台Optimizely的漏洞，向BBC、CNN、汇丰银行、Zoom、宜家等178个机构的官网注入了恶意代码。这些网站的服务器并未被攻破，但恶意脚本却随着网站正常调用的第三方服务，进入了用户的浏览器。链上交易记录显示，攻击者的钱包已收到多笔加密货币，而有多少银行卡号和登录凭据流向攻击者的服务器，目前仍不得而知。这起事件再次为我们敲响了警钟：数字时代的软件供应链安全不容忽视。（界面）",
-      "published": "2026-12-20 09:02:20  +0800",
-      "published_at": "2026-12-20T09:02:20+08:00",
+      "id": "476eda24-6c76-4e1d-bf0d-5bc8026123c7",
+      "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+      "summary": "Hong Kong’s biggest fundraising boom in years is losing steam, raising questions over whether the city can sustain its revival as a global listing hub as the artificial intelligence trade falters and regulatory scrutiny intensifies.",
+      "title_cn": "香港IPO热潮降温，600宗交易悬而未决",
+      "summary_cn": "香港多年来规模最大的融资热潮正逐渐降温。随着人工智能产业陷入困境、监管审查日益加强，香港能否维持其作为全球上市中心的复苏势头，也因此受到质疑。",
+      "published": "Sun, 20 Dec 2026 01:00:00 GMT",
+      "published_at": "2026-12-20T09:00:00+08:00",
       "published_parsed": [
         2026,
         12,
         20,
         1,
-        2,
+        0,
+        0,
+        6,
+        354,
+        0
+      ],
+      "fetched_at": "2026-12-20T11:00:26+08:00",
+      "status": "new",
+      "is_opinion": false,
+      "category": "财经",
+      "is_paywalled": true,
+      "kw_strong": [
+        "IPO",
+        "ipo"
+      ],
+      "kw_weak": [
+        "IPO",
+        "artificial intelligence",
+        "deal",
+        "deals",
+        "global",
+        "trade"
+      ],
+      "score_tier": 3,
+      "source_weight": 2.0,
+      "score_base": 6.0,
+      "time_factor": 1.0,
+      "hours_ago": 4.61,
+      "score": 6.0,
+      "category_evidence": {
+        "strong_hits": [
+          "IPO",
+          "ipo"
+        ],
+        "strong_title_hits": [
+          "IPO",
+          "ipo"
+        ],
+        "weak_hits": []
+      },
+      "must_read_reason": "score=6.0 = tier3×w2.0×tf1.0; strong=IPO,ipo",
+      "paywalled": true
+    },
+    {
+      "id": "a5219e9b-b33d-408b-9ac8-8c76432a5655",
+      "title": "苹果CEO特努斯：不会急于调整战略 iPhone的发展远未到尽头",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4119938168344833?f=rss",
+      "summary": "自接替蒂姆 · 库克（Tim Cook）出任苹果 CEO 以来，约翰 · 特努斯（John Ternus）首次到访伦敦，并在巴特西发电站内新近开业的 Apple Music Hall 接受了设计媒体 Dezeen 的专访，采访内容于当地时间 12 月 15 日发布。尽管特努斯将为苹果带来自己的领导风格，但他强调，公司不会立即对战略进行大刀阔斧的调整。（新浪财经）",
+      "title_cn": null,
+      "summary_cn": "自接替蒂姆 · 库克（Tim Cook）出任苹果 CEO 以来，约翰 · 特努斯（John Ternus）首次到访伦敦，并在巴特西发电站内新近开业的 Apple Music Hall 接受了设计媒体 Dezeen 的专访，采访内容于当地时间 12 月 15 日发布。尽管特努斯将为苹果带来自己的领导风格，但他强调，公司不会立即对战略进行大刀阔斧的调整。（新浪财经）",
+      "published": "2026-12-20 10:17:49  +0800",
+      "published_at": "2026-12-20T10:17:49+08:00",
+      "published_parsed": [
+        2026,
+        12,
         20,
+        2,
+        17,
+        49,
         6,
         354,
         0
@@ -128,102 +134,96 @@
       "fetched_at": "2026-12-20T11:00:03+08:00",
       "status": "original",
       "is_opinion": false,
-      "category": "must-read",
+      "category": "其他要闻",
       "is_paywalled": false,
-      "kw_strong": [
-        "供应链"
-      ],
+      "kw_strong": [],
       "kw_weak": [
-        "平台",
-        "服务",
-        "用户",
-        "银行"
+        "公司",
+        "战略",
+        "ceo"
       ],
-      "score_tier": 3,
+      "score_tier": 1,
       "source_weight": 2.0,
-      "score_base": 6.0,
+      "score_base": 2.0,
       "time_factor": 1.0,
-      "hours_ago": 4.5,
-      "score": 6.0,
-      "must_read_reason": "score=6.0 = tier3×w2.0×tf1.0; strong=供应链",
-      "ai_summary": "国家安全部微信公众号发文，近日，有攻击者利用网站优化平台Optimizely的漏洞，向BBC、CNN、汇丰银行、Zoom、宜家等178个机构的官网注入了恶意代码。这些网站的服务器并未被攻破，但恶意脚本却随着网站正常调用的第三方服务，进入了用户的浏览器。链上交易记录显示，攻击者的钱包已收到多笔加密货币，而有多少银行卡号和登录凭据流向攻击者的服务器，目前仍不得而知。这起事件再次为我们敲响了警钟：数字时代的软件供应链安全不容忽视。（界面）"
+      "hours_ago": 3.31,
+      "score": 2.0,
+      "ai_summary": "自接替蒂姆 · 库克（Tim Cook）出任苹果 CEO 以来，约翰 · 特努斯（John Ternus）首次到访伦敦，并在巴特西发电站内新近开业的 Apple Music Hall 接受了设计媒体 Dezeen 的专访，采访内容于当地时间 12 月 15 日发布。尽管特努斯将为苹果带来自己的领导风格，但他强调，公司不会立即对战略进行大刀阔斧的调整。（新浪财经）",
+      "must_read_reason": "score=2.0 = tier1×w2.0×tf1.0; strong="
     },
     {
-      "id": "fefd8474-61e6-4cbd-bf59-368b9064f14e",
-      "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
-      "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
-      "title_cn": "伊朗僵局可能使美国国防法案65年来首次面临夭折。",
-      "summary_cn": "议员们因民主党试图限制唐纳德·特朗普对伊朗的军事行动而陷入僵局。",
-      "published": "Sat, 19 Dec 2026 11:00:00 GMT",
-      "published_at": "2026-12-19T19:00:00+08:00",
+      "id": "0f3e1893-fc4f-4064-b4ee-b31956511e2b",
+      "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
+      "source": "爱范儿",
+      "url": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "title_cn": null,
+      "summary_cn": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "published": "Sat, 19 Dec 2026 01:49:53 +0000",
+      "published_at": "2026-12-19T09:49:53+08:00",
       "published_parsed": [
         2026,
         12,
         19,
-        11,
-        0,
-        0,
+        1,
+        49,
+        53,
         5,
         353,
         0
       ],
-      "fetched_at": "2026-12-20T05:32:05.793491",
-      "status": "translated",
-      "score": 4.5,
-      "category": "must-read",
+      "fetched_at": "2026-12-20T05:30:23.475809",
+      "status": "original",
+      "score": 1.2,
+      "category": "AI前沿",
       "is_continuation": true,
-      "ai_summary": "议员们在民主党推动限制特朗普对伊朗伊斯兰共和国采取军事行动的问题上陷入僵局。",
-      "summary_source": "cloud",
-      "is_paywalled": true,
+      "ai_summary": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "is_paywalled": false,
       "kw_strong": [
-        "defence bill",
-        "iran"
+        "chatgpt",
+        "openai"
       ],
       "kw_weak": [
-        "US",
-        "us"
+        "AI",
+        "ai"
       ],
       "score_tier": 3,
-      "source_weight": 3.0,
-      "score_base": 9.0,
-      "time_factor": 0.5,
-      "hours_ago": 18.54,
+      "source_weight": 2.0,
+      "score_base": 6.0,
+      "time_factor": 0.2,
+      "hours_ago": 27.78,
       "category_evidence": {
         "strong_hits": [
-          "defence bill",
-          "iran"
+          "chatgpt",
+          "openai"
         ],
         "strong_title_hits": [
-          "defence bill",
-          "iran"
+          "chatgpt",
+          "openai"
         ],
         "weak_hits": [
-          "military",
-          "us"
+          "ai"
         ]
       },
-      "must_read_reason": "score=4.5 = tier3×w3.0×tf0.5; strong=defence bill,iran",
-      "paywalled": true
+      "must_read_reason": "score=1.2 = tier3×w2.0×tf0.2; strong=chatgpt,openai"
     },
     {
-      "id": "f6aeddfb-61ef-4961-8d5c-c57675b8c323",
-      "title": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill",
+      "id": "5d19b6f4-7703-4e91-96e0-5e5d60c96dc7",
+      "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
       "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
-      "summary": "Anglo American Plc’s Los Bronces copper mine in Chile was ordered to shut down for 10 days following a string of spills into sources of drinking water for the capital, Santiago.",
-      "title_cn": "英美资源公司被责令关闭其在智利的矿山10天，原因是发生了新的泄漏事故",
-      "summary_cn": "英美资源集团位于智利的洛斯布伦塞斯铜矿因接连发生泄漏，污染首都圣地亚哥的饮用水源，被勒令停产10天。",
-      "published": "Sat, 19 Dec 2026 14:01:45 GMT",
-      "published_at": "2026-12-19T22:01:45+08:00",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
+      "summary": "Wall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporarily.",
+      "title_cn": "人工智能：喘息之机还是破局之战？一场涉及4.5万亿美元的市场大争论即将上演",
+      "summary_cn": "华尔街将记住2026年，因为人工智能交易泡沫是在这一年破裂的——至少暂时如此。",
+      "published": "Sat, 19 Dec 2026 14:00:00 GMT",
+      "published_at": "2026-12-19T22:00:00+08:00",
       "published_parsed": [
         2026,
         12,
         19,
         14,
-        1,
-        45,
+        0,
+        0,
         5,
         353,
         0
@@ -232,18 +232,22 @@
       "status": "translated",
       "score": 1.0,
       "category": "其他要闻",
-      "ai_summary": "英美资源公司位于智利的洛斯布龙塞斯铜矿因一连串泄漏事故污染首都圣地亚哥的饮用水源，被勒令停产10天。",
+      "ai_summary": "华尔街将记住2026年，因为那一年人工智能交易崩盘了——至少暂时如此。",
       "summary_source": "cloud",
       "is_paywalled": true,
       "kw_strong": [],
       "kw_weak": [
-        "new"
+        "AI",
+        "ai",
+        "artificial intelligence",
+        "market",
+        "trade"
       ],
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 15.51,
+      "hours_ago": 15.61,
       "paywalled": true,
       "must_read_reason": "score=1.0 = tier1×w2.0×tf0.5; strong="
     },
@@ -284,7 +288,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 1.0,
-      "hours_ago": 5.87,
+      "hours_ago": 5.94,
       "score": 2.0,
       "ai_summary": "凯莉·米洛、杰辛达·阿德恩和罗伯特·欧文对这一宣布表示欢迎；全球正积极推动环境领导力\n\n获取我们的突发新闻邮件、免费应用或每日新闻播客\n\n悉尼已揭晓，成为2027年“地球奖”主办城市。“地球奖”是由威廉王子创立的著名环境奖项。\n\n在全球呼吁采取行动、展现环境领导力的背景下，这场活动被誉为对澳大利亚、新西兰和太平洋岛屿的特别礼赞。继续阅读……",
       "summary_source": "cloud",
@@ -338,7 +342,7 @@
       "source_weight": 3.0,
       "score_base": 3.0,
       "time_factor": 0.5,
-      "hours_ago": 17.89,
+      "hours_ago": 17.96,
       "title_cn_fixed": true,
       "paywalled": true,
       "cluster_conflict": false,
@@ -402,7 +406,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 1.0,
-      "hours_ago": 4.34,
+      "hours_ago": 4.41,
       "score": 6.0,
       "category_evidence": {
         "strong_hits": [
@@ -419,6 +423,50 @@
       },
       "must_read_reason": "score=6.0 = tier3×w2.0×tf1.0; strong=具身智能,大模型,并购",
       "ai_summary": "赛迪顾问预计，2027年，中国人工智能核心产业规模将达到2.1万亿元左右，增长的来源发生置换。白润轩预计，增速最快的板块集中在大模型服务、智能体应用与具身智能整机及服务，三者在核心产业结构中的占比合计接近一半，具身智能整机及服务从样机进入批量出货。其中大模型服务占24%、行业软件与解决方案占20%、智能体应用占12%、具身智能整机及服务占10%。产业向头部集中也在加快。白润轩表示，预计2027年，通用大模型市场将形成寡头主导的格局，缺乏场景支撑的模型公司转向行业模型或退出市场，中间层模型公司成建制退出或被并购的情况预计将首次出现。（新浪财经）"
+    },
+    {
+      "id": "c5152adf-edfb-47f4-ad0d-4859537c6c44",
+      "title": "正牌官网也会藏“毒”？国家安全部提示",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4119863955738887?f=rss",
+      "summary": "国家安全部微信公众号发文，近日，有攻击者利用网站优化平台Optimizely的漏洞，向BBC、CNN、汇丰银行、Zoom、宜家等178个机构的官网注入了恶意代码。这些网站的服务器并未被攻破，但恶意脚本却随着网站正常调用的第三方服务，进入了用户的浏览器。链上交易记录显示，攻击者的钱包已收到多笔加密货币，而有多少银行卡号和登录凭据流向攻击者的服务器，目前仍不得而知。这起事件再次为我们敲响了警钟：数字时代的软件供应链安全不容忽视。（界面）",
+      "title_cn": null,
+      "summary_cn": "国家安全部微信公众号发文，近日，有攻击者利用网站优化平台Optimizely的漏洞，向BBC、CNN、汇丰银行、Zoom、宜家等178个机构的官网注入了恶意代码。这些网站的服务器并未被攻破，但恶意脚本却随着网站正常调用的第三方服务，进入了用户的浏览器。链上交易记录显示，攻击者的钱包已收到多笔加密货币，而有多少银行卡号和登录凭据流向攻击者的服务器，目前仍不得而知。这起事件再次为我们敲响了警钟：数字时代的软件供应链安全不容忽视。（界面）",
+      "published": "2026-12-20 09:02:20  +0800",
+      "published_at": "2026-12-20T09:02:20+08:00",
+      "published_parsed": [
+        2026,
+        12,
+        20,
+        1,
+        2,
+        20,
+        6,
+        354,
+        0
+      ],
+      "fetched_at": "2026-12-20T11:00:03+08:00",
+      "status": "original",
+      "is_opinion": false,
+      "category": "must-read",
+      "is_paywalled": false,
+      "kw_strong": [
+        "供应链"
+      ],
+      "kw_weak": [
+        "平台",
+        "服务",
+        "用户",
+        "银行"
+      ],
+      "score_tier": 3,
+      "source_weight": 2.0,
+      "score_base": 6.0,
+      "time_factor": 1.0,
+      "hours_ago": 4.57,
+      "score": 6.0,
+      "must_read_reason": "score=6.0 = tier3×w2.0×tf1.0; strong=供应链",
+      "ai_summary": "国家安全部微信公众号发文，近日，有攻击者利用网站优化平台Optimizely的漏洞，向BBC、CNN、汇丰银行、Zoom、宜家等178个机构的官网注入了恶意代码。这些网站的服务器并未被攻破，但恶意脚本却随着网站正常调用的第三方服务，进入了用户的浏览器。链上交易记录显示，攻击者的钱包已收到多笔加密货币，而有多少银行卡号和登录凭据流向攻击者的服务器，目前仍不得而知。这起事件再次为我们敲响了警钟：数字时代的软件供应链安全不容忽视。（界面）"
     },
     {
       "id": "81e1aced-cd01-436c-959e-55a75f7f3a1e",
@@ -459,7 +507,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 1.0,
-      "hours_ago": 4.51,
+      "hours_ago": 4.58,
       "score": 6.0,
       "category_evidence": {
         "strong_hits": [
@@ -478,69 +526,60 @@
       },
       "must_read_reason": "score=6.0 = tier3×w2.0×tf1.0; strong=IPO,ipo",
       "ai_summary": "12月18日，深交所官网显示，北京植物医生化妆品股份有限公司（简称“植物医生”）主板IPO撤单。深交所发布的《关于终止对北京植物医生化妆品股份有限公司首次公开发行股票并在主板上市审核的决定》显示，植物医生提交了撤回首次公开发行股票并在主板上市的申请文件，保荐人也同步提交了撤销申请。根据《深圳证券交易所股票发行上市审核规则（2024年修订）》第六十二条的有关规定，深交所决定终止对植物医生IPO的审核。从2017年首次谋划到如今的IPO撤单，植物医生的IPO之路走了近10年。（澎湃新闻）"
-    },
+    }
+  ],
+  "AI前沿": [
     {
-      "id": "1a53a231-d29a-48bc-9cb4-94db7e7eb9b5",
-      "title": "美国在线券商罗宾汉将智能体交易功能接入ChatGPT、Grok等平台",
+      "id": "c987b594-896a-4a7c-8fc3-c7ded4c0cb10",
+      "title": "纳斯达克100指数年度调整下周一生效：Anthropic、通用汽车等5家公司获纳入",
       "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4119830466810118?f=rss",
-      "summary": "当地时间12月17日，美国在线券商罗宾汉（Robinhood）宣布推出智能体交易服务，用户可通过其Muse连接器及ChatGPT、Grok Bot插件，将AI智能体接入罗宾汉交易MCP服务器，用于资产研究、投资组合分析及提出或执行交易。通过Muse和ChatGPT进行的智能体交易目前均需人工批准，Grok用户则可自行选择是否启用人工审批。罗宾汉称，自今年5月推出相关服务以来，已有超过25万名客户开设智能体交易账户，智能体每日工具调用量超过1亿次。（界面）",
+      "url": "https://36kr.com/newsflashes/4118780136542217?f=rss",
+      "summary": "纳斯达克公布纳斯达克100指数年度重组结果，Anthropic、通用汽车、希尔顿、金佰利和Medline将被纳入指数，Alnylam Pharmaceuticals、CoreWeave、DexCom、Microchip Technology和Old Dominion Freight Line将被剔除。调整将于2026年12月21日（周一）开盘前生效。纳斯达克表示，Anthropic此次纳入依据指数快速纳入规则实施。（财联社）",
       "title_cn": null,
-      "summary_cn": "当地时间12月17日，美国在线券商罗宾汉（Robinhood）宣布推出智能体交易服务，用户可通过其Muse连接器及ChatGPT、Grok Bot插件，将AI智能体接入罗宾汉交易MCP服务器，用于资产研究、投资组合分析及提出或执行交易。通过Muse和ChatGPT进行的智能体交易目前均需人工批准，Grok用户则可自行选择是否启用人工审批。罗宾汉称，自今年5月推出相关服务以来，已有超过25万名客户开设智能体交易账户，智能体每日工具调用量超过1亿次。（界面）",
-      "published": "2026-12-20 08:28:16  +0800",
-      "published_at": "2026-12-20T08:28:16+08:00",
+      "summary_cn": "纳斯达克公布纳斯达克100指数年度重组结果，Anthropic、通用汽车、希尔顿、金佰利和Medline将被纳入指数，Alnylam Pharmaceuticals、CoreWeave、DexCom、Microchip Technology和Old Dominion Freight Line将被剔除。调整将于2026年12月21日（周一）开盘前生效。纳斯达克表示，Anthropic此次纳入依据指数快速纳入规则实施。（财联社）",
+      "published": "2026-12-19 16:06:43  +0800",
+      "published_at": "2026-12-19T16:06:43+08:00",
       "published_parsed": [
         2026,
         12,
-        20,
-        0,
-        28,
-        16,
+        19,
+        8,
         6,
-        354,
+        43,
+        5,
+        353,
         0
       ],
-      "fetched_at": "2026-12-20T11:00:03+08:00",
+      "fetched_at": "2026-12-20T05:30:02.895459",
       "status": "original",
-      "is_opinion": false,
-      "category": "must-read",
+      "score": 3.0,
+      "category": "AI前沿",
+      "is_continuation": true,
+      "ai_summary": "纳斯达克公布纳斯达克100指数年度重组结果，Anthropic、通用汽车、希尔顿、金佰利和Medline将被纳入指数，Alnylam Pharmaceuticals、CoreWeave、DexCom、Microchip Technology和Old Dominion Freight Line将被剔除。调整将于2026年12月21日（周一）开盘前生效。纳斯达克表示，Anthropic此次纳入依据指数快速纳入规则实施。（财联社）",
       "is_paywalled": false,
       "kw_strong": [
-        "智能体",
-        "chatgpt"
+        "anthropic"
       ],
       "kw_weak": [
-        "AI",
-        "平台",
-        "投资",
-        "服务",
-        "用户",
-        "ai"
+        "公司",
+        "年度",
+        "technology"
       ],
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 1.0,
-      "hours_ago": 5.07,
-      "score": 6.0,
+      "time_factor": 0.5,
+      "hours_ago": 21.49,
       "category_evidence": {
         "strong_hits": [
-          "chatgpt",
-          "智能体"
+          "anthropic"
         ],
         "strong_title_hits": [
-          "chatgpt",
-          "智能体"
+          "anthropic"
         ],
-        "weak_hits": [
-          "ai"
-        ]
-      },
-      "must_read_reason": "score=6.0 = tier3×w2.0×tf1.0; strong=智能体,chatgpt",
-      "ai_summary": "当地时间12月17日，美国在线券商罗宾汉（Robinhood）宣布推出智能体交易服务，用户可通过其Muse连接器及ChatGPT、Grok Bot插件，将AI智能体接入罗宾汉交易MCP服务器，用于资产研究、投资组合分析及提出或执行交易。通过Muse和ChatGPT进行的智能体交易目前均需人工批准，Grok用户则可自行选择是否启用人工审批。罗宾汉称，自今年5月推出相关服务以来，已有超过25万名客户开设智能体交易账户，智能体每日工具调用量超过1亿次。（界面）"
-    }
-  ],
-  "AI前沿": [
+        "weak_hits": []
+      }
+    },
     {
       "id": "bf0eb19f-6fe5-48ef-9a31-eac11e9d920b",
       "title": "腾讯WorkBuddy内置模型已接入Qwen4-Max",
@@ -580,7 +619,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.5,
-      "hours_ago": 23.01,
+      "hours_ago": 23.08,
       "category_evidence": {
         "strong_hits": [
           "qwen",
@@ -636,7 +675,7 @@
       "source_weight": 3.0,
       "score_base": 9.0,
       "time_factor": 0.2,
-      "hours_ago": 24.53,
+      "hours_ago": 24.6,
       "category_evidence": {
         "strong_hits": [
           "claude"
@@ -649,61 +688,6 @@
         ]
       },
       "paywalled": true
-    },
-    {
-      "id": "0f3e1893-fc4f-4064-b4ee-b31956511e2b",
-      "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
-      "source": "爱范儿",
-      "url": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "title_cn": null,
-      "summary_cn": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "published": "Sat, 19 Dec 2026 01:49:53 +0000",
-      "published_at": "2026-12-19T09:49:53+08:00",
-      "published_parsed": [
-        2026,
-        12,
-        19,
-        1,
-        49,
-        53,
-        5,
-        353,
-        0
-      ],
-      "fetched_at": "2026-12-20T05:30:23.475809",
-      "status": "original",
-      "score": 1.2,
-      "category": "AI前沿",
-      "is_continuation": true,
-      "ai_summary": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "is_paywalled": false,
-      "kw_strong": [
-        "chatgpt",
-        "openai"
-      ],
-      "kw_weak": [
-        "AI",
-        "ai"
-      ],
-      "score_tier": 3,
-      "source_weight": 2.0,
-      "score_base": 6.0,
-      "time_factor": 0.2,
-      "hours_ago": 27.71,
-      "category_evidence": {
-        "strong_hits": [
-          "chatgpt",
-          "openai"
-        ],
-        "strong_title_hits": [
-          "chatgpt",
-          "openai"
-        ],
-        "weak_hits": [
-          "ai"
-        ]
-      }
     },
     {
       "id": "c43f6262-5759-4a7e-8165-e5f83da0287e",
@@ -771,7 +755,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 27.96,
+      "hours_ago": 28.03,
       "category_evidence": {
         "strong_hits": [
           "gpu",
@@ -859,7 +843,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 28.52,
+      "hours_ago": 28.59,
       "category_evidence": {
         "strong_hits": [
           "chatgpt",
@@ -916,7 +900,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 28.7,
+      "hours_ago": 28.77,
       "category_evidence": {
         "strong_hits": [
           "gemini"
@@ -976,7 +960,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 37.54,
+      "hours_ago": 37.61,
       "category_evidence": {
         "strong_hits": [
           "ai chips",
@@ -1030,7 +1014,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 39.58,
+      "hours_ago": 39.65,
       "category_evidence": {
         "strong_hits": [
           "智驾"
@@ -1079,7 +1063,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 43.48,
+      "hours_ago": 43.55,
       "category_evidence": {
         "strong_hits": [
           "智驾"
@@ -1129,7 +1113,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 43.49,
+      "hours_ago": 43.56,
       "category_evidence": {
         "strong_hits": [
           "chatgpt"
@@ -1190,7 +1174,7 @@
       "source_weight": 3.0,
       "score_base": 9.0,
       "time_factor": 0.0,
-      "hours_ago": 43.54,
+      "hours_ago": 43.61,
       "category_evidence": {
         "strong_hits": [
           "ai computing",
@@ -1338,6 +1322,66 @@
       }
     },
     {
+      "id": "1a53a231-d29a-48bc-9cb4-94db7e7eb9b5",
+      "title": "美国在线券商罗宾汉将智能体交易功能接入ChatGPT、Grok等平台",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4119830466810118?f=rss",
+      "summary": "当地时间12月17日，美国在线券商罗宾汉（Robinhood）宣布推出智能体交易服务，用户可通过其Muse连接器及ChatGPT、Grok Bot插件，将AI智能体接入罗宾汉交易MCP服务器，用于资产研究、投资组合分析及提出或执行交易。通过Muse和ChatGPT进行的智能体交易目前均需人工批准，Grok用户则可自行选择是否启用人工审批。罗宾汉称，自今年5月推出相关服务以来，已有超过25万名客户开设智能体交易账户，智能体每日工具调用量超过1亿次。（界面）",
+      "title_cn": null,
+      "summary_cn": "当地时间12月17日，美国在线券商罗宾汉（Robinhood）宣布推出智能体交易服务，用户可通过其Muse连接器及ChatGPT、Grok Bot插件，将AI智能体接入罗宾汉交易MCP服务器，用于资产研究、投资组合分析及提出或执行交易。通过Muse和ChatGPT进行的智能体交易目前均需人工批准，Grok用户则可自行选择是否启用人工审批。罗宾汉称，自今年5月推出相关服务以来，已有超过25万名客户开设智能体交易账户，智能体每日工具调用量超过1亿次。（界面）",
+      "published": "2026-12-20 08:28:16  +0800",
+      "published_at": "2026-12-20T08:28:16+08:00",
+      "published_parsed": [
+        2026,
+        12,
+        20,
+        0,
+        28,
+        16,
+        6,
+        354,
+        0
+      ],
+      "fetched_at": "2026-12-20T11:00:03+08:00",
+      "status": "original",
+      "is_opinion": false,
+      "category": "must-read",
+      "is_paywalled": false,
+      "kw_strong": [
+        "智能体",
+        "chatgpt"
+      ],
+      "kw_weak": [
+        "AI",
+        "平台",
+        "投资",
+        "服务",
+        "用户",
+        "ai"
+      ],
+      "score_tier": 3,
+      "source_weight": 2.0,
+      "score_base": 6.0,
+      "time_factor": 1.0,
+      "hours_ago": 5.14,
+      "score": 6.0,
+      "category_evidence": {
+        "strong_hits": [
+          "chatgpt",
+          "智能体"
+        ],
+        "strong_title_hits": [
+          "chatgpt",
+          "智能体"
+        ],
+        "weak_hits": [
+          "ai"
+        ]
+      },
+      "must_read_reason": "score=6.0 = tier3×w2.0×tf1.0; strong=智能体,chatgpt",
+      "ai_summary": "当地时间12月17日，美国在线券商罗宾汉（Robinhood）宣布推出智能体交易服务，用户可通过其Muse连接器及ChatGPT、Grok Bot插件，将AI智能体接入罗宾汉交易MCP服务器，用于资产研究、投资组合分析及提出或执行交易。通过Muse和ChatGPT进行的智能体交易目前均需人工批准，Grok用户则可自行选择是否启用人工审批。罗宾汉称，自今年5月推出相关服务以来，已有超过25万名客户开设智能体交易账户，智能体每日工具调用量超过1亿次。（界面）"
+    },
+    {
       "id": "ac50ea4e-4d1d-47d0-ae88-57bf55445fd0",
       "title": "Claude iOS应用部分用户无法通过苹果账号登录",
       "source": "36氪",
@@ -1376,7 +1420,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 1.0,
-      "hours_ago": 5.11,
+      "hours_ago": 5.18,
       "score": 6.0,
       "category_evidence": {
         "strong_hits": [
@@ -1395,6 +1439,60 @@
     }
   ],
   "大国博弈": [
+    {
+      "id": "22888bbe-8fea-4efa-8e51-83c319cc2d88",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "title_cn": "罗马尼亚指控俄罗斯在北约成员国水域袭击三艘货船",
+      "summary_cn": "欧洲各地对俄罗斯针对支持乌克兰的国家的行动日益担忧。",
+      "published": "Sat, 19 Dec 2026 17:22:40 GMT",
+      "published_at": "2026-12-20T01:22:40+08:00",
+      "published_parsed": [
+        2026,
+        12,
+        19,
+        17,
+        22,
+        40,
+        5,
+        353,
+        0
+      ],
+      "fetched_at": "2026-12-20T05:32:42.854579",
+      "status": "translated",
+      "score": 1.5,
+      "category": "大国博弈",
+      "ai_summary": "随着俄罗斯针对支持乌克兰的国家采取行动，欧洲各地的担忧日益加剧。",
+      "summary_source": "cloud",
+      "is_paywalled": false,
+      "kw_strong": [
+        "nato",
+        "russia",
+        "ukraine"
+      ],
+      "kw_weak": [],
+      "score_tier": 3,
+      "source_weight": 1.0,
+      "score_base": 3.0,
+      "time_factor": 0.5,
+      "hours_ago": 12.23,
+      "category_evidence": {
+        "strong_hits": [
+          "nato",
+          "russia",
+          "ukraine"
+        ],
+        "strong_title_hits": [
+          "nato",
+          "russia"
+        ],
+        "weak_hits": [
+          "russia"
+        ]
+      }
+    },
     {
       "id": "9445822e-9254-4798-b431-38d0cd9b03b4",
       "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
@@ -1431,7 +1529,7 @@
       "source_weight": 1.0,
       "score_base": 3.0,
       "time_factor": 0.5,
-      "hours_ago": 13.54,
+      "hours_ago": 13.61,
       "category_evidence": {
         "strong_hits": [
           "ukraine"
@@ -1487,7 +1585,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 28.25,
+      "hours_ago": 28.32,
       "category_evidence": {
         "strong_hits": [
           "north korea",
@@ -1500,61 +1598,6 @@
           "us"
         ]
       }
-    },
-    {
-      "id": "22888bbe-8fea-4efa-8e51-83c319cc2d88",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "title_cn": "罗马尼亚指控俄罗斯在北约成员国水域袭击三艘货船",
-      "summary_cn": "欧洲各地对俄罗斯针对支持乌克兰的国家的行动日益担忧。",
-      "published": "Sat, 19 Dec 2026 17:22:40 GMT",
-      "published_at": "2026-12-20T01:22:40+08:00",
-      "published_parsed": [
-        2026,
-        12,
-        19,
-        17,
-        22,
-        40,
-        5,
-        353,
-        0
-      ],
-      "fetched_at": "2026-12-20T05:32:42.854579",
-      "status": "translated",
-      "score": 1.5,
-      "category": "大国博弈",
-      "ai_summary": "随着俄罗斯针对支持乌克兰的国家采取行动，欧洲各地的担忧日益加剧。",
-      "summary_source": "cloud",
-      "is_paywalled": false,
-      "kw_strong": [
-        "nato",
-        "russia",
-        "ukraine"
-      ],
-      "kw_weak": [],
-      "score_tier": 3,
-      "source_weight": 1.0,
-      "score_base": 3.0,
-      "time_factor": 0.5,
-      "hours_ago": 12.16,
-      "category_evidence": {
-        "strong_hits": [
-          "nato",
-          "russia",
-          "ukraine"
-        ],
-        "strong_title_hits": [
-          "nato",
-          "russia"
-        ],
-        "weak_hits": [
-          "russia"
-        ]
-      },
-      "must_read_reason": "score=1.5 = tier3×w1.0×tf0.5; strong=nato,russia,ukraine"
     },
     {
       "id": "705a26d3-0b2e-4434-af40-6e54f43b3717",
@@ -1601,7 +1644,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.5,
-      "hours_ago": 14.59,
+      "hours_ago": 14.66,
       "category_evidence": {
         "strong_hits": [
           "hormuz",
@@ -1615,6 +1658,65 @@
         ]
       },
       "must_read_reason": "score=3.0 = tier3×w2.0×tf0.5; strong=hormuz,opec",
+      "paywalled": true
+    },
+    {
+      "id": "fefd8474-61e6-4cbd-bf59-368b9064f14e",
+      "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+      "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
+      "title_cn": "伊朗僵局可能使美国国防法案65年来首次面临夭折。",
+      "summary_cn": "议员们因民主党试图限制唐纳德·特朗普对伊朗的军事行动而陷入僵局。",
+      "published": "Sat, 19 Dec 2026 11:00:00 GMT",
+      "published_at": "2026-12-19T19:00:00+08:00",
+      "published_parsed": [
+        2026,
+        12,
+        19,
+        11,
+        0,
+        0,
+        5,
+        353,
+        0
+      ],
+      "fetched_at": "2026-12-20T05:32:05.793491",
+      "status": "translated",
+      "score": 4.5,
+      "category": "must-read",
+      "is_continuation": true,
+      "ai_summary": "议员们在民主党推动限制特朗普对伊朗伊斯兰共和国采取军事行动的问题上陷入僵局。",
+      "summary_source": "cloud",
+      "is_paywalled": true,
+      "kw_strong": [
+        "defence bill",
+        "iran"
+      ],
+      "kw_weak": [
+        "US",
+        "us"
+      ],
+      "score_tier": 3,
+      "source_weight": 3.0,
+      "score_base": 9.0,
+      "time_factor": 0.5,
+      "hours_ago": 18.61,
+      "category_evidence": {
+        "strong_hits": [
+          "defence bill",
+          "iran"
+        ],
+        "strong_title_hits": [
+          "defence bill",
+          "iran"
+        ],
+        "weak_hits": [
+          "military",
+          "us"
+        ]
+      },
+      "must_read_reason": "score=4.5 = tier3×w3.0×tf0.5; strong=defence bill,iran",
       "paywalled": true
     }
   ],
@@ -1654,7 +1756,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 1.0,
-      "hours_ago": 4.39,
+      "hours_ago": 4.46,
       "score": 2.0,
       "category_evidence": {
         "strong_hits": [
@@ -1711,7 +1813,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.5,
-      "hours_ago": 22.86,
+      "hours_ago": 22.93,
       "category_evidence": {
         "strong_hits": [
           "融资"
@@ -1895,50 +1997,10 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 1.0,
-      "hours_ago": 3.08,
+      "hours_ago": 3.15,
       "score": 2.0,
       "ai_summary": "已有数十家企业受到影响，数百万客户的数据遭到泄露，澳大利亚民众被警告预计将出现更多由人工智能引发的数据泄露事件。\n\n读者热线：请告诉我们您在使用 Woolworths 在线服务时遭遇中断以及经历其他网络攻击的经过。\n\n随着12月一天天过去，几乎每一家我们曾光顾过的零售商都会发来一封如今已司空见惯的邮件：“我们正在通知您，我们遭遇了网络攻击，您的信息已遭到泄露。”一些人将这种现象比作专门为黑客准备的降临节日历。\n\n这可能还只是开始。继续阅读……",
       "summary_source": "cloud"
-    },
-    {
-      "id": "a5219e9b-b33d-408b-9ac8-8c76432a5655",
-      "title": "苹果CEO特努斯：不会急于调整战略 iPhone的发展远未到尽头",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4119938168344833?f=rss",
-      "summary": "自接替蒂姆 · 库克（Tim Cook）出任苹果 CEO 以来，约翰 · 特努斯（John Ternus）首次到访伦敦，并在巴特西发电站内新近开业的 Apple Music Hall 接受了设计媒体 Dezeen 的专访，采访内容于当地时间 12 月 15 日发布。尽管特努斯将为苹果带来自己的领导风格，但他强调，公司不会立即对战略进行大刀阔斧的调整。（新浪财经）",
-      "title_cn": null,
-      "summary_cn": "自接替蒂姆 · 库克（Tim Cook）出任苹果 CEO 以来，约翰 · 特努斯（John Ternus）首次到访伦敦，并在巴特西发电站内新近开业的 Apple Music Hall 接受了设计媒体 Dezeen 的专访，采访内容于当地时间 12 月 15 日发布。尽管特努斯将为苹果带来自己的领导风格，但他强调，公司不会立即对战略进行大刀阔斧的调整。（新浪财经）",
-      "published": "2026-12-20 10:17:49  +0800",
-      "published_at": "2026-12-20T10:17:49+08:00",
-      "published_parsed": [
-        2026,
-        12,
-        20,
-        2,
-        17,
-        49,
-        6,
-        354,
-        0
-      ],
-      "fetched_at": "2026-12-20T11:00:03+08:00",
-      "status": "original",
-      "is_opinion": false,
-      "category": "其他要闻",
-      "is_paywalled": false,
-      "kw_strong": [],
-      "kw_weak": [
-        "公司",
-        "战略",
-        "ceo"
-      ],
-      "score_tier": 1,
-      "source_weight": 2.0,
-      "score_base": 2.0,
-      "time_factor": 1.0,
-      "hours_ago": 3.24,
-      "score": 2.0,
-      "ai_summary": "自接替蒂姆 · 库克（Tim Cook）出任苹果 CEO 以来，约翰 · 特努斯（John Ternus）首次到访伦敦，并在巴特西发电站内新近开业的 Apple Music Hall 接受了设计媒体 Dezeen 的专访，采访内容于当地时间 12 月 15 日发布。尽管特努斯将为苹果带来自己的领导风格，但他强调，公司不会立即对战略进行大刀阔斧的调整。（新浪财经）"
     },
     {
       "id": "8d7acef6-109c-4c9c-8a62-4f2edf64766e",
@@ -1975,7 +2037,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 1.0,
-      "hours_ago": 3.52,
+      "hours_ago": 3.59,
       "score": 1.0,
       "ai_summary": "塞尔维亚表示，目前尚不能排除爆炸的任何原因；据称，美国官员将责任归咎于俄罗斯间谍。",
       "summary_source": "cloud"
@@ -2012,7 +2074,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 1.0,
-      "hours_ago": 4.28,
+      "hours_ago": 4.35,
       "score": 0.0,
       "ai_summary": "随着越来越多的肯尼亚人开始徒步旅行，事故数量甚至死亡人数也在上升。",
       "summary_source": "cloud"
@@ -2051,7 +2113,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 1.0,
-      "hours_ago": 4.42,
+      "hours_ago": 4.49,
       "score": 1.0,
       "category_evidence": {
         "strong_hits": [
@@ -2101,7 +2163,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 1.0,
-      "hours_ago": 4.67,
+      "hours_ago": 4.74,
       "score": 1.0,
       "ai_summary": "这位澳大利亚明星正在与儿童合唱团录制唱片，并计划庆祝其音乐生涯40周年。",
       "summary_source": "cloud"
@@ -2146,7 +2208,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 1.0,
-      "hours_ago": 4.7,
+      "hours_ago": 4.77,
       "score": 2.0,
       "category_evidence": {
         "strong_hits": [
@@ -2198,7 +2260,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 1.0,
-      "hours_ago": 4.71,
+      "hours_ago": 4.78,
       "score": 1.0,
       "ai_summary": "如果一些年轻男子经历的是家庭生活而非监狱生活，他们能否被阻止再次犯罪？",
       "summary_source": "cloud"
@@ -2238,7 +2300,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 1.0,
-      "hours_ago": 4.86,
+      "hours_ago": 4.93,
       "score": 1.0,
       "ai_summary": "AI 智能体正代表人类拨打数百万通电话——但其中存在一个问题。",
       "summary_source": "cloud"
@@ -2281,7 +2343,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 1.0,
-      "hours_ago": 5.04,
+      "hours_ago": 5.11,
       "score": 2.0,
       "ai_summary": "随着大范围黑客攻击的影响持续发酵，政府部门表示已于周日下线了一些在线表格和门户。获取我们的突发新闻邮件、免费应用或每日新闻播客。\n\n随着网络攻击持续影响澳大利亚企业和机构，内政部已下线部分服务，Kmart和Aldi是最新受影响的商家之一。政府部门网站周日发布的一则通知为由此带来的不便致歉，并表示内政部正在“应对一起影响有限数量的非核心在线服务的网络安全事件”。继续阅读……",
       "summary_source": "cloud"
@@ -2320,7 +2382,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 1.0,
-      "hours_ago": 5.13,
+      "hours_ago": 5.2,
       "score": 2.0,
       "ai_summary": "36氪获悉，据灯塔专业版发布的实时数据，截至12月20日0时0分，影片《复仇者联盟5》票房突破7亿。​​​"
     },
@@ -2356,7 +2418,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 1.0,
-      "hours_ago": 5.24,
+      "hours_ago": 5.31,
       "score": 0.0,
       "ai_summary": "BBC的维多利亚·吉尔探讨了鸟鸣如何为人类带来慰藉背后的科学原理。",
       "summary_source": "cloud"
@@ -2395,7 +2457,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 1.0,
-      "hours_ago": 5.45,
+      "hours_ago": 5.52,
       "score": 1.0,
       "ai_summary": "在内塔尼亚胡呼吁后，数千人涌上特拉维夫街头。",
       "summary_source": "cloud"
@@ -2434,7 +2496,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 1.0,
-      "hours_ago": 5.54,
+      "hours_ago": 5.61,
       "score": 2.0,
       "ai_summary": "旨在提振日本规模极小的上市期权市场的努力，可能终于会开始见效。",
       "summary_source": "cloud",
@@ -2475,7 +2537,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.8,
-      "hours_ago": 6.18,
+      "hours_ago": 6.25,
       "score": 0.8,
       "ai_summary": "一名未具名的政府消息人士批评君主后，保守党曾呼吁展开调查。",
       "summary_source": "cloud"
@@ -2516,7 +2578,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.8,
-      "hours_ago": 6.45,
+      "hours_ago": 6.52,
       "score": 0.8,
       "ai_summary": "升学指导师李进宇之死，凸显了考试在决定韩国年轻人未来方面所发挥的巨大作用。",
       "summary_source": "cloud"
@@ -2553,7 +2615,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.8,
-      "hours_ago": 7.5,
+      "hours_ago": 7.57,
       "score": 0.0,
       "ai_summary": "国王经常在圣诞节来临前的这段日子里，在格洛斯特郡的私人住所度过时光。",
       "summary_source": "cloud"
@@ -2590,7 +2652,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.8,
-      "hours_ago": 7.72,
+      "hours_ago": 7.79,
       "score": 0.0,
       "ai_summary": "剩下的三对搭档于周六在BBC One节目的决赛中登上舞池。",
       "summary_source": "cloud"
@@ -2629,7 +2691,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.8,
-      "hours_ago": 8.9
+      "hours_ago": 8.97
     },
     {
       "id": "263dfcbb-366b-452a-9766-15c3313da3bd",
@@ -2672,7 +2734,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.8,
-      "hours_ago": 9.54,
+      "hours_ago": 9.61,
       "category_evidence": {
         "strong_hits": [
           "bond",
@@ -2726,7 +2788,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.8,
-      "hours_ago": 10.52
+      "hours_ago": 10.59
     },
     {
       "id": "b7e6d0cf-8eb1-41af-8386-22d1bc6f7204",
@@ -2762,7 +2824,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.8,
-      "hours_ago": 10.98
+      "hours_ago": 11.05
     },
     {
       "id": "ad381e92-1206-4e81-b7b4-e813ea9e5faf",
@@ -2799,7 +2861,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.8,
-      "hours_ago": 11.08
+      "hours_ago": 11.15
     },
     {
       "id": "cb1f55a9-21d3-4436-9f46-7b60b607443e",
@@ -2836,7 +2898,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 12.25
+      "hours_ago": 12.32
     },
     {
       "id": "f9c0b493-30e7-4aaa-98f6-fee02f1f83e1",
@@ -2876,7 +2938,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 14.53
+      "hours_ago": 14.6
     },
     {
       "id": "730fde4a-59ff-4fa8-9eeb-c7283a533cca",
@@ -2913,7 +2975,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 14.72
+      "hours_ago": 14.79
     },
     {
       "id": "aea29494-0947-4a6a-9c6d-4b6297344bdc",
@@ -2955,7 +3017,7 @@
       "source_weight": 3.0,
       "score_base": 3.0,
       "time_factor": 0.5,
-      "hours_ago": 15.12,
+      "hours_ago": 15.19,
       "paywalled": true,
       "cluster_conflict": true,
       "cluster_id": "c3",
@@ -2968,6 +3030,45 @@
       "cluster_score": 1.892,
       "cluster_primary": false,
       "cluster_label": "士兵在具有里程碑意义的Polymarket案件中获判内幕交易指控不成立"
+    },
+    {
+      "id": "f6aeddfb-61ef-4961-8d5c-c57675b8c323",
+      "title": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
+      "summary": "Anglo American Plc’s Los Bronces copper mine in Chile was ordered to shut down for 10 days following a string of spills into sources of drinking water for the capital, Santiago.",
+      "title_cn": "英美资源公司被责令关闭其在智利的矿山10天，原因是发生了新的泄漏事故",
+      "summary_cn": "英美资源集团位于智利的洛斯布伦塞斯铜矿因接连发生泄漏，污染首都圣地亚哥的饮用水源，被勒令停产10天。",
+      "published": "Sat, 19 Dec 2026 14:01:45 GMT",
+      "published_at": "2026-12-19T22:01:45+08:00",
+      "published_parsed": [
+        2026,
+        12,
+        19,
+        14,
+        1,
+        45,
+        5,
+        353,
+        0
+      ],
+      "fetched_at": "2026-12-20T05:30:26.068771",
+      "status": "translated",
+      "score": 1.0,
+      "category": "其他要闻",
+      "ai_summary": "英美资源公司位于智利的洛斯布龙塞斯铜矿因一连串泄漏事故污染首都圣地亚哥的饮用水源，被勒令停产10天。",
+      "summary_source": "cloud",
+      "is_paywalled": true,
+      "kw_strong": [],
+      "kw_weak": [
+        "new"
+      ],
+      "score_tier": 1,
+      "source_weight": 2.0,
+      "score_base": 2.0,
+      "time_factor": 0.5,
+      "hours_ago": 15.58,
+      "paywalled": true
     },
     {
       "id": "068a406a-b1bf-49f3-92a6-617de1c39082",
@@ -3008,7 +3109,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 15.53
+      "hours_ago": 15.6
     },
     {
       "id": "e4abbc8f-1c12-47fb-8e0f-3c94358eddb9",
@@ -3046,50 +3147,7 @@
       "source_weight": 3.0,
       "score_base": 3.0,
       "time_factor": 0.5,
-      "hours_ago": 15.54,
-      "paywalled": true
-    },
-    {
-      "id": "5d19b6f4-7703-4e91-96e0-5e5d60c96dc7",
-      "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
-      "summary": "Wall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporarily.",
-      "title_cn": "人工智能：喘息之机还是破局之战？一场涉及4.5万亿美元的市场大争论即将上演",
-      "summary_cn": "华尔街将记住2026年，因为人工智能交易泡沫是在这一年破裂的——至少暂时如此。",
-      "published": "Sat, 19 Dec 2026 14:00:00 GMT",
-      "published_at": "2026-12-19T22:00:00+08:00",
-      "published_parsed": [
-        2026,
-        12,
-        19,
-        14,
-        0,
-        0,
-        5,
-        353,
-        0
-      ],
-      "fetched_at": "2026-12-20T05:30:26.068771",
-      "status": "translated",
-      "score": 1.0,
-      "category": "其他要闻",
-      "ai_summary": "华尔街将记住2026年，因为那一年人工智能交易崩盘了——至少暂时如此。",
-      "summary_source": "cloud",
-      "is_paywalled": true,
-      "kw_strong": [],
-      "kw_weak": [
-        "AI",
-        "ai",
-        "artificial intelligence",
-        "market",
-        "trade"
-      ],
-      "score_tier": 1,
-      "source_weight": 2.0,
-      "score_base": 2.0,
-      "time_factor": 0.5,
-      "hours_ago": 15.54,
+      "hours_ago": 15.61,
       "paywalled": true
     },
     {
@@ -3126,7 +3184,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 15.78
+      "hours_ago": 15.85
     },
     {
       "id": "0f2e68e6-65ef-4735-8c94-ce29a10b3d9b",
@@ -3163,7 +3221,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 16.51,
+      "hours_ago": 16.58,
       "cluster_conflict": false,
       "cluster_id": "c1",
       "cluster_size": 2,
@@ -3212,7 +3270,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 16.54
+      "hours_ago": 16.61
     },
     {
       "id": "a78f4566-4d9e-449f-9074-5f58750129d7",
@@ -3251,7 +3309,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.5,
-      "hours_ago": 16.9,
+      "hours_ago": 16.97,
       "cluster_conflict": false,
       "cluster_id": "c2",
       "cluster_size": 3,
@@ -3301,7 +3359,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 17.04
+      "hours_ago": 17.11
     },
     {
       "id": "cdeb0905-f754-4695-9a59-55db6fe8bf83",
@@ -3339,7 +3397,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 17.54
+      "hours_ago": 17.61
     },
     {
       "id": "1c3ac84c-e052-46fa-acb0-59c281b2248d",
@@ -3379,7 +3437,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.5,
-      "hours_ago": 18.03
+      "hours_ago": 18.1
     },
     {
       "id": "63554a29-3389-4c77-b524-065b03726d59",
@@ -3418,7 +3476,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 18.04
+      "hours_ago": 18.11
     },
     {
       "id": "86649277-f868-4e22-a099-088c72a5379d",
@@ -3455,7 +3513,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 18.53
+      "hours_ago": 18.6
     },
     {
       "id": "332f4112-b649-4346-b2c8-1473de5e8f0a",
@@ -3494,7 +3552,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 18.54
+      "hours_ago": 18.61
     },
     {
       "id": "46b7c885-e4cc-4208-b62b-39cef5821437",
@@ -3534,7 +3592,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 18.57,
+      "hours_ago": 18.64,
       "paywalled": true
     },
     {
@@ -3572,7 +3630,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 19.18
+      "hours_ago": 19.25
     },
     {
       "id": "54e5b2a7-ed73-4eda-9e4b-bcae43ab4719",
@@ -3611,7 +3669,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 19.54
+      "hours_ago": 19.61
     },
     {
       "id": "227efb12-6abc-4433-b250-0a81c28fd545",
@@ -3647,7 +3705,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 19.54
+      "hours_ago": 19.61
     },
     {
       "id": "d165d571-d6a3-4331-84f0-4baed7cc9e0d",
@@ -3686,7 +3744,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 19.65,
+      "hours_ago": 19.72,
       "paywalled": true
     },
     {
@@ -3733,7 +3791,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.5,
-      "hours_ago": 20.21
+      "hours_ago": 20.28
     },
     {
       "id": "ef4cad7f-c2b8-4e71-8ae8-42a56931b22e",
@@ -3769,7 +3827,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 20.5
+      "hours_ago": 20.57
     },
     {
       "id": "f5a7bf36-f573-4d3c-b67e-21d2f638f054",
@@ -3807,7 +3865,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 21.2
+      "hours_ago": 21.27
     },
     {
       "id": "6b24e615-3474-4d7f-bcac-4db8d8f9b0db",
@@ -3848,7 +3906,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 21.86,
+      "hours_ago": 21.93,
       "paywalled": true
     },
     {
@@ -3887,7 +3945,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 21.9
+      "hours_ago": 21.97
     },
     {
       "id": "e10b37af-05e0-457b-b569-37123d22efe1",
@@ -3925,7 +3983,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 22.15
+      "hours_ago": 22.22
     },
     {
       "id": "ab718a9e-baf2-4f59-9749-b45be7dfd7d6",
@@ -3963,7 +4021,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 22.43
+      "hours_ago": 22.5
     },
     {
       "id": "a3d53b72-85a8-4e54-a785-dea694963ba0",
@@ -4000,7 +4058,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 22.7
+      "hours_ago": 22.77
     },
     {
       "id": "d51091ab-2145-4fbb-8aa8-8451ff3d0a2d",
@@ -4042,7 +4100,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 23.28
+      "hours_ago": 23.35
     },
     {
       "id": "1618bfec-723b-414f-8d6f-bf3a339e4dd8",
@@ -4079,7 +4137,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 23.59
+      "hours_ago": 23.66
     },
     {
       "id": "36b1964c-417d-4c3b-99f3-f3f42eb1f731",
@@ -4119,7 +4177,7 @@
       "source_weight": 3.0,
       "score_base": 3.0,
       "time_factor": 0.2,
-      "hours_ago": 24.53,
+      "hours_ago": 24.6,
       "paywalled": true
     },
     {
@@ -4157,7 +4215,7 @@
       "source_weight": 3.0,
       "score_base": 0.0,
       "time_factor": 0.2,
-      "hours_ago": 24.53,
+      "hours_ago": 24.6,
       "paywalled": true
     },
     {
@@ -4197,7 +4255,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.2,
-      "hours_ago": 28.0
+      "hours_ago": 28.07
     },
     {
       "id": "e83e5d70-a4e9-4b0b-9c3a-3ce64e729811",
@@ -4234,7 +4292,7 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.2,
-      "hours_ago": 28.3
+      "hours_ago": 28.37
     },
     {
       "id": "ab597322-e008-4f3c-a490-17cdba3c85a2",
@@ -4335,7 +4393,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 28.35
+      "hours_ago": 28.42
     },
     {
       "id": "2a75828a-b9ac-4f68-ae45-e101f6a83483",
@@ -4374,7 +4432,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.2,
-      "hours_ago": 28.39
+      "hours_ago": 28.46
     },
     {
       "id": "e1d3d8b7-092d-497c-8b01-9f20f99e494c",
@@ -4419,7 +4477,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 29.27
+      "hours_ago": 29.34
     },
     {
       "id": "6f4bcf71-e658-41e2-a021-d4e3bfb03440",
@@ -4458,7 +4516,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.2,
-      "hours_ago": 29.54
+      "hours_ago": 29.61
     },
     {
       "id": "8b23b043-076e-445b-bf2d-28b73981e615",
@@ -4497,7 +4555,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.2,
-      "hours_ago": 30.5
+      "hours_ago": 30.57
     },
     {
       "id": "028379d0-4f8d-4fed-82c1-52ee0d14c582",
@@ -4537,7 +4595,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.2,
-      "hours_ago": 31.04
+      "hours_ago": 31.11
     },
     {
       "id": "95d4d326-42f0-4887-b3a3-179f5491aa99",
@@ -4576,7 +4634,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.2,
-      "hours_ago": 32.74
+      "hours_ago": 32.81
     },
     {
       "id": "242fa78a-30c4-43a1-9744-c8e8f7b8f196",
@@ -4617,7 +4675,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.2,
-      "hours_ago": 33.43
+      "hours_ago": 33.5
     },
     {
       "id": "30c69453-23a1-4ec7-a934-3faa4684fbf1",
@@ -4657,7 +4715,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.2,
-      "hours_ago": 34.31,
+      "hours_ago": 34.38,
       "cluster_conflict": false,
       "cluster_id": "c2",
       "cluster_size": 3,
@@ -4713,7 +4771,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.2,
-      "hours_ago": 35.55
+      "hours_ago": 35.62
     },
     {
       "id": "09406801-b10e-41b1-bc6d-31efd6d10d6a",
@@ -4753,7 +4811,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 36.23
+      "hours_ago": 36.3
     },
     {
       "id": "1a5a37b2-b022-4968-81fd-abcf7e87b035",
@@ -4789,7 +4847,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.0,
-      "hours_ago": 39.17
+      "hours_ago": 39.24
     },
     {
       "id": "037bce79-c726-4211-9f3a-00b976cd59b6",
@@ -4829,7 +4887,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 39.53
+      "hours_ago": 39.6
     },
     {
       "id": "b440c11f-8434-4932-8f9a-cbf23f72edde",
@@ -4869,7 +4927,7 @@
       "source_weight": 3.0,
       "score_base": 3.0,
       "time_factor": 0.0,
-      "hours_ago": 40.37
+      "hours_ago": 40.44
     },
     {
       "id": "ee1c52a2-b7d5-42ba-a581-88ae859cb2e6",
@@ -4916,7 +4974,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 40.58
+      "hours_ago": 40.65
     },
     {
       "id": "63f5641b-c544-418e-8294-4e04c538050b",
@@ -4958,7 +5016,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 41.27
+      "hours_ago": 41.34
     },
     {
       "id": "2db6bd9a-cc94-410c-8cb1-9e92d6774697",
@@ -5000,7 +5058,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 41.54
+      "hours_ago": 41.61
     },
     {
       "id": "89243fbf-211d-4bbd-ae96-fc603320fc7b",
@@ -5040,7 +5098,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 42.04
+      "hours_ago": 42.11
     },
     {
       "id": "f8e82d9d-bbab-4e87-9acd-37206e9790cf",
@@ -5077,7 +5135,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.0,
-      "hours_ago": 42.04
+      "hours_ago": 42.11
     },
     {
       "id": "4523afd4-9397-46aa-9055-62bc24ca4f6c",
@@ -5119,7 +5177,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 42.25
+      "hours_ago": 42.32
     },
     {
       "id": "49fda246-9b30-45e0-b2a0-d28075894796",
@@ -5162,7 +5220,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 42.53
+      "hours_ago": 42.6
     },
     {
       "id": "31177f21-35fb-4178-8612-1d36b662cbae",
@@ -5201,7 +5259,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 42.54
+      "hours_ago": 42.61
     },
     {
       "id": "e2f84d53-3c9c-490f-a990-31106c7d96a4",
@@ -5248,7 +5306,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 42.54
+      "hours_ago": 42.61
     },
     {
       "id": "8c6d9846-718c-4c47-8a3a-780bf7a53e36",
@@ -5289,7 +5347,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 42.54,
+      "hours_ago": 42.61,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "最好的电影要么让我们更紧密地把握被科技加速的现实，要么让我们心甘情愿地彻底脱离它。",
@@ -5336,7 +5394,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 42.54,
+      "hours_ago": 42.61,
       "duplicate_of": "e2f84d53-3c9c-490f-a990-31106c7d96a4",
       "duplicate_of_title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
       "duplicate_of_source": "Wired"
@@ -5389,7 +5447,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 43.44
+      "hours_ago": 43.51
     },
     {
       "id": "2102910c-80f8-4c58-898c-7862d715f669",
@@ -5455,7 +5513,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 43.45
+      "hours_ago": 43.52
     },
     {
       "id": "d3beca9a-f9df-464f-91ca-b86510a67ecc",
@@ -5492,7 +5550,7 @@
       "source_weight": 3.0,
       "score_base": 0.0,
       "time_factor": 0.0,
-      "hours_ago": 43.54
+      "hours_ago": 43.61
     },
     {
       "id": "a94e083e-149c-4505-ba6d-db292684e85a",
@@ -5530,7 +5588,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 43.65
+      "hours_ago": 43.72
     },
     {
       "id": "2defaaab-82ac-4e17-872e-07b7954a5bd8",
@@ -5593,7 +5651,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 43.77
+      "hours_ago": 43.84
     },
     {
       "id": "b2d75b81-f2f4-4506-81f1-f41c0505aeba",
@@ -5680,7 +5738,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 45.36
+      "hours_ago": 45.43
     },
     {
       "id": "7973861e-598f-45c1-9c12-3475760fb8ef",
@@ -5721,7 +5779,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 47.31
+      "hours_ago": 47.38
     },
     {
       "id": "baf80629-508d-4a63-827d-bee38bccdf35",
@@ -5765,7 +5823,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 47.65
+      "hours_ago": 47.72
     },
     {
       "id": "fcd401d8-22cf-42c4-86ad-7fd13e2b6d20",
@@ -6631,7 +6689,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.5,
-      "hours_ago": 14.54,
+      "hours_ago": 14.61,
       "must_read_reason": "score=3.0 = tier3×w2.0×tf0.5; strong=bitcoin",
       "paywalled": true
     },
@@ -6679,7 +6737,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.5,
-      "hours_ago": 21.54,
+      "hours_ago": 21.61,
       "must_read_reason": "score=3.0 = tier3×w2.0×tf0.5; strong=stock market",
       "paywalled": true
     }
@@ -6900,64 +6958,6 @@
         ]
       },
       "noise_rule": "招聘",
-      "noise_reason": "title_blacklist"
-    },
-    {
-      "id": "476eda24-6c76-4e1d-bf0d-5bc8026123c7",
-      "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
-      "summary": "Hong Kong’s biggest fundraising boom in years is losing steam, raising questions over whether the city can sustain its revival as a global listing hub as the artificial intelligence trade falters and regulatory scrutiny intensifies.",
-      "title_cn": "香港IPO热潮降温，600宗交易悬而未决",
-      "summary_cn": "香港多年来规模最大的融资热潮正逐渐降温。随着人工智能产业陷入困境、监管审查日益加强，香港能否维持其作为全球上市中心的复苏势头，也因此受到质疑。",
-      "published": "Sun, 20 Dec 2026 01:00:00 GMT",
-      "published_at": "2026-12-20T09:00:00+08:00",
-      "published_parsed": [
-        2026,
-        12,
-        20,
-        1,
-        0,
-        0,
-        6,
-        354,
-        0
-      ],
-      "fetched_at": "2026-12-20T11:00:26+08:00",
-      "status": "new",
-      "is_opinion": false,
-      "category": "财经",
-      "is_paywalled": true,
-      "kw_strong": [
-        "IPO",
-        "ipo"
-      ],
-      "kw_weak": [
-        "IPO",
-        "artificial intelligence",
-        "deal",
-        "deals",
-        "global",
-        "trade"
-      ],
-      "score_tier": 3,
-      "source_weight": 2.0,
-      "score_base": 6.0,
-      "time_factor": 1.0,
-      "hours_ago": 2.04,
-      "score": 6.0,
-      "category_evidence": {
-        "strong_hits": [
-          "IPO",
-          "ipo"
-        ],
-        "strong_title_hits": [
-          "IPO",
-          "ipo"
-        ],
-        "weak_hits": []
-      },
-      "noise_rule": "\\bdeals?\\b",
       "noise_reason": "title_blacklist"
     },
     {
@@ -7497,7 +7497,7 @@
   ],
   "meta": {
     "date": "2026-12-20",
-    "updated_at": "2026-12-20T13:32:11",
+    "updated_at": "2026-12-20T13:36:16",
     "created_at": "2026-12-20T05:38:27",
     "item_count": 173,
     "last_run_new_items": 0,
@@ -7536,22 +7536,22 @@
       }
     ],
     "rebucket_enabled": true,
-    "rebucket_at": "2026-12-20T13:32:11",
-    "rebucket_pool_size": 166,
+    "rebucket_at": "2026-12-20T13:36:16",
+    "rebucket_pool_size": 167,
     "rebucket_counts": {
       "must-read": 10,
       "AI前沿": 15,
-      "大国博弈": 2,
+      "大国博弈": 3,
       "产业趋势": 3,
       "投资参考": 2,
       "其他要闻": 122,
-      "noise": 19
+      "noise": 18
     },
     "noise_rule_removed": 12,
     "selection": {
       "selected": 10,
       "blocked": 139,
-      "cut": 5,
+      "cut": 6,
       "reasons": {
         "无强关键词": 67,
         "标题命中必须排除规则": 4,
@@ -7561,14 +7561,14 @@
         "time_unknown": 32
       }
     },
-    "focus_generated_at": "2026-12-20T13:32:11+08:00",
+    "focus_generated_at": "2026-12-20T13:36:23+08:00",
     "focus_model": "deepseek/deepseek-chat",
     "focus_source": "llm",
     "focus_candidates": 48,
     "focus_rejected_count": 16,
     "focus_tokens": {
-      "in": 5435,
-      "out": 413,
+      "in": 5426,
+      "out": 416,
       "calls": 1
     },
     "focus_threshold": 0.26,
@@ -7586,14 +7586,14 @@
       "fp_sample": []
     },
     "focus_cache_hit": false,
-    "focus_calls_today": 1,
+    "focus_calls_today": 2,
     "must_read_cross_source": 3,
     "must_read_total": 10,
-    "focus_display_in": 154,
-    "focus_display_out": 154,
+    "focus_display_in": 155,
+    "focus_display_out": 155,
     "focus_conservation_ok": true,
-    "focus_must_read_dropped": 5,
-    "focus_must_read_backfilled": 5,
+    "focus_must_read_dropped": 6,
+    "focus_must_read_backfilled": 6,
     "focus_conflict_clusters": 1
   },
   "focus": [
@@ -7604,7 +7604,7 @@
       "source": "Wired",
       "published_at": "2026-12-19T07:41:56+08:00",
       "published_cn": "12-19 07:41",
-      "why": "预测市场内幕交易首案陪审团分歧，监管边界未定",
+      "why": "预测市场内幕交易首案结果分歧，多源结论矛盾，待核实",
       "cluster_id": "c3",
       "cluster_size": 2,
       "cluster_sources": [
@@ -7617,63 +7617,12 @@
     },
     {
       "rank": 2,
-      "title": "纳斯达克100指数年度调整下周一生效：Anthropic、通用汽车等5家公司获纳入",
-      "url": "https://36kr.com/newsflashes/4118780136542217?f=rss",
-      "source": "36氪",
-      "published_at": "2026-12-19T16:06:43+08:00",
-      "published_cn": "12-19 16:06",
-      "why": "Anthropic等纳入纳指100，被动资金将重塑AI股配置",
-      "cluster_id": null,
-      "cluster_size": null,
-      "cluster_sources": [
-        "36氪"
-      ],
-      "paywalled": false,
-      "conflict": false,
-      "i": 12
-    },
-    {
-      "rank": 3,
-      "title": "正牌官网也会藏“毒”？国家安全部提示",
-      "url": "https://36kr.com/newsflashes/4119863955738887?f=rss",
-      "source": "36氪",
-      "published_at": "2026-12-20T09:02:20+08:00",
-      "published_cn": "12-20 09:02",
-      "why": "官网广告脚本被劫持波及全球大站，供应链安全警钟",
-      "cluster_id": null,
-      "cluster_size": null,
-      "cluster_sources": [
-        "36氪"
-      ],
-      "paywalled": false,
-      "conflict": false,
-      "i": 4
-    },
-    {
-      "rank": 4,
-      "title": "伊朗僵局可能使美国国防法案65年来首次面临夭折。",
-      "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "published_at": "2026-12-19T19:00:00+08:00",
-      "published_cn": "12-19 19:00",
-      "why": "伊朗僵局或致美国防法案65年来首次流产，地缘风险外溢",
-      "cluster_id": null,
-      "cluster_size": null,
-      "cluster_sources": [
-        "Financial Times"
-      ],
-      "paywalled": true,
-      "conflict": false,
-      "i": 8
-    },
-    {
-      "rank": 5,
-      "title": "英美资源公司被责令关闭其在智利的矿山10天，原因是发生了新的泄漏事故",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
+      "title": "香港IPO热潮降温，600宗交易悬而未决",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
       "source": "Bloomberg",
-      "published_at": "2026-12-19T22:01:45+08:00",
-      "published_cn": "12-19 22:01",
-      "why": "智利铜矿停产10天，供应扰动叠加环保监管趋严",
+      "published_at": "2026-12-20T09:00:00+08:00",
+      "published_cn": "12-20 09:00",
+      "why": "港股IPO回暖势头降温，影响数百企业融资窗口与估值",
       "cluster_id": null,
       "cluster_size": null,
       "cluster_sources": [
@@ -7681,7 +7630,58 @@
       ],
       "paywalled": true,
       "conflict": false,
-      "i": 39
+      "i": 6
+    },
+    {
+      "rank": 3,
+      "title": "苹果CEO特努斯：不会急于调整战略 iPhone的发展远未到尽头",
+      "url": "https://36kr.com/newsflashes/4119938168344833?f=rss",
+      "source": "36氪",
+      "published_at": "2026-12-20T10:17:49+08:00",
+      "published_cn": "12-20 10:17",
+      "why": "苹果新CEO定调不急于转向，牵动全球AI硬件与供应链预期",
+      "cluster_id": null,
+      "cluster_size": null,
+      "cluster_sources": [
+        "36氪"
+      ],
+      "paywalled": false,
+      "conflict": false,
+      "i": 19
+    },
+    {
+      "rank": 4,
+      "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
+      "url": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "published_at": "2026-12-19T09:49:53+08:00",
+      "published_cn": "12-19 09:49",
+      "why": "ChatGPT语音升级并剧透首款硬件，改变AI入口竞争格局",
+      "cluster_id": null,
+      "cluster_size": null,
+      "cluster_sources": [
+        "爱范儿"
+      ],
+      "paywalled": false,
+      "conflict": false,
+      "i": 28
+    },
+    {
+      "rank": 5,
+      "title": "人工智能：喘息之机还是破局之战？一场涉及4.5万亿美元的市场大争论即将上演",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
+      "source": "Bloomberg",
+      "published_at": "2026-12-19T22:00:00+08:00",
+      "published_cn": "12-19 22:00",
+      "why": "4.5万亿美元市场争论AI是否崩盘，牵动全球风险资产定价",
+      "cluster_id": null,
+      "cluster_size": null,
+      "cluster_sources": [
+        "Bloomberg"
+      ],
+      "paywalled": true,
+      "conflict": false,
+      "i": 42
     }
   ]
 }
