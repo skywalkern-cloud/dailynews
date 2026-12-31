@@ -24,7 +24,7 @@
       "fetched_at": "2026-12-31T05:33:47+08:00",
       "status": "translated",
       "is_opinion": false,
-      "category": "其他要闻",
+      "category": "must-read",
       "is_paywalled": false,
       "kw_strong": [
         "iran"
@@ -36,77 +36,23 @@
       "source_weight": 1.0,
       "score_base": 3.0,
       "time_factor": 0.5,
-      "hours_ago": 13.76,
+      "hours_ago": 19.71,
       "score": 1.5,
       "is_continuation": true,
       "ai_summary": "amid... \"在伊朗战争、共和党中期选举失利以及唐纳德·特朗普的“MAGA”运动内部出现分裂的背景下，JD·万斯在2028年总统选举民调中的领先优势有所收窄。",
       "summary_source": "cloud",
+      "must_read_reason": "score=1.5 = tier3×w1.0×tf0.5; strong=iran",
       "cluster_conflict": false,
-      "cluster_id": "c5",
-      "cluster_size": 2,
+      "cluster_id": "c4",
+      "cluster_size": 3,
       "cluster_sources": [
         "CNBC",
         "Financial Times"
       ],
       "cluster_cross_source": true,
-      "cluster_score": 1.892,
+      "cluster_score": 2.042,
       "cluster_primary": true,
-      "cluster_label": "特朗普打击古巴提高了鲁比奥在2028年面临的 stakes",
-      "must_read_reason": "score=1.5 = tier3×w1.0×tf0.5; strong=iran"
-    },
-    {
-      "id": "6c15409f-7420-48bb-91ef-b652ef107bbf",
-      "title": "东风汽车旗下畅行科技公司增资至约46.6亿",
-      "source": "创业邦",
-      "url": "https://www.cyzone.cn/article/859047.html",
-      "summary": "天眼查App显示，近日，东风畅行科技股份有限公司发生工商变更，注册资本由约41.6亿人民币增至约46.6亿人民币，增幅约12%。东风畅行科技股份有限公司成立于2019年1月，法定代表人为胡江山，经营范围包括互联网信息技术开发、技术转让、技术咨询、技术服务等。股东信息显示，该公司由东风汽车集团股份有限公司全资持股。",
-      "title_cn": null,
-      "summary_cn": "天眼查App显示，近日，东风畅行科技股份有限公司发生工商变更，注册资本由约41.6亿人民币增至约46.6亿人民币，增幅约12%。东风畅行科技股份有限公司成立于2019年1月，法定代表人为胡江山，经营范围包括互联网信息技术开发、技术转让、技术咨询、技术服务等。股东信息显示，该公司由东风汽车集团股份有限公司全资持股。",
-      "published": "Wed, 30 Dec 2026 06:12:02 GMT",
-      "published_at": "2026-12-30T14:12:02+08:00",
-      "published_parsed": [
-        2026,
-        12,
-        30,
-        6,
-        12,
-        2,
-        2,
-        364,
-        0
-      ],
-      "fetched_at": "2026-12-31T05:30:28+08:00",
-      "status": "original",
-      "is_opinion": false,
-      "category": "其他要闻",
-      "is_paywalled": false,
-      "kw_strong": [
-        "人民币"
-      ],
-      "kw_weak": [
-        "公司",
-        "科技"
-      ],
-      "score_tier": 3,
-      "source_weight": 2.0,
-      "score_base": 6.0,
-      "time_factor": 0.5,
-      "hours_ago": 21.37,
-      "score": 3.0,
-      "is_continuation": true,
-      "ai_summary": "天眼查App显示，近日，东风畅行科技股份有限公司发生工商变更，注册资本由约41.6亿人民币增至约46.6亿人民币，增幅约12%。",
-      "summary_source": "summary_cn",
-      "cluster_conflict": false,
-      "cluster_id": "c3",
-      "cluster_size": 2,
-      "cluster_sources": [
-        "创业邦"
-      ],
-      "cluster_cross_source": false,
-      "cluster_score": 3.0,
-      "cluster_primary": true,
-      "cluster_label": "东风汽车旗下畅行科技公司增资至约46.6亿",
-      "must_read_reason": "score=3.0 = tier3×w2.0×tf0.5; strong=人民币"
+      "cluster_label": "特朗普打击古巴提高了鲁比奥在2028年面临的 stakes"
     },
     {
       "id": "8546064a-1cf9-4956-bc0f-f469f4d57409",
@@ -174,9 +120,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 1.0,
-      "hours_ago": 0.57,
-      "score": 6.0,
+      "time_factor": 0.8,
+      "hours_ago": 6.52,
+      "score": 4.8,
       "category_evidence": {
         "strong_hits": [
           "chatgpt",
@@ -194,7 +140,17 @@
         ]
       },
       "must_read_reason": "score=6.0 = tier3×w2.0×tf1.0; strong=世界模型,估值,具身智能",
-      "ai_summary": "&nbsp; &nbsp; 2026，从狂热到迷茫 &nbsp; 撰文 | 刘思洁 编辑 | 张薇 设计 | 曲枚&nbsp; &nbsp; 一位宇树的工程师，突然意识到，马上要迎来2027年了。“26年是啥时候开始的？"
+      "ai_summary": "&nbsp; &nbsp; 2026，从狂热到迷茫 &nbsp; 撰文 | 刘思洁 编辑 | 张薇 设计 | 曲枚&nbsp; &nbsp; 一位宇树的工程师，突然意识到，马上要迎来2027年了。“26年是啥时候开始的？",
+      "cluster_conflict": false,
+      "cluster_id": "c1",
+      "cluster_size": 2,
+      "cluster_sources": [
+        "36氪"
+      ],
+      "cluster_cross_source": false,
+      "cluster_score": 4.8,
+      "cluster_primary": true,
+      "cluster_label": "加速的、失重的，追赶AI的这一年"
     },
     {
       "id": "71e1e310-22de-455b-836c-36c7250814c6",
@@ -229,9 +185,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 1.0,
-      "hours_ago": 0.57,
-      "score": 6.0,
+      "time_factor": 0.8,
+      "hours_ago": 6.52,
+      "score": 4.8,
       "category_evidence": {
         "strong_hits": [
           "关税"
@@ -242,7 +198,17 @@
         "weak_hits": []
       },
       "must_read_reason": "score=6.0 = tier3×w2.0×tf1.0; strong=关税",
-      "ai_summary": "36氪获悉，国务院关税税则委员会：继续不加征对原产于加拿大的油渣饼、豌豆加征的100%关税以及对原产于加拿大的龙虾、蟹加征的25%关税，不加征对原产于加拿大的海参、象拔蚌等软体动物、部分小虾及对虾、部分猪肉、部分鱼加征的25%关税。"
+      "ai_summary": "36氪获悉，国务院关税税则委员会：继续不加征对原产于加拿大的油渣饼、豌豆加征的100%关税以及对原产于加拿大的龙虾、蟹加征的25%关税，不加征对原产于加拿大的海参、象拔蚌等软体动物、部分小虾及对虾、部分猪肉、部分鱼加征的25%关税。",
+      "cluster_conflict": false,
+      "cluster_id": "c2",
+      "cluster_size": 2,
+      "cluster_sources": [
+        "36氪"
+      ],
+      "cluster_cross_source": false,
+      "cluster_score": 4.8,
+      "cluster_primary": true,
+      "cluster_label": "国务院关税税则委员会：调整对原产于加拿大的部分进口商品加征关税措施"
     },
     {
       "id": "071eeefe-d859-41ec-aeb9-1e8151d21489",
@@ -285,11 +251,21 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 1.0,
-      "hours_ago": 0.95,
-      "score": 6.0,
+      "time_factor": 0.8,
+      "hours_ago": 6.9,
+      "score": 4.8,
       "must_read_reason": "score=6.0 = tier3×w2.0×tf1.0; strong=产能,道指,hbm",
-      "ai_summary": "据韩国《首尔经济日报》援引市场调研机构群智咨询的消息，三星电子要求将供应苹果的移动DRAM价格上调约30%。该机构还称，苹果已接受涨价。"
+      "ai_summary": "据韩国《首尔经济日报》援引市场调研机构群智咨询的消息，三星电子要求将供应苹果的移动DRAM价格上调约30%。该机构还称，苹果已接受涨价。",
+      "cluster_conflict": false,
+      "cluster_id": "c3",
+      "cluster_size": 2,
+      "cluster_sources": [
+        "36氪"
+      ],
+      "cluster_cross_source": false,
+      "cluster_score": 4.8,
+      "cluster_primary": true,
+      "cluster_label": "韩媒称苹果接受三星电子提价，手机内存供货价上调约30%"
     },
     {
       "id": "20b25e12-97fb-4a6a-b12a-731927d9ea13",
@@ -327,9 +303,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 1.0,
-      "hours_ago": 3.18,
-      "score": 6.0,
+      "time_factor": 0.8,
+      "hours_ago": 9.13,
+      "score": 4.8,
       "category_evidence": {
         "strong_hits": [
           "yield"
@@ -384,9 +360,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 1.0,
-      "hours_ago": 3.2,
-      "score": 6.0,
+      "time_factor": 0.8,
+      "hours_ago": 9.15,
+      "score": 4.8,
       "must_read_reason": "score=6.0 = tier3×w2.0×tf1.0; strong=iran,monetary policy",
       "ai_summary": "黄金正跌向2013年以来最大的年度跌幅，为动荡的一年收官。美伊战争、人工智能投资押注的破灭，以及全球转向更紧的货币政策，共同推动贵金属市场发生剧烈反转。",
       "summary_source": "cloud",
@@ -416,7 +392,7 @@
       "fetched_at": "2026-12-31T11:00:39+08:00",
       "status": "translated",
       "is_opinion": false,
-      "category": "大国博弈",
+      "category": "must-read",
       "is_paywalled": true,
       "kw_strong": [
         "iran"
@@ -431,9 +407,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 1.0,
-      "hours_ago": 5.3,
-      "score": 6.0,
+      "time_factor": 0.8,
+      "hours_ago": 11.25,
+      "score": 4.8,
       "category_evidence": {
         "strong_hits": [
           "iran"
@@ -447,6 +423,54 @@
       "ai_summary": "亚洲股市在年末成交清淡之际走弱，利率上升的可能性以及对科技板块持续存在的担忧打击了市场情绪。受地缘政治紧张局势推动，油价上涨。",
       "summary_source": "cloud",
       "paywalled": true
+    },
+    {
+      "id": "d3947c1a-124b-46ec-b4c3-00dfb59a8ed4",
+      "title": "比亚迪给 300 万车主免单，但智驾「按月收费」才是更健康的生意",
+      "source": "爱范儿",
+      "url": "https://www.ifanr.com/1705551?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "大势所趋。",
+      "title_cn": null,
+      "summary_cn": "大势所趋。",
+      "published": "Thu, 31 Dec 2026 01:48:48 +0000",
+      "published_at": "2026-12-31T09:48:48+08:00",
+      "published_parsed": [
+        2026,
+        12,
+        31,
+        1,
+        48,
+        48,
+        3,
+        365,
+        0
+      ],
+      "fetched_at": "2026-12-31T11:00:36+08:00",
+      "status": "original",
+      "is_opinion": false,
+      "category": "AI前沿",
+      "is_paywalled": false,
+      "kw_strong": [
+        "智驾"
+      ],
+      "kw_weak": [],
+      "score_tier": 3,
+      "source_weight": 2.0,
+      "score_base": 6.0,
+      "time_factor": 0.8,
+      "hours_ago": 7.71,
+      "score": 4.8,
+      "category_evidence": {
+        "strong_hits": [
+          "智驾"
+        ],
+        "strong_title_hits": [
+          "智驾"
+        ],
+        "weak_hits": []
+      },
+      "ai_summary": "大势所趋。",
+      "must_read_reason": "score=4.8 = tier3×w2.0×tf0.8; strong=智驾"
     },
     {
       "id": "3c03d278-afda-45ad-96e8-388d6e100d56",
@@ -489,7 +513,7 @@
       "source_weight": 3.0,
       "score_base": 9.0,
       "time_factor": 0.5,
-      "hours_ago": 12.11,
+      "hours_ago": 18.06,
       "score": 4.5,
       "must_read_reason": "score=7.2 = tier3×w3.0×tf0.8; strong=iran",
       "ai_summary": "伊朗战争打乱了债券、黄金和货币市场，同时投资者对人工智能热潮愈发担忧。",
@@ -532,7 +556,7 @@
       "source_weight": 3.0,
       "score_base": 9.0,
       "time_factor": 0.5,
-      "hours_ago": 12.29,
+      "hours_ago": 18.24,
       "score": 4.5,
       "category_evidence": {
         "strong_hits": [
@@ -595,9 +619,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 1.0,
-      "hours_ago": 1.69,
-      "score": 6.0,
+      "time_factor": 0.8,
+      "hours_ago": 7.64,
+      "score": 4.8,
       "category_evidence": {
         "strong_hits": [
           "智能体"
@@ -612,53 +636,6 @@
       },
       "ai_summary": "36氪获悉，据内部人士透露，吉利汽车集团昨日召开内部战略解析会，计划成立能源、电子、智能体三大产业军团，均为事业群级别。",
       "summary_source": "summary_cn"
-    },
-    {
-      "id": "d3947c1a-124b-46ec-b4c3-00dfb59a8ed4",
-      "title": "比亚迪给 300 万车主免单，但智驾「按月收费」才是更健康的生意",
-      "source": "爱范儿",
-      "url": "https://www.ifanr.com/1705551?utm_source=rss&utm_medium=rss&utm_campaign",
-      "summary": "大势所趋。",
-      "title_cn": null,
-      "summary_cn": "大势所趋。",
-      "published": "Thu, 31 Dec 2026 01:48:48 +0000",
-      "published_at": "2026-12-31T09:48:48+08:00",
-      "published_parsed": [
-        2026,
-        12,
-        31,
-        1,
-        48,
-        48,
-        3,
-        365,
-        0
-      ],
-      "fetched_at": "2026-12-31T11:00:36+08:00",
-      "status": "original",
-      "is_opinion": false,
-      "category": "AI前沿",
-      "is_paywalled": false,
-      "kw_strong": [
-        "智驾"
-      ],
-      "kw_weak": [],
-      "score_tier": 3,
-      "source_weight": 2.0,
-      "score_base": 6.0,
-      "time_factor": 1.0,
-      "hours_ago": 1.76,
-      "score": 6.0,
-      "category_evidence": {
-        "strong_hits": [
-          "智驾"
-        ],
-        "strong_title_hits": [
-          "智驾"
-        ],
-        "weak_hits": []
-      },
-      "ai_summary": "大势所趋。"
     },
     {
       "id": "9624715b-0907-4d7b-8f48-02eae121064a",
@@ -721,9 +698,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 1.0,
-      "hours_ago": 2.07,
-      "score": 6.0,
+      "time_factor": 0.8,
+      "hours_ago": 8.02,
+      "score": 4.8,
       "category_evidence": {
         "strong_hits": [
           "人形机器人",
@@ -773,9 +750,9 @@
       "score_tier": 3,
       "source_weight": 1.0,
       "score_base": 3.0,
-      "time_factor": 0.8,
-      "hours_ago": 9.17,
-      "score": 2.4,
+      "time_factor": 0.5,
+      "hours_ago": 15.12,
+      "score": 1.5,
       "category_evidence": {
         "strong_hits": [
           "gemini"
@@ -821,7 +798,7 @@
       "source_weight": 1.0,
       "score_base": 3.0,
       "time_factor": 0.5,
-      "hours_ago": 14.01,
+      "hours_ago": 19.96,
       "score": 1.5,
       "category_evidence": {
         "strong_hits": [
@@ -881,7 +858,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.5,
-      "hours_ago": 15.08,
+      "hours_ago": 21.03,
       "score": 3.0,
       "is_continuation": true,
       "category_evidence": {
@@ -950,7 +927,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.5,
-      "hours_ago": 15.19,
+      "hours_ago": 21.14,
       "score": 3.0,
       "is_continuation": true,
       "category_evidence": {
@@ -1011,7 +988,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.5,
-      "hours_ago": 16.57,
+      "hours_ago": 22.52,
       "score": 3.0,
       "is_continuation": true,
       "category_evidence": {
@@ -1030,7 +1007,7 @@
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 7839,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "3d2bf9f6-2f41-4b1e-9ec7-d96d2ee20246",
@@ -1071,7 +1048,7 @@
       "source_weight": 1.0,
       "score_base": 3.0,
       "time_factor": 0.5,
-      "hours_ago": 17.05,
+      "hours_ago": 23.0,
       "score": 1.5,
       "is_continuation": true,
       "category_evidence": {
@@ -1128,9 +1105,9 @@
       "score_tier": 3,
       "source_weight": 3.0,
       "score_base": 9.0,
-      "time_factor": 0.5,
-      "hours_ago": 22.57,
-      "score": 4.5,
+      "time_factor": 0.2,
+      "hours_ago": 28.52,
+      "score": 1.8,
       "category_evidence": {
         "strong_hits": [
           "ai safety",
@@ -1204,7 +1181,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 24.78,
+      "hours_ago": 30.74,
       "score": 1.2,
       "is_continuation": true,
       "category_evidence": {
@@ -1261,7 +1238,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 26.49,
+      "hours_ago": 32.44,
       "score": 1.2,
       "is_continuation": true,
       "category_evidence": {
@@ -1315,7 +1292,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 29.41,
+      "hours_ago": 35.36,
       "score": 1.2,
       "is_continuation": true,
       "category_evidence": {
@@ -1369,9 +1346,9 @@
       "score_tier": 3,
       "source_weight": 1.0,
       "score_base": 3.0,
-      "time_factor": 0.2,
-      "hours_ago": 30.42,
-      "score": 0.6,
+      "time_factor": 0.0,
+      "hours_ago": 36.38,
+      "score": 0.0,
       "is_continuation": true,
       "category_evidence": {
         "strong_hits": [
@@ -1456,7 +1433,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 40.16,
+      "hours_ago": 46.11,
       "score": 0.0,
       "is_continuation": true,
       "category_evidence": {
@@ -1549,7 +1526,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 41.06,
+      "hours_ago": 47.01,
       "score": 0.0,
       "is_continuation": true,
       "category_evidence": {
@@ -1609,7 +1586,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 49.44,
+      "hours_ago": 55.4,
       "score": 0.0,
       "is_continuation": true,
       "category_evidence": {
@@ -1693,7 +1670,7 @@
       "fetched_at": "2026-12-31T11:00:14+08:00",
       "status": "original",
       "is_opinion": false,
-      "category": "must-read",
+      "category": "AI前沿",
       "is_paywalled": false,
       "kw_strong": [
         "具身智能",
@@ -1713,9 +1690,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 1.0,
-      "hours_ago": 1.04,
-      "score": 6.0,
+      "time_factor": 0.8,
+      "hours_ago": 6.99,
+      "score": 4.8,
       "category_evidence": {
         "strong_hits": [
           "具身智能",
@@ -1766,9 +1743,9 @@
       "score_tier": 3,
       "source_weight": 1.0,
       "score_base": 3.0,
-      "time_factor": 0.8,
-      "hours_ago": 6.51,
-      "score": 2.4,
+      "time_factor": 0.5,
+      "hours_ago": 12.46,
+      "score": 1.5,
       "category_evidence": {
         "strong_hits": [
           "停火"
@@ -1787,9 +1764,9 @@
       "paywalled": false,
       "conflict": false,
       "i": 18,
-      "content_status": "blocked",
-      "content_chars": 0,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_status": "full",
+      "content_chars": 5473,
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "93103ff1-4830-4706-a523-5e2db317270c",
@@ -1824,9 +1801,9 @@
       "score_tier": 3,
       "source_weight": 1.0,
       "score_base": 3.0,
-      "time_factor": 0.8,
-      "hours_ago": 7.13,
-      "score": 2.4,
+      "time_factor": 0.5,
+      "hours_ago": 13.08,
+      "score": 1.5,
       "category_evidence": {
         "strong_hits": [
           "ukraine"
@@ -1873,9 +1850,9 @@
       "score_tier": 3,
       "source_weight": 1.0,
       "score_base": 3.0,
-      "time_factor": 0.8,
-      "hours_ago": 8.44,
-      "score": 2.4,
+      "time_factor": 0.5,
+      "hours_ago": 14.39,
+      "score": 1.5,
       "category_evidence": {
         "strong_hits": [
           "iran"
@@ -1925,9 +1902,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 0.8,
-      "hours_ago": 9.17,
-      "score": 4.8,
+      "time_factor": 0.5,
+      "hours_ago": 15.12,
+      "score": 3.0,
       "category_evidence": {
         "strong_hits": [
           "rare earth"
@@ -1977,9 +1954,9 @@
       "score_tier": 3,
       "source_weight": 1.0,
       "score_base": 3.0,
-      "time_factor": 0.8,
-      "hours_ago": 11.63,
-      "score": 2.4,
+      "time_factor": 0.5,
+      "hours_ago": 17.58,
+      "score": 1.5,
       "category_evidence": {
         "strong_hits": [
           "iran"
@@ -2029,9 +2006,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 0.5,
-      "hours_ago": 23.57,
-      "score": 3.0,
+      "time_factor": 0.2,
+      "hours_ago": 29.52,
+      "score": 1.2,
       "is_continuation": true,
       "category_evidence": {
         "strong_hits": [
@@ -2086,7 +2063,7 @@
       "source_weight": 1.0,
       "score_base": 3.0,
       "time_factor": 0.2,
-      "hours_ago": 30.04,
+      "hours_ago": 35.99,
       "score": 0.6,
       "is_continuation": true,
       "category_evidence": {
@@ -2139,9 +2116,9 @@
       "score_tier": 3,
       "source_weight": 1.0,
       "score_base": 3.0,
-      "time_factor": 0.8,
-      "hours_ago": 6.88,
-      "score": 2.4,
+      "time_factor": 0.5,
+      "hours_ago": 12.83,
+      "score": 1.5,
       "category_evidence": {
         "strong_hits": [
           "drone"
@@ -2191,9 +2168,9 @@
       "score_tier": 3,
       "source_weight": 1.0,
       "score_base": 3.0,
-      "time_factor": 0.8,
-      "hours_ago": 10.61,
-      "score": 2.4,
+      "time_factor": 0.5,
+      "hours_ago": 16.56,
+      "score": 1.5,
       "category_evidence": {
         "strong_hits": [
           "drone"
@@ -2243,7 +2220,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 14.83,
+      "hours_ago": 20.78,
       "score": 1.0,
       "is_continuation": true,
       "category_evidence": {
@@ -2292,9 +2269,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.5,
-      "hours_ago": 18.37,
-      "score": 1.0,
+      "time_factor": 0.2,
+      "hours_ago": 24.32,
+      "score": 0.4,
       "is_continuation": true,
       "category_evidence": {
         "strong_hits": [
@@ -2343,9 +2320,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 0.5,
-      "hours_ago": 18.38,
-      "score": 3.0,
+      "time_factor": 0.2,
+      "hours_ago": 24.33,
+      "score": 1.2,
       "is_continuation": true,
       "category_evidence": {
         "strong_hits": [
@@ -2399,9 +2376,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 0.5,
-      "hours_ago": 19.83,
-      "score": 3.0,
+      "time_factor": 0.2,
+      "hours_ago": 25.78,
+      "score": 1.2,
       "is_continuation": true,
       "category_evidence": {
         "strong_hits": [
@@ -2464,9 +2441,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 0.5,
-      "hours_ago": 20.72,
-      "score": 3.0,
+      "time_factor": 0.2,
+      "hours_ago": 26.68,
+      "score": 1.2,
       "is_continuation": true,
       "category_evidence": {
         "strong_hits": [
@@ -2554,7 +2531,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 24.18,
+      "hours_ago": 30.13,
       "score": 1.2,
       "is_continuation": true,
       "category_evidence": {
@@ -2628,7 +2605,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 25.65,
+      "hours_ago": 31.6,
       "score": 1.2,
       "is_continuation": true,
       "category_evidence": {
@@ -2677,7 +2654,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 25.72,
+      "hours_ago": 31.67,
       "score": 1.2,
       "is_continuation": true,
       "category_evidence": {
@@ -2719,9 +2696,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 1.0,
-      "hours_ago": 4.0,
-      "score": 6.0,
+      "time_factor": 0.8,
+      "hours_ago": 9.95,
+      "score": 4.8,
       "category_evidence": {
         "strong_hits": [
           "加息",
@@ -2775,9 +2752,9 @@
       "score_tier": 3,
       "source_weight": 1.0,
       "score_base": 3.0,
-      "time_factor": 0.8,
-      "hours_ago": 6.27,
-      "score": 2.4,
+      "time_factor": 0.5,
+      "hours_ago": 12.23,
+      "score": 1.5,
       "is_continuation": true,
       "category_evidence": {
         "strong_hits": [
@@ -2844,9 +2821,9 @@
       "score_tier": 1,
       "source_weight": 3.0,
       "score_base": 3.0,
-      "time_factor": 0.8,
-      "hours_ago": 6.33,
-      "score": 2.4,
+      "time_factor": 0.5,
+      "hours_ago": 12.29,
+      "score": 1.5,
       "category_evidence": {
         "strong_hits": [
           "fed"
@@ -2863,14 +2840,14 @@
       "summary_source": "conflict_note",
       "paywalled": true,
       "cluster_conflict": true,
-      "cluster_id": "c2",
+      "cluster_id": "c6",
       "cluster_size": 3,
       "cluster_sources": [
         "Bloomberg",
         "Financial Times"
       ],
       "cluster_cross_source": true,
-      "cluster_score": 3.017,
+      "cluster_score": 1.892,
       "cluster_primary": true,
       "cluster_label": "美联储会议纪要暗示可能进一步加息，美股下跌"
     },
@@ -2909,9 +2886,9 @@
       "score_tier": 3,
       "source_weight": 1.0,
       "score_base": 3.0,
-      "time_factor": 0.8,
-      "hours_ago": 7.84,
-      "score": 2.4,
+      "time_factor": 0.5,
+      "hours_ago": 13.79,
+      "score": 1.5,
       "category_evidence": {
         "strong_hits": [
           "federal reserve",
@@ -2968,7 +2945,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.5,
-      "hours_ago": 14.68,
+      "hours_ago": 20.63,
       "score": 3.0,
       "is_continuation": true,
       "category_evidence": {
@@ -3020,7 +2997,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.5,
-      "hours_ago": 14.73,
+      "hours_ago": 20.68,
       "score": 3.0,
       "is_continuation": true,
       "category_evidence": {
@@ -3061,7 +3038,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.5,
-      "hours_ago": 16.21,
+      "hours_ago": 22.16,
       "score": 3.0,
       "is_continuation": true,
       "category_evidence": {
@@ -3117,7 +3094,7 @@
       "source_weight": 3.0,
       "score_base": 9.0,
       "time_factor": 0.5,
-      "hours_ago": 16.57,
+      "hours_ago": 22.52,
       "score": 4.5,
       "is_continuation": true,
       "category_evidence": {
@@ -3179,7 +3156,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 29.22,
+      "hours_ago": 35.17,
       "score": 1.2,
       "is_continuation": true,
       "category_evidence": {
@@ -3202,14 +3179,14 @@
       "summary_source": "conflict_note",
       "paywalled": true,
       "cluster_conflict": true,
-      "cluster_id": "c2",
+      "cluster_id": "c6",
       "cluster_size": 3,
       "cluster_sources": [
         "Bloomberg",
         "Financial Times"
       ],
       "cluster_cross_source": true,
-      "cluster_score": 3.017,
+      "cluster_score": 1.892,
       "cluster_primary": false,
       "cluster_label": "美联储会议纪要暗示可能进一步加息，美股下跌"
     },
@@ -3237,7 +3214,7 @@
       "fetched_at": "2026-12-31T11:00:14+08:00",
       "status": "original",
       "is_opinion": false,
-      "category": "must-read",
+      "category": "投资参考",
       "is_paywalled": false,
       "kw_strong": [
         "央行",
@@ -3251,9 +3228,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 1.0,
-      "hours_ago": 1.15,
-      "score": 6.0,
+      "time_factor": 0.8,
+      "hours_ago": 7.1,
+      "score": 4.8,
       "category_evidence": {
         "strong_hits": [
           "央行",
@@ -3313,9 +3290,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 1.0,
-      "hours_ago": 0.74,
-      "score": 2.0,
+      "time_factor": 0.8,
+      "hours_ago": 6.69,
+      "score": 1.6,
       "ai_summary": "36氪获悉，重庆千里科技股份有限公司与北京元启物理智能科技有限公司签署战略合作协议。北京元启物理智能科技有限公司是北汽集团全资子公司，也是北汽集团战略布局物理AI的重要平台。"
     },
     {
@@ -3351,9 +3328,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 1.0,
-      "hours_ago": 1.01,
-      "score": 2.0,
+      "time_factor": 0.8,
+      "hours_ago": 6.96,
+      "score": 1.6,
       "ai_summary": "尽管近期有所下滑，卢比仍是本季度亚洲表现最佳的货币。",
       "summary_source": "cloud",
       "paywalled": true
@@ -3389,8 +3366,8 @@
       "score_tier": 0,
       "source_weight": 2.0,
       "score_base": 0.0,
-      "time_factor": 1.0,
-      "hours_ago": 1.06,
+      "time_factor": 0.8,
+      "hours_ago": 7.01,
       "score": 0.0,
       "ai_summary": "影石的第一台微单来了，它能成为中国的富士理光吗？（爱范儿，12-31 10:30）",
       "summary_source": "title_only"
@@ -3426,8 +3403,8 @@
       "score_tier": 0,
       "source_weight": 2.0,
       "score_base": 0.0,
-      "time_factor": 1.0,
-      "hours_ago": 1.13,
+      "time_factor": 0.8,
+      "hours_ago": 7.08,
       "score": 0.0,
       "ai_summary": "这两天，到底该不该买车？"
     },
@@ -3462,14 +3439,14 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 1.0,
-      "hours_ago": 1.24,
+      "time_factor": 0.8,
+      "hours_ago": 7.19,
       "score": 0.0,
       "ai_summary": "这是该广受欢迎的元旦鲜花花车游行举办137年来首次因天气原因停办。",
       "summary_source": "cloud",
-      "content_status": "blocked",
-      "content_chars": 0,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_status": "full",
+      "content_chars": 4808,
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "74eddd09-51e7-40f5-a17f-35c324002fa4",
@@ -3508,9 +3485,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 1.0,
-      "hours_ago": 1.3,
-      "score": 6.0,
+      "time_factor": 0.8,
+      "hours_ago": 7.25,
+      "score": 4.8,
       "ai_summary": "36氪获悉，天眼查法律诉讼信息显示，近期，华谊兄弟创始人、董事长王忠军新增一则股权冻结信息，被执行人为王忠军，股权所在企业为上海祺展投资中心（有限合伙），冻结股权数额为349万余元人民币，冻结期限为三年，执行法院为广州市中级人民法院。",
       "summary_source": "summary_cn"
     },
@@ -3545,8 +3522,8 @@
       "score_tier": 0,
       "source_weight": 2.0,
       "score_base": 0.0,
-      "time_factor": 1.0,
-      "hours_ago": 1.41,
+      "time_factor": 0.8,
+      "hours_ago": 7.36,
       "score": 0.0,
       "ai_summary": "2026年最后一个交易日，比特币重返5万美元。此前有迹象显示，开发者距离就如何提升比特币的安全性达成共识又近了一步，推动比特币上涨。周四亚洲早盘交易中，比特币一度上涨5.8%，延续了美国交易时段尾盘的涨势。"
     },
@@ -3583,9 +3560,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 1.0,
-      "hours_ago": 1.42,
-      "score": 2.0,
+      "time_factor": 0.8,
+      "hours_ago": 7.37,
+      "score": 1.6,
       "ai_summary": "深陷困境的零售商 David Jones 在新年前夕因“疑似欺诈活动”暂停礼卡及 rewards 积分兑换。Woolworths 表示，其近期发生的两起网络攻击已使公司在 12 月 8 日至 30 日期间损失约 10 亿澳元销售额。",
       "summary_source": "cloud"
     },
@@ -3620,14 +3597,14 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 1.0,
-      "hours_ago": 1.61,
+      "time_factor": 0.8,
+      "hours_ago": 7.56,
       "score": 0.0,
       "ai_summary": "节目主持人说，平民为赢得电视节目奖金而努力的动力，影响着他们在游戏中的表现。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 6276,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "cc4b9766-b340-4e34-b42d-cd65c4e77976",
@@ -3663,9 +3640,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 1.0,
-      "hours_ago": 1.79,
-      "score": 2.0,
+      "time_factor": 0.8,
+      "hours_ago": 7.74,
+      "score": 1.6,
       "ai_summary": "12月31日消息，据《香港经济日报》《信报》等港媒报道，香港最快可能于下周公布首批网约车平台牌照审批结果，Grab和T3出行等八家平台已提交申请。",
       "summary_source": "summary_cn"
     },
@@ -3705,9 +3682,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 1.0,
-      "hours_ago": 1.84,
-      "score": 2.0,
+      "time_factor": 0.8,
+      "hours_ago": 7.8,
+      "score": 1.6,
       "ai_summary": "12月30日，黑芝麻智能公告，公司董事会获悉，本公司若干核心员工 (核心员工) 基于对本集团未来发展前景的信心及对本公司长期投资价值的认同，拟于 2027 年 5 月底之前，以自有资金于公开市场增持本公司普通股股份 (股份)(本次增持股份计",
       "summary_source": "summary_cn"
     },
@@ -3742,8 +3719,8 @@
       "score_tier": 0,
       "source_weight": 2.0,
       "score_base": 0.0,
-      "time_factor": 1.0,
-      "hours_ago": 2.05,
+      "time_factor": 0.8,
+      "hours_ago": 8.0,
       "score": 0.0,
       "ai_summary": "24岁的布罗迪·特雷姆巴思（Brodie Trembath）周三夜间在格雷塔发生车祸后，在短暂出庭期间没有申请保释。警方指控一名在新南威尔士州亨特谷撞上一名摩托车骑手后涉嫌逃离现场的皮卡车上司机犯有谋杀罪。",
       "summary_source": "cloud"
@@ -3779,14 +3756,14 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 1.0,
-      "hours_ago": 2.27,
+      "time_factor": 0.8,
+      "hours_ago": 8.22,
       "score": 0.0,
       "ai_summary": "我们的头脑与肠道之间有着密切的联系——那么，合适的食物能否提升我们的心理健康？",
       "summary_source": "cloud",
-      "content_status": "blocked",
-      "content_chars": 0,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_status": "full",
+      "content_chars": 6524,
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "3f91dbb9-0777-4ad6-ad22-19a3869bfbc1",
@@ -3822,9 +3799,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 1.0,
-      "hours_ago": 2.59,
-      "score": 2.0,
+      "time_factor": 0.8,
+      "hours_ago": 8.54,
+      "score": 1.6,
       "ai_summary": "铜价即将录得自2022年以来首次年度下跌，尽管买家仍在争相抢购供应。这为动荡的一年划上句号；年内，贸易壁垒以及市场对人工智能热情的剧烈起伏，颠覆了全球市场。",
       "summary_source": "cloud",
       "paywalled": true
@@ -3862,9 +3839,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 1.0,
-      "hours_ago": 3.34,
-      "score": 6.0,
+      "time_factor": 0.8,
+      "hours_ago": 9.29,
+      "score": 4.8,
       "ai_summary": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可（爱范儿，12-31 08:13）",
       "summary_source": "title_only"
     },
@@ -3978,9 +3955,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 1.0,
-      "hours_ago": 3.35,
-      "score": 6.0,
+      "time_factor": 0.8,
+      "hours_ago": 9.3,
+      "score": 4.8,
       "ai_summary": "今日热点导览 外卖补贴“十条”落地，平台不得强制商家、骑手承担补贴成本 阿里发布新一代语音模型Qwen-Audio-4 英伟达AI芯片主导地位遭挑战，谷歌正扩大自研AI芯片对外销售 特斯拉门把手调查升级，美370万辆特斯拉或被召回 小米发布",
       "summary_source": "summary_cn"
     },
@@ -4015,14 +3992,14 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 1.0,
-      "hours_ago": 3.39,
+      "time_factor": 0.8,
+      "hours_ago": 9.34,
       "score": 0.0,
       "ai_summary": "由于自然力量的冲击，全世界最长的管理型海岸步道不得不向内陆迁移。",
       "summary_source": "cloud",
-      "content_status": "blocked",
-      "content_chars": 0,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_status": "full",
+      "content_chars": 5546,
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "0cbc37cd-ce55-4be5-be5a-e1c5c758ac8e",
@@ -4057,14 +4034,14 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 1.0,
-      "hours_ago": 3.45,
-      "score": 1.0,
+      "time_factor": 0.8,
+      "hours_ago": 9.4,
+      "score": 0.8,
       "ai_summary": "人们对英国的能源安全以及该系统不断上升的成本提出了质疑。",
       "summary_source": "cloud",
-      "content_status": "blocked",
-      "content_chars": 0,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_status": "full",
+      "content_chars": 16173,
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "a60fd980-45cd-4293-a68c-12124f1276fb",
@@ -4097,14 +4074,14 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 1.0,
-      "hours_ago": 3.51,
+      "time_factor": 0.8,
+      "hours_ago": 9.46,
       "score": 0.0,
       "ai_summary": "从蒂克希尔一栋房屋中救出的83只狗中，有10只在波特里相聚，举行了一场特别的玩耍聚会。",
       "summary_source": "cloud",
       "content_status": "full",
-      "content_chars": 5356,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_chars": 5355,
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "6e59266c-556a-41b7-b4e7-9fe4481ffed6",
@@ -4137,8 +4114,8 @@
       "score_tier": 0,
       "source_weight": 2.0,
       "score_base": 0.0,
-      "time_factor": 1.0,
-      "hours_ago": 3.55,
+      "time_factor": 0.8,
+      "hours_ago": 9.5,
       "score": 0.0,
       "ai_summary": "新加坡金融管理局对 CIMB Bank Bhd 新加坡分行处以220万新加坡元（170万美元）罚款，原因是其违反了“反洗钱和反恐融资”规定。",
       "summary_source": "cloud",
@@ -4181,9 +4158,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 1.0,
-      "hours_ago": 3.57,
-      "score": 2.0,
+      "time_factor": 0.8,
+      "hours_ago": 9.52,
+      "score": 1.6,
       "ai_summary": "中国股市即将以低迷的基调收官，年初由人工智能驱动的上涨所带来的乐观情绪，已让位于经济疲软、地缘政治担忧以及来自其他亚洲市场的激烈竞争所带来的压力。",
       "summary_source": "cloud",
       "paywalled": true
@@ -4219,14 +4196,14 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 1.0,
-      "hours_ago": 3.62,
+      "time_factor": 0.8,
+      "hours_ago": 9.57,
       "score": 0.0,
       "ai_summary": "同样受到表彰的还有冬奥会运动员、喜剧演员莎拉·米利坎，以及呼吁限制16岁以下未成年人使用社交媒体的活动人士。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 10689,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "b78117b7-14fe-4475-8b6d-7fce1f2c3a09",
@@ -4261,9 +4238,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 1.0,
-      "hours_ago": 4.54,
-      "score": 2.0,
+      "time_factor": 0.8,
+      "hours_ago": 10.49,
+      "score": 1.6,
       "ai_summary": "随着油价以五年来最大的年度涨幅收官，交易员正为2027年严阵以待；这一年既面临供应过度的威胁，也难掩动荡。",
       "summary_source": "cloud",
       "paywalled": true
@@ -4302,14 +4279,14 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 1.0,
-      "hours_ago": 5.02,
-      "score": 1.0,
+      "time_factor": 0.8,
+      "hours_ago": 10.97,
+      "score": 0.8,
       "ai_summary": "英国新年授勋、国王生日授勋及其他荣誉的评定与授予方式。",
       "summary_source": "cloud",
-      "content_status": "blocked",
-      "content_chars": 0,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_status": "full",
+      "content_chars": 9112,
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "4848388d-4350-4f35-84e0-18303ca50eb0",
@@ -4345,14 +4322,14 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 1.0,
-      "hours_ago": 5.03,
-      "score": 1.0,
+      "time_factor": 0.8,
+      "hours_ago": 10.98,
+      "score": 0.8,
       "ai_summary": "鲁思·莫斯、洛林·拉费夫·戈登和金·坎贝尔因在儿童网络安全方面的贡献被授予大英帝国勋章（MBE）。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 4398,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "afa912d1-10ba-4e4d-b981-02c5cdd2cc75",
@@ -4385,14 +4362,14 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 1.0,
-      "hours_ago": 5.04,
+      "time_factor": 0.8,
+      "hours_ago": 11.0,
       "score": 0.0,
       "ai_summary": "拉比丹尼尔·沃克名列2027年国王新年授勋名单。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 3452,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "b0bafb7b-70c3-4e9b-bb02-fc9fba457500",
@@ -4425,14 +4402,14 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 1.0,
-      "hours_ago": 5.05,
+      "time_factor": 0.8,
+      "hours_ago": 11.0,
       "score": 0.0,
       "ai_summary": "冬奥会金牌得主马特·韦斯顿和塔比·斯托克，以及一级方程式车手兰多·诺里斯在新年荣誉名单中获授大英帝国勋章（MBE）。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 12040,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "6717a3f2-cdf2-4081-ac28-09dbf5ebc296",
@@ -4467,14 +4444,14 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 1.0,
-      "hours_ago": 5.06,
-      "score": 1.0,
+      "time_factor": 0.8,
+      "hours_ago": 11.01,
+      "score": 0.8,
       "ai_summary": "这位英联邦运动员在22岁时被诊断出患有无法手术的脑肿瘤，最近他发出了强有力的呼吁，要求增加研究经费。",
       "summary_source": "cloud",
       "content_status": "full",
-      "content_chars": 7628,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_chars": 7697,
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "57a8602c-1176-4f05-b21f-9ee399f69ba3",
@@ -4513,9 +4490,9 @@
       "score_tier": 1,
       "source_weight": 3.0,
       "score_base": 3.0,
-      "time_factor": 1.0,
-      "hours_ago": 5.11,
-      "score": 3.0,
+      "time_factor": 0.8,
+      "hours_ago": 11.06,
+      "score": 2.4,
       "ai_summary": "美国国家安全局最新警告凸显出日益增长的担忧：人工智能将破解支撑互联网安全的技术。",
       "summary_source": "cloud",
       "paywalled": true
@@ -4553,9 +4530,9 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 0.8,
-      "hours_ago": 6.52,
-      "score": 0.8,
+      "time_factor": 0.5,
+      "hours_ago": 12.48,
+      "score": 0.5,
       "ai_summary": "民主党议员获任外交关系委员会成员，凸显了该党在以色列和加沙问题上的分歧。",
       "summary_source": "cloud"
     },
@@ -4590,8 +4567,8 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 0.8,
-      "hours_ago": 6.53,
+      "time_factor": 0.5,
+      "hours_ago": 12.48,
       "score": 0.0,
       "duplicate_of": "2b8d4ccd-c25f-4bff-878b-9f6d9163cd6a",
       "duplicate_of_title": "Snap agrees to pay up to $500m over teen safety and usage limits",
@@ -4599,14 +4576,14 @@
       "ai_summary": "在Meta与各州总检察长达成里程碑式协议四个月后，Snap也与由38名总检察长组成的联盟就本案达成和解。",
       "summary_source": "cloud",
       "cluster_conflict": false,
-      "cluster_id": "c6",
+      "cluster_id": "c9",
       "cluster_size": 2,
       "cluster_sources": [
         "Al Jazeera",
         "CNBC"
       ],
       "cluster_cross_source": true,
-      "cluster_score": 1.017,
+      "cluster_score": 0.642,
       "cluster_primary": false,
       "cluster_label": "Snap同意就青少年安全和使用限制问题支付最高5亿美元"
     },
@@ -4644,9 +4621,9 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 0.8,
-      "hours_ago": 6.64,
-      "score": 0.8,
+      "time_factor": 0.5,
+      "hours_ago": 12.59,
+      "score": 0.5,
       "ai_summary": "民主党议员表示，以色列必须释放一名在探访家人期间被拘留且未获指控的美国公民。",
       "summary_source": "cloud"
     },
@@ -4681,8 +4658,8 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 0.8,
-      "hours_ago": 6.89,
+      "time_factor": 0.5,
+      "hours_ago": 12.85,
       "score": 0.0,
       "ai_summary": "以色列军方称其袭击了为真主党运送的一批军火，但黎巴嫩军方称未发现任何武器。",
       "summary_source": "cloud"
@@ -4721,9 +4698,9 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 0.8,
-      "hours_ago": 6.99,
-      "score": 0.8,
+      "time_factor": 0.5,
+      "hours_ago": 12.94,
+      "score": 0.5,
       "ai_summary": "包括澳大利亚、英国、意大利、法国和挪威在内的国家已经实施或宣布禁止使用社交媒体。",
       "summary_source": "cloud"
     },
@@ -4761,15 +4738,15 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 0.8,
-      "hours_ago": 7.25,
-      "score": 0.8,
+      "time_factor": 0.5,
+      "hours_ago": 13.2,
+      "score": 0.5,
       "is_continuation": true,
       "ai_summary": "寒冷天气将重返英国，未来几天苏格兰和英格兰部分地区将出现结冰和降雪，并持续到新年前夕。",
       "summary_source": "cloud",
       "content_status": "full",
-      "content_chars": 3434,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_chars": 3298,
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "7ea3a7ed-8750-495c-855e-0f5a1cb59426",
@@ -4804,9 +4781,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.8,
-      "hours_ago": 7.57,
-      "score": 1.6,
+      "time_factor": 0.5,
+      "hours_ago": 13.52,
+      "score": 1.0,
       "ai_summary": "健身和饮食领域的蛋白质热潮，曾一度平淡无奇的乳制品原料，如今已成为最受追捧的农产品之一。",
       "summary_source": "cloud",
       "paywalled": true
@@ -4842,8 +4819,8 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 0.8,
-      "hours_ago": 7.58,
+      "time_factor": 0.5,
+      "hours_ago": 13.53,
       "score": 0.0,
       "ai_summary": "阿里·哈希姆原本希望度过一个平静的夜晚。随后发生的混乱凸显了黎巴嫩已经变成了一个怎样的国家。",
       "summary_source": "cloud"
@@ -4885,9 +4862,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.8,
-      "hours_ago": 7.6,
-      "score": 1.6,
+      "time_factor": 0.5,
+      "hours_ago": 13.55,
+      "score": 1.0,
       "ai_summary": "前总统劳尔仍是一个举足轻重的人物，而在袭击发生数小时后，他的孙子接到了国务卿马可·鲁比奥的电话。劳尔·吉列尔莫·罗德里格斯·卡斯特罗在古巴更广为人知的称呼是他的家族昵称“坎格雷霍”（The Crab，螃蟹）。美国袭击古巴——最新消息。",
       "summary_source": "cloud"
     },
@@ -4924,9 +4901,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.8,
-      "hours_ago": 7.74,
-      "score": 1.6,
+      "time_factor": 0.5,
+      "hours_ago": 13.69,
+      "score": 1.0,
       "ai_summary": "致命的洪水、山体滑坡和代价高昂的干旱肆虐太平洋两岸的国家。随着最新一轮破纪录的厄尔尼诺现象毫无减弱迹象，全球气温已再次升至比工业化前水平高出2摄氏度以上。",
       "summary_source": "cloud"
     },
@@ -4963,9 +4940,9 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 0.8,
-      "hours_ago": 7.77,
-      "score": 0.8,
+      "time_factor": 0.5,
+      "hours_ago": 13.73,
+      "score": 0.5,
       "ai_summary": "交易员认为，明年该银行加息25、50或75个基点的可能性大致相同。",
       "summary_source": "cloud"
     },
@@ -5002,9 +4979,9 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 0.8,
-      "hours_ago": 7.85,
-      "score": 0.8,
+      "time_factor": 0.5,
+      "hours_ago": 13.8,
+      "score": 0.5,
       "ai_summary": "每个工作日，投资俱乐部都会发布“收官阶段”报告；这是一份可指导行动的下午更新，赶在交易最后一小时及时推出。",
       "summary_source": "cloud"
     },
@@ -5042,9 +5019,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.8,
-      "hours_ago": 8.08,
-      "score": 1.6,
+      "time_factor": 0.5,
+      "hours_ago": 14.03,
+      "score": 1.0,
       "ai_summary": "据一名了解案情的人士称，联邦检察官正在调查一名前威尔默黑尔律师事务所律师，原因是据称其参与了中国针对美国官员的间谍活动。",
       "summary_source": "cloud",
       "paywalled": true
@@ -5084,13 +5061,13 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.8,
-      "hours_ago": 8.19,
-      "score": 1.6,
+      "time_factor": 0.5,
+      "hours_ago": 14.14,
+      "score": 1.0,
       "ai_summary": "米格尔·迪亚斯-卡内尔称，针对哈瓦那的袭击“荒谬”，因为他的国家并未对美国构成威胁——美古危机最新动态。古巴领导人誓言绝不“向帝国屈膝”，并对特朗普政府的空袭嗤之以鼻。",
       "summary_source": "cloud",
       "cluster_conflict": false,
-      "cluster_id": "c4",
+      "cluster_id": "c7",
       "cluster_size": 3,
       "cluster_sources": [
         "CNBC",
@@ -5098,7 +5075,7 @@
         "The Guardian"
       ],
       "cluster_cross_source": true,
-      "cluster_score": 2.273,
+      "cluster_score": 1.433,
       "cluster_primary": true,
       "cluster_label": "古巴总统誓言绝不投降，世界各国领导人谴责特朗普的空袭"
     },
@@ -5135,20 +5112,20 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 0.8,
-      "hours_ago": 8.21,
-      "score": 0.8,
+      "time_factor": 0.5,
+      "hours_ago": 14.16,
+      "score": 0.5,
       "ai_summary": "Snapchat 的母公司同意支付数百万美元达成和解，并推出新的安全防护措施。",
       "summary_source": "cloud",
       "cluster_conflict": false,
-      "cluster_id": "c6",
+      "cluster_id": "c9",
       "cluster_size": 2,
       "cluster_sources": [
         "Al Jazeera",
         "CNBC"
       ],
       "cluster_cross_source": true,
-      "cluster_score": 1.017,
+      "cluster_score": 0.642,
       "cluster_primary": true,
       "cluster_label": "Snap同意就青少年安全和使用限制问题支付最高5亿美元"
     },
@@ -5183,14 +5160,14 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 0.8,
-      "hours_ago": 8.27,
+      "time_factor": 0.5,
+      "hours_ago": 14.23,
       "score": 0.0,
       "ai_summary": "戴夫·皮尔森在发现自己难以应对相关经历后，于15年前创立了这个不寻常的俱乐部。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 8542,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "1df72cb0-d60e-440c-a8c7-1e938e231353",
@@ -5227,20 +5204,20 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 0.8,
-      "hours_ago": 8.64,
-      "score": 0.8,
+      "time_factor": 0.5,
+      "hours_ago": 14.59,
+      "score": 0.5,
       "ai_summary": "古巴国家拥有的钴和镍储量，是特朗普可能瞄准以进行投资的资源之一。",
       "summary_source": "cloud",
       "cluster_conflict": false,
-      "cluster_id": "c7",
+      "cluster_id": "c10",
       "cluster_size": 2,
       "cluster_sources": [
         "Al Jazeera",
         "CNBC"
       ],
       "cluster_cross_source": true,
-      "cluster_score": 1.017,
+      "cluster_score": 0.642,
       "cluster_primary": true,
       "cluster_label": "特朗普称美国从委内瑞拉攫取了数十亿美元。下一个是古巴吗？"
     },
@@ -5277,14 +5254,14 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 0.8,
-      "hours_ago": 8.75,
-      "score": 0.8,
+      "time_factor": 0.5,
+      "hours_ago": 14.7,
+      "score": 0.5,
       "ai_summary": "两位潜在的总统竞选者必须平衡特朗普那些足以定义其历史地位的雄心，以及日益不满的共和党基层选民。",
       "summary_source": "cloud",
       "content_status": "full",
-      "content_chars": 6710,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_chars": 6707,
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "b3d4a17b-3554-44fe-b613-a8539158ab2b",
@@ -5320,9 +5297,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.8,
-      "hours_ago": 9.02,
-      "score": 1.6,
+      "time_factor": 0.5,
+      "hours_ago": 14.98,
+      "score": 1.0,
       "ai_summary": "预计，4.6万亿美元的市政债券市场将因创纪录的发行规模与利率大幅波动相冲突而以罕见亏损结束今年。",
       "summary_source": "cloud",
       "paywalled": true
@@ -5358,15 +5335,15 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 0.8,
-      "hours_ago": 9.74,
+      "time_factor": 0.5,
+      "hours_ago": 15.69,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "她寻找那个被迫交由他人收养的儿子，这一经历启发了获奥斯卡提名的电影《菲洛梅娜》，并促成了现实世界的改变。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 6470,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "137c16b2-3a96-4ad7-9bd8-8af9c8a476ea",
@@ -5403,22 +5380,22 @@
       "score_tier": 1,
       "source_weight": 3.0,
       "score_base": 3.0,
-      "time_factor": 0.8,
-      "hours_ago": 9.79,
-      "score": 2.4,
+      "time_factor": 0.5,
+      "hours_ago": 15.74,
+      "score": 1.5,
       "is_continuation": true,
       "ai_summary": "这些言论公然表明，共产党政府不会向华盛顿的要求屈服。",
       "summary_source": "cloud",
       "paywalled": true,
       "cluster_conflict": false,
-      "cluster_id": "c1",
+      "cluster_id": "c5",
       "cluster_size": 4,
       "cluster_sources": [
         "BBC",
         "Financial Times"
       ],
       "cluster_cross_source": true,
-      "cluster_score": 3.017,
+      "cluster_score": 1.892,
       "cluster_primary": false,
       "cluster_label": "古巴总统迪亚斯-卡内尔称，古巴“不会向帝国下跪”。"
     },
@@ -5455,9 +5432,9 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 0.8,
-      "hours_ago": 9.87,
-      "score": 0.8,
+      "time_factor": 0.5,
+      "hours_ago": 15.82,
+      "score": 0.5,
       "ai_summary": "极右翼的Vox党领导人承诺将全力支持右翼人民党的候选人。",
       "summary_source": "cloud"
     },
@@ -5492,8 +5469,8 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 0.8,
-      "hours_ago": 9.91,
+      "time_factor": 0.5,
+      "hours_ago": 15.86,
       "score": 0.0,
       "ai_summary": "据BankruptcyData，2026年餐厅破产申请数量创下新高，至少有790起。",
       "summary_source": "cloud"
@@ -5529,8 +5506,8 @@
       "score_tier": 0,
       "source_weight": 2.0,
       "score_base": 0.0,
-      "time_factor": 0.8,
-      "hours_ago": 9.95,
+      "time_factor": 0.5,
+      "hours_ago": 15.91,
       "score": 0.0,
       "ai_summary": "得州一座在建独立牛肉加工厂被推迟，因为牧场主将供应有限的牛改道运往泰森食品公司现有的一处工厂，这凸显了特朗普政府在挑战大型肉类加工商时面临的困难。",
       "summary_source": "cloud",
@@ -5567,15 +5544,15 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 0.8,
-      "hours_ago": 10.65,
+      "time_factor": 0.5,
+      "hours_ago": 16.6,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "戴维·帕克斯与他的妻子和儿子被永久禁止饲养动物。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 6640,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "d37b6805-d6a5-462c-9c2e-d05fdb1baa64",
@@ -5611,9 +5588,9 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 0.8,
-      "hours_ago": 10.71,
-      "score": 0.8,
+      "time_factor": 0.5,
+      "hours_ago": 16.66,
+      "score": 0.5,
       "ai_summary": "长期以来，瑞士一直奉命在华盛顿和哈瓦那之间充当外交调解者。",
       "summary_source": "cloud"
     },
@@ -5653,9 +5630,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 0.8,
-      "hours_ago": 10.71,
-      "score": 4.8,
+      "time_factor": 0.5,
+      "hours_ago": 16.66,
+      "score": 3.0,
       "must_read_reason": "score=6.0 = tier3×w2.0×tf1.0; strong=federal reserve",
       "ai_summary": "受市场押注美联储进一步加息推动，美元走强，南非兰特兑美元汇率跌破18，为一年多来首次。",
       "summary_source": "cloud",
@@ -5695,9 +5672,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.8,
-      "hours_ago": 10.77,
-      "score": 1.6,
+      "time_factor": 0.5,
+      "hours_ago": 16.72,
+      "score": 1.0,
       "ai_summary": "不过，在周一哈瓦那一处军事设施遭空袭后，美国总统唐纳德·特朗普称，其国务卿马尔科·鲁比奥正与古巴一些未具名官员进行“非常愉快的会谈”，并拒绝透露会谈的细节。特朗普说：“我们希望看到一个自由的古巴，我认为这终将实现。希望很快就能实现。",
       "summary_source": "cloud"
     },
@@ -5734,14 +5711,14 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 0.8,
-      "hours_ago": 10.92,
-      "score": 0.8,
+      "time_factor": 0.5,
+      "hours_ago": 16.87,
+      "score": 0.5,
       "is_continuation": true,
       "ai_summary": "“我们希望看到一个自由的古巴，我认为这将会实现。希望能尽快实现。如果不能尽快实现，也无所谓。它一定会实现的，”特朗普说。",
       "summary_source": "cloud",
       "cluster_conflict": false,
-      "cluster_id": "c4",
+      "cluster_id": "c7",
       "cluster_size": 3,
       "cluster_sources": [
         "CNBC",
@@ -5749,7 +5726,7 @@
         "The Guardian"
       ],
       "cluster_cross_source": true,
-      "cluster_score": 2.273,
+      "cluster_score": 1.433,
       "cluster_primary": false,
       "cluster_label": "古巴总统誓言绝不投降，世界各国领导人谴责特朗普的空袭"
     },
@@ -5787,20 +5764,20 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 0.8,
-      "hours_ago": 10.97,
-      "score": 0.8,
+      "time_factor": 0.5,
+      "hours_ago": 16.93,
+      "score": 0.5,
       "ai_summary": "根据Kpler数据，除3月有一批俄罗斯原油运抵该岛国之外，哈瓦那今年的原油进口量已大幅下降。",
       "summary_source": "cloud",
       "cluster_conflict": false,
-      "cluster_id": "c7",
+      "cluster_id": "c10",
       "cluster_size": 2,
       "cluster_sources": [
         "Al Jazeera",
         "CNBC"
       ],
       "cluster_cross_source": true,
-      "cluster_score": 1.017,
+      "cluster_score": 0.642,
       "cluster_primary": false,
       "cluster_label": "特朗普称美国从委内瑞拉攫取了数十亿美元。下一个是古巴吗？"
     },
@@ -5835,15 +5812,15 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 0.8,
-      "hours_ago": 11.11,
+      "time_factor": 0.5,
+      "hours_ago": 17.06,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "开云集团告诉媒体，这些言论“并未反映讨论的实质或精神”。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 3264,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "9087eb58-01bf-4556-94a5-373cb10bef49",
@@ -5879,9 +5856,9 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 0.8,
-      "hours_ago": 11.18,
-      "score": 0.8,
+      "time_factor": 0.5,
+      "hours_ago": 17.13,
+      "score": 0.5,
       "ai_summary": "监管机构表示，这项交易原本将让 Naver 控制稳定币的发行、分销和支付。",
       "summary_source": "cloud"
     },
@@ -5919,26 +5896,26 @@
       "score_tier": 1,
       "source_weight": 1.0,
       "score_base": 1.0,
-      "time_factor": 0.8,
-      "hours_ago": 11.37,
-      "score": 0.8,
+      "time_factor": 0.5,
+      "hours_ago": 17.32,
+      "score": 0.5,
       "ai_summary": "美国军方对哈瓦那一座船厂发动袭击两天后，古巴总统发表了强硬声明。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 3796,
-      "content_fetched_at": "2026-12-31T11:34:16",
+      "content_fetched_at": "2026-12-31T17:31:21",
       "duplicate_of": "137c16b2-3a96-4ad7-9bd8-8af9c8a476ea",
       "duplicate_of_title": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
       "duplicate_of_source": "Financial Times",
       "cluster_conflict": false,
-      "cluster_id": "c1",
+      "cluster_id": "c5",
       "cluster_size": 4,
       "cluster_sources": [
         "BBC",
         "Financial Times"
       ],
       "cluster_cross_source": true,
-      "cluster_score": 3.017,
+      "cluster_score": 1.892,
       "cluster_primary": true,
       "cluster_label": "古巴总统迪亚斯-卡内尔称，古巴“不会向帝国下跪”。"
     },
@@ -5977,9 +5954,9 @@
       "score_tier": 1,
       "source_weight": 3.0,
       "score_base": 3.0,
-      "time_factor": 0.8,
-      "hours_ago": 11.97,
-      "score": 2.4,
+      "time_factor": 0.5,
+      "hours_ago": 17.92,
+      "score": 1.5,
       "ai_summary": "卢卡·德梅奥称，在将奢侈品牌的客户称为“疯子”、员工称为“情绪低落者”之后，他“非常抱歉”。",
       "summary_source": "cloud",
       "paywalled": true
@@ -6015,15 +5992,15 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 0.8,
-      "hours_ago": 12.0,
+      "time_factor": 0.5,
+      "hours_ago": 17.95,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "梅拉妮·卡鲁去世后，各界纷纷致以悼念。她享年69岁，曾担任当地网球俱乐部主席。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 1795,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "656aadef-a785-4757-8c7e-f80c22d99dc6",
@@ -6060,13 +6037,13 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.5,
-      "hours_ago": 12.03,
+      "hours_ago": 17.98,
       "score": 0.5,
       "ai_summary": "亚历山大·王为自己的言辞道歉，并表示他的言论被“断章取义”。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 2596,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "9f22e799-3259-4937-bb6c-2e411c4e6f9c",
@@ -6105,20 +6082,20 @@
       "source_weight": 3.0,
       "score_base": 3.0,
       "time_factor": 0.5,
-      "hours_ago": 12.09,
+      "hours_ago": 18.04,
       "score": 1.5,
       "ai_summary": "特朗普政府似乎执意要实现政权更迭，却对日后的局势毫无规划。",
       "summary_source": "cloud",
       "paywalled": true,
       "cluster_conflict": false,
-      "cluster_id": "c1",
+      "cluster_id": "c5",
       "cluster_size": 4,
       "cluster_sources": [
         "BBC",
         "Financial Times"
       ],
       "cluster_cross_source": true,
-      "cluster_score": 3.017,
+      "cluster_score": 1.892,
       "cluster_primary": false,
       "cluster_label": "古巴总统迪亚斯-卡内尔称，古巴“不会向帝国下跪”。"
     },
@@ -6154,7 +6131,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 12.58,
+      "hours_ago": 18.53,
       "score": 0.0,
       "ai_summary": "一年里的几件大事决定了人生的履历，散落在三百多天里的小事，才决定了这一年的质地。"
     },
@@ -6196,7 +6173,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 13.56,
+      "hours_ago": 19.52,
       "score": 1.0,
       "ai_summary": "总检察长米歇尔·罗兰试图说服创意产业：工党的计划将推行“澳大利亚式人工智能”。澳大利亚艺术界对明年一系列人工智能改革公布前引发警示的版权变动拉响了警报。",
       "summary_source": "cloud"
@@ -6233,7 +6210,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 13.56,
+      "hours_ago": 19.52,
       "score": 0.0,
       "ai_summary": "残障原住民女性爱丽丝*于2020年在学校接受警方就其遭受性侵的指控进行单独问询后，被警员使用泰瑟枪电击。昆士兰警方与该州教育部门已同意向一名患有智力及其他残障的原住民女性支付和解金。2020年，她16岁时，在学校被警员使用泰瑟枪电击。",
       "summary_source": "cloud"
@@ -6274,7 +6251,7 @@
       "source_weight": 3.0,
       "score_base": 3.0,
       "time_factor": 0.5,
-      "hours_ago": 13.57,
+      "hours_ago": 19.52,
       "score": 1.5,
       "ai_summary": "亿万富翁投资者称，他计划将索罗斯基金管理公司更名，这是该组织十多年来首次进行重大变革",
       "summary_source": "cloud",
@@ -6316,7 +6293,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.5,
-      "hours_ago": 14.15,
+      "hours_ago": 20.1,
       "score": 0.5,
       "is_continuation": true,
       "ai_summary": "在法律挑战审理期间，纽约联邦法官暂缓批准 Kalshi、Coinbase Derivatives 和 Bitnomial 推出单股票永续期货。",
@@ -6354,13 +6331,13 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 14.38,
+      "hours_ago": 20.34,
       "score": 0.0,
       "ai_summary": "三个突击队成员正在埃里里国家公园（又称斯诺登尼亚）进行下午徒步旅行，突然听到一声“救命”。",
       "summary_source": "cloud",
       "content_status": "full",
-      "content_chars": 2442,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_chars": 2436,
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "6889aeba-95b6-4100-ad93-ac0d96513cec",
@@ -6396,7 +6373,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 14.56,
+      "hours_ago": 20.52,
       "score": 1.0,
       "is_continuation": true,
       "ai_summary": "36氪获悉，12月30日，国家市场监��管理总局发布《外卖平台补贴行为规范十条》。美团、淘宝闪购、京东外卖相继发文表示，坚决拥护《外卖平台补贴行为规范十条》。"
@@ -6446,7 +6423,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.5,
-      "hours_ago": 14.76,
+      "hours_ago": 20.71,
       "score": 3.0,
       "is_continuation": true,
       "must_read_reason": "score=4.8 = tier3×w2.0×tf0.8; strong=inflation,nvidia",
@@ -6489,7 +6466,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 14.94,
+      "hours_ago": 20.89,
       "score": 1.0,
       "is_continuation": true,
       "ai_summary": "36氪获悉，武汉天源公告，全资子公司塔城宝润环保电力有限公司签订《额敏县生活垃圾焚烧发电项目特许经营协议》，项目总投资为3.49亿元，本项目特许经营期为32年。"
@@ -6530,7 +6507,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 15.17,
+      "hours_ago": 21.12,
       "score": 1.0,
       "is_continuation": true,
       "ai_summary": "36氪获悉，中基协数据显示，截至2026年11月底，我国境内公募基金管理机构共165家，其中基金管理公司150家，取得公募资格的资产管理机构15家。以上机构管理的公募基金资产净值合计37.74万亿元。"
@@ -6574,7 +6551,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 15.33,
+      "hours_ago": 21.28,
       "score": 1.0,
       "is_continuation": true,
       "ai_summary": "36氪获悉，《上海市促进商业不动产REITs高质量发展行动方案（2027—2030年）》印发。行动方案提出，引导长期资金投资多层次REITs市场。"
@@ -6618,7 +6595,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 15.53,
+      "hours_ago": 21.48,
       "score": 1.0,
       "is_continuation": true,
       "ai_summary": "为规范外卖平台补贴行为（指外卖平台为促进外卖商品交易，通过红包、满减、价款减免、返现等方式降低实际交易价格的行为），促进形成优质优价、良性竞争的市场秩序，推动行业创新和健康发展，市场监管总局发布《外卖平台补贴行为规范十条》。",
@@ -6656,7 +6633,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 15.6,
+      "hours_ago": 21.55,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "36氪获悉，12月30日，特斯拉上海超级工厂2026年第100万辆整车正式下线。"
@@ -6693,14 +6670,14 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 15.67,
+      "hours_ago": 21.62,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "爱丁堡的霍格曼尼庆典以一场由1.5万名火炬手组成的游行开始，他们手持火炬，在城市中汇聚成一条“火河”。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 2003,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "e566445f-7f2d-4a56-b9b9-896c38d8cbf6",
@@ -6730,7 +6707,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.5,
-      "hours_ago": 15.71,
+      "hours_ago": 21.66,
       "score": 3.0,
       "is_continuation": true,
       "ai_summary": "年度盘点显示，31个省级行政区A股市场总市值分化明显，已有16个省份突破1万亿元，区域资本市场整体保持较高活跃度。北京凭借头部企业集中、资本市场体系完善等优势，A股市值继续位居全国首位，规模优势突出。",
@@ -6772,23 +6749,23 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.5,
-      "hours_ago": 15.84,
+      "hours_ago": 21.79,
       "score": 0.5,
       "is_continuation": true,
       "ai_summary": "特朗普称，在外界连续数日猜测美国将采取军事行动后，美国袭击了哈瓦那的一处海军设施。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 8905,
-      "content_fetched_at": "2026-12-31T11:34:16",
+      "content_fetched_at": "2026-12-31T17:31:21",
       "cluster_conflict": false,
-      "cluster_id": "c1",
+      "cluster_id": "c5",
       "cluster_size": 4,
       "cluster_sources": [
         "BBC",
         "Financial Times"
       ],
       "cluster_cross_source": true,
-      "cluster_score": 3.017,
+      "cluster_score": 1.892,
       "cluster_primary": false,
       "cluster_label": "古巴总统迪亚斯-卡内尔称，古巴“不会向帝国下跪”。"
     },
@@ -6827,14 +6804,14 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 16.07,
+      "hours_ago": 22.02,
       "score": 1.0,
       "is_continuation": true,
       "ai_summary": "无绳式、手持式、机器人和传统式——我们对这些吸尘器都进行了测试，以找出最适合吸毛发的吸尘器。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 20600,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "1ebd832e-07ee-4926-a84e-172e11a49ba0",
@@ -6871,14 +6848,14 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 16.07,
+      "hours_ago": 22.02,
       "score": 1.0,
       "is_continuation": true,
       "ai_summary": "九批政府报告及不明异常现象的视频提供了一些有趣的数据点，但还远不足以构成铁证。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 7181,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "c1af5a64-e654-44e2-90d2-2c861adcd488",
@@ -6915,14 +6892,14 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 16.57,
+      "hours_ago": 22.52,
       "score": 1.0,
       "is_continuation": true,
       "ai_summary": "Focal Diva Mezza Utopia 或许是我测试过的最佳一体式扬声器，这话确实很有分量。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 2810,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "547578ad-d1fa-4cee-a40a-397954caa604",
@@ -6956,14 +6933,14 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 16.57,
+      "hours_ago": 22.52,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "卫生部长小罗伯特·F·肯尼迪领导的大规模联邦削减措施，导致了可预测且本可避免的疾病暴发。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 7435,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "532825d5-6472-4721-b3c9-be31b2d4e090",
@@ -6988,7 +6965,7 @@
       "source_weight": 3.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 16.6,
+      "hours_ago": 22.56,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "BBA（宝马、奔驰、奥迪）在中国市场的年销量已减少近50万辆，整体规模大致退回十年前水平，反映出传统豪华车品牌正面临明显压力。",
@@ -7026,14 +7003,14 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 17.07,
+      "hours_ago": 23.02,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "如果你喜欢在虚拟的三维地图上缩放浏览，就应该下载免费应用 Kugelblitz。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 3135,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "323331dd-d4cc-48ae-a338-11ed4ab4e22b",
@@ -7069,7 +7046,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.5,
-      "hours_ago": 17.34,
+      "hours_ago": 23.29,
       "score": 0.5,
       "is_continuation": true,
       "category_evidence": {
@@ -7120,7 +7097,7 @@
       "source_weight": 3.0,
       "score_base": 3.0,
       "time_factor": 0.5,
-      "hours_ago": 17.57,
+      "hours_ago": 23.52,
       "score": 1.5,
       "is_continuation": true,
       "ai_summary": "2023年夏天的一个早晨，尼古拉斯·卡德与气候活动家凯西·哈雷尔坐下来，进行了84次训练中的第一次。哈雷尔患有肌萎缩侧索硬化症（ALS），因此言语能力受到严重损害。",
@@ -7160,7 +7137,7 @@
       "source_weight": 3.0,
       "score_base": 3.0,
       "time_factor": 0.5,
-      "hours_ago": 17.57,
+      "hours_ago": 23.52,
       "score": 1.5,
       "is_continuation": true,
       "ai_summary": "要报道某一年的气候变化，就得理清一堆进展与挫折交织的复杂局面。我们不断被有关技术突破、市场受挫、政策进展以及气候影响加剧的新闻轰炸。然而，2026年尤其是让人感到天旋地转的一年。",
@@ -7203,7 +7180,7 @@
       "source_weight": 3.0,
       "score_base": 3.0,
       "time_factor": 0.5,
-      "hours_ago": 17.57,
+      "hours_ago": 23.52,
       "score": 1.5,
       "is_continuation": true,
       "ai_summary": "2027年1月12日，星期二。《麻省理工科技评论》每年都会发布一份年度榜单，评选出未来对我们生活和工作方式影响最大的十大突破性技术。",
@@ -7241,14 +7218,14 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.5,
-      "hours_ago": 17.57,
+      "hours_ago": 23.52,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "量子重力梯度仪使科学家能够追踪地下水和融冰的变化，还能揭示地下掩体及其他埋藏设施的位置。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 5407,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "47c87eb7-fd12-47f7-aab3-8499da07b64d",
@@ -7285,7 +7262,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 17.87,
+      "hours_ago": 23.82,
       "score": 1.0,
       "is_continuation": true,
       "ai_summary": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5（爱范儿，12-30 17:41）",
@@ -7325,7 +7302,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.5,
-      "hours_ago": 18.02,
+      "hours_ago": 23.97,
       "score": 1.0,
       "is_continuation": true,
       "ai_summary": "12月29日，收养白虎“宫百万”的动物保护组织发文称，此前主人发布的视频里拽“宫百万”舌头的行为属于虐待，目前“宫百万”吞咽功能已经受损，该伤害有可能不可逆。",
@@ -7362,8 +7339,8 @@
       "score_tier": 0,
       "source_weight": 2.0,
       "score_base": 0.0,
-      "time_factor": 0.5,
-      "hours_ago": 18.39,
+      "time_factor": 0.2,
+      "hours_ago": 24.34,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "全国铁路一季度调图方案正式落地。此次调整在统筹旅客运输与货运需求的基础上，进一步优化列车运行安排和线路资源使用，加密货运班列94列，以提升铁路货运供给能力和组织效率，更好满足重点行业、企业及大宗物资运输需求。",
@@ -7400,8 +7377,8 @@
       "score_tier": 0,
       "source_weight": 2.0,
       "score_base": 0.0,
-      "time_factor": 0.5,
-      "hours_ago": 18.4,
+      "time_factor": 0.2,
+      "hours_ago": 24.35,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "全国黄金首饰经营主体已超过4.7万家，行业呈现零售端数量众多、竞争较为分散，而批发环节向大型企业和供应链龙头集中的格局。",
@@ -7438,15 +7415,15 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 0.5,
-      "hours_ago": 19.19,
+      "time_factor": 0.2,
+      "hours_ago": 25.14,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "桑托斯队门将迪奥热内斯·维尼修斯·达席尔瓦和他11个月大的儿子，是一艘快艇在里约热内卢以东海域发生事故后遇难的四人之一。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 2210,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "57099a34-cc9a-4faf-a63b-3e657861f150",
@@ -7481,9 +7458,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.5,
-      "hours_ago": 19.64,
-      "score": 1.0,
+      "time_factor": 0.2,
+      "hours_ago": 25.59,
+      "score": 0.4,
       "is_continuation": true,
       "ai_summary": "据媒体报道，近日，自媒体账号“血饮”及矩阵号“血饮Plus”“血大看势”被封，封禁原因显示“涉及欺诈”。",
       "summary_source": "summary_cn"
@@ -7521,9 +7498,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.5,
-      "hours_ago": 19.88,
-      "score": 1.0,
+      "time_factor": 0.2,
+      "hours_ago": 25.83,
+      "score": 0.4,
       "is_continuation": true,
       "ai_summary": "气象局记录显示，周三上午11时左右，悉尼天文山气象站气温达到36.4℃。订阅我们的《气候变化》（Change by Degrees）邮件、免费应用程序或每日新闻播客。澳大利亚东海岸沿岸居民已被警告，应做好应对强风暴的准备。",
       "summary_source": "cloud"
@@ -7553,9 +7530,9 @@
       "score_tier": 1,
       "source_weight": 3.0,
       "score_base": 3.0,
-      "time_factor": 0.5,
-      "hours_ago": 19.99,
-      "score": 1.5,
+      "time_factor": 0.2,
+      "hours_ago": 25.94,
+      "score": 0.6,
       "is_continuation": true,
       "ai_summary": "Seedance 的收入增长近期出现放缓，显示其商业化扩张正面临新的瓶颈。为提升产品竞争力，Seedance 3.0 将采用更大规模的参数，并重点强化 Agent 能力，希望增强任务理解、规划执行与复杂场景中的自主决策能力。",
       "summary_source": "cloud"
@@ -7599,9 +7576,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 0.5,
-      "hours_ago": 20.08,
-      "score": 3.0,
+      "time_factor": 0.2,
+      "hours_ago": 26.03,
+      "score": 1.2,
       "is_continuation": true,
       "ai_summary": "天眼查App显示，近日，北京拓宇揽月航天科技有限公司发生工商变更，新增深圳市方舟空天产业私募股权投资基金合伙企业（有限合伙）、百度旗下三亚百川致新私募股权投资基金合伙企业（有限合伙）等为股东，同时，注册资本由约235.3万人民币增至约259",
       "summary_source": "summary_cn"
@@ -7628,8 +7605,8 @@
       "score_tier": 0,
       "source_weight": 2.0,
       "score_base": 0.0,
-      "time_factor": 0.5,
-      "hours_ago": 20.55,
+      "time_factor": 0.2,
+      "hours_ago": 26.5,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "仅凭标题“高铁盯上了民航最赚钱的那批客人”，可概括为：随着高铁网络日益完善，航空客运中商务出差、跨城出行等高价值旅客，正成为铁路争夺的重点。相较价格敏感的大众游客，这批客人对时间、舒适度和服务要求更高，也更愿意为快捷可靠的交通支付溢价。",
@@ -7671,9 +7648,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 0.5,
-      "hours_ago": 20.64,
-      "score": 3.0,
+      "time_factor": 0.2,
+      "hours_ago": 26.59,
+      "score": 1.2,
       "is_continuation": true,
       "ai_summary": "12月29日，谭秦东妻子发布讣告，谭秦东于前一日因病去世，终年47岁，2017年谭秦东曾发文质疑鸿茅药酒。消息传出后，鸿茅多个线上官方店铺短暂下架商品链接，当晚恢复。"
     },
@@ -7710,9 +7687,9 @@
       "score_tier": 3,
       "source_weight": 1.0,
       "score_base": 3.0,
-      "time_factor": 0.5,
-      "hours_ago": 20.83,
-      "score": 1.5,
+      "time_factor": 0.2,
+      "hours_ago": 26.78,
+      "score": 0.6,
       "is_continuation": true,
       "category_evidence": {
         "strong_hits": [
@@ -7763,9 +7740,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 0.5,
-      "hours_ago": 20.89,
-      "score": 3.0,
+      "time_factor": 0.2,
+      "hours_ago": 26.84,
+      "score": 1.2,
       "is_continuation": true,
       "ai_summary": "天眼查App显示，近日，北京无限镜元科技有限公司发生工商变更，新增上海理想汽车科技有限公司、上海禾赛科技有限公司等为股东，同时，注册资本由约128万人民币增至约140万人民币。",
       "summary_source": "summary_cn"
@@ -7806,9 +7783,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 0.5,
-      "hours_ago": 21.0,
-      "score": 3.0,
+      "time_factor": 0.2,
+      "hours_ago": 26.95,
+      "score": 1.2,
       "is_continuation": true,
       "ai_summary": "天眼查App显示，近日，中石化国际能源投资有限公司发生工商变更，注册资本由825.8亿人民币增至1125.8亿人民币，增幅约36%。",
       "summary_source": "summary_cn"
@@ -7852,9 +7829,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 0.5,
-      "hours_ago": 21.1,
-      "score": 3.0,
+      "time_factor": 0.2,
+      "hours_ago": 27.05,
+      "score": 1.2,
       "is_continuation": true,
       "ai_summary": "天眼查App显示，近日，深圳市超球面科技有限公司发生工商变更，新增华为旗下深圳哈勃科技投资合伙企业（有限合伙）、深圳市天使二号创业投资合伙企业（有限合伙）等为股东，同时，注册资本由约117.8万人民币增至约129.3万人民币。",
       "summary_source": "summary_cn"
@@ -7893,9 +7870,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.5,
-      "hours_ago": 21.34,
-      "score": 1.0,
+      "time_factor": 0.2,
+      "hours_ago": 27.29,
+      "score": 0.4,
       "is_continuation": true,
       "ai_summary": "12月29日，鸿茅药酒案当事人、医生谭秦东妻子发布讣告：谭秦东于2026年12月28日离世，终年47岁。另一方鸿茅药酒受到了各界的强烈关注。在谭秦东去世消息发布后不久，鸿茅药酒部分网店出现短暂下架产品的情况。"
     },
@@ -7938,9 +7915,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 0.5,
-      "hours_ago": 21.36,
-      "score": 3.0,
+      "time_factor": 0.2,
+      "hours_ago": 27.31,
+      "score": 1.2,
       "is_continuation": true,
       "ai_summary": "近日，有博主晒出的还款记录显示，通过美图秀秀借款入口累计借3.5万元、还款4.2万元，利息支出7000多。美图客服回应，借钱业务由合作机构提供，美图仅提供入口。"
     },
@@ -7982,9 +7959,9 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 0.5,
-      "hours_ago": 21.59,
-      "score": 3.0,
+      "time_factor": 0.2,
+      "hours_ago": 27.54,
+      "score": 1.2,
       "is_continuation": true,
       "ai_summary": "天眼查App显示，近日，上海长昇科技有限公司成立，法定代表人为闻均飞，注册资本100万人民币，经营范围包括技术服务、技术开发、技术咨询、技术交流、技术转让、技术推广等。",
       "summary_source": "summary_cn"
@@ -8024,9 +8001,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.5,
-      "hours_ago": 21.89,
-      "score": 1.0,
+      "time_factor": 0.2,
+      "hours_ago": 27.84,
+      "score": 0.4,
       "is_continuation": true,
       "ai_summary": "达赖喇姆遭争议事件后，《沙丘3》中国首映礼取消 screenings。据官方通知及售票平台消息，《沙丘3》将于周四起在中国继续上映。此前，该片中国首映礼因涉及达赖喇姆的争议而取消。",
       "summary_source": "cloud"
@@ -8062,15 +8039,15 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 0.5,
-      "hours_ago": 22.31,
+      "time_factor": 0.2,
+      "hours_ago": 28.26,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "奥利维亚·杰克逊表示，她已经接受了自己因伤而改变的人生。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 5601,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "56c5be1c-a4f2-439a-ac2d-9a8792c47e0f",
@@ -8105,15 +8082,15 @@
       "score_tier": 1,
       "source_weight": 3.0,
       "score_base": 3.0,
-      "time_factor": 0.5,
-      "hours_ago": 22.56,
-      "score": 1.5,
+      "time_factor": 0.2,
+      "hours_ago": 28.52,
+      "score": 0.6,
       "is_continuation": true,
       "ai_summary": "华盛顿将哈瓦那更紧密地纳入自己的势力范围，同时试图切断该岛与其他国家的联系。",
       "summary_source": "cloud",
       "paywalled": true,
       "cluster_conflict": false,
-      "cluster_id": "c4",
+      "cluster_id": "c7",
       "cluster_size": 3,
       "cluster_sources": [
         "CNBC",
@@ -8121,7 +8098,7 @@
         "The Guardian"
       ],
       "cluster_cross_source": true,
-      "cluster_score": 2.273,
+      "cluster_score": 1.433,
       "cluster_primary": false,
       "cluster_label": "古巴总统誓言绝不投降，世界各国领导人谴责特朗普的空袭"
     },
@@ -8160,22 +8137,22 @@
       "score_tier": 1,
       "source_weight": 3.0,
       "score_base": 3.0,
-      "time_factor": 0.5,
-      "hours_ago": 22.56,
-      "score": 1.5,
+      "time_factor": 0.2,
+      "hours_ago": 28.52,
+      "score": 0.6,
       "is_continuation": true,
       "ai_summary": "美国国务卿数十年来反对该政权的行动，可能使2028年总统竞选更加复杂",
       "summary_source": "cloud",
       "paywalled": true,
       "cluster_conflict": false,
-      "cluster_id": "c5",
-      "cluster_size": 2,
+      "cluster_id": "c4",
+      "cluster_size": 3,
       "cluster_sources": [
         "CNBC",
         "Financial Times"
       ],
       "cluster_cross_source": true,
-      "cluster_score": 1.892,
+      "cluster_score": 2.042,
       "cluster_primary": false,
       "cluster_label": "特朗普打击古巴提高了鲁比奥在2028年面临的 stakes"
     },
@@ -8214,9 +8191,9 @@
       "score_tier": 1,
       "source_weight": 3.0,
       "score_base": 3.0,
-      "time_factor": 0.5,
-      "hours_ago": 22.57,
-      "score": 1.5,
+      "time_factor": 0.2,
+      "hours_ago": 28.52,
+      "score": 0.6,
       "is_continuation": true,
       "ai_summary": "亚马逊、Alphabet、Meta、微软和甲骨文的资本支出总额预计将在2027年超过标普500指数其余成分股的总和。",
       "summary_source": "cloud",
@@ -8255,9 +8232,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.5,
-      "hours_ago": 23.04,
-      "score": 1.0,
+      "time_factor": 0.2,
+      "hours_ago": 28.99,
+      "score": 0.4,
       "is_continuation": true,
       "ai_summary": "铝价跌至18个月低点，投资者和分析师押注，供应增加将有助于结束近期席卷伦敦金属交易所的历史性供应紧张局面。",
       "summary_source": "cloud",
@@ -8299,7 +8276,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.2,
-      "hours_ago": 24.51,
+      "hours_ago": 30.47,
       "score": 0.4,
       "is_continuation": true,
       "ai_summary": "12月29日，谭秦东妻子通过其微博账号发布讣告，谭秦东于12月28日因病去世，终年47岁。谭秦东曾发帖质疑鸿茅药酒虚假宣传，2018年相关事件引发关注。"
@@ -8338,14 +8315,14 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.2,
-      "hours_ago": 24.63,
+      "hours_ago": 30.58,
       "score": 0.2,
       "is_continuation": true,
       "ai_summary": "2027年值得关注的电子游戏：《生化危机：维罗妮卡》、《战神：劳菲》和《Fable》均在列。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 7677,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "cf220e3e-cc96-4c41-b6e5-4561ea65536a",
@@ -8384,21 +8361,11 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 24.66,
+      "hours_ago": 30.61,
       "score": 1.2,
       "is_continuation": true,
       "ai_summary": "天眼查App显示，近日，元戎启行关联公司深圳元戎启行科技有限公司发生工商变更，注册资本由约25亿人民币增至38.11亿人民币，增幅约52%。",
-      "summary_source": "summary_cn",
-      "cluster_conflict": false,
-      "cluster_id": "c3",
-      "cluster_size": 2,
-      "cluster_sources": [
-        "创业邦"
-      ],
-      "cluster_cross_source": false,
-      "cluster_score": 3.0,
-      "cluster_primary": false,
-      "cluster_label": "东风汽车旗下畅行科技公司增资至约46.6亿"
+      "summary_source": "summary_cn"
     },
     {
       "id": "ee5a7c24-61ee-457a-96b3-0deed0155bf1",
@@ -8432,14 +8399,14 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.2,
-      "hours_ago": 25.2,
+      "hours_ago": 31.15,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "从火车和超市，到全科医生和牙医，以下是关于新年期间你需要了解的一切。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 11181,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "afa42248-0c9e-4d76-a06c-2c3fe08fb380",
@@ -8477,7 +8444,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.2,
-      "hours_ago": 25.25,
+      "hours_ago": 31.2,
       "score": 0.4,
       "is_continuation": true,
       "ai_summary": "天眼查App显示，深圳华侨城股份有限公司新增一则被执行人信息，立案时间为 2026 年 12 月 28 日，执行标的1518.6万元，执行法院为温州市瓯海区人民法院，同案件被执行的还有温州银侨房地产开发有限公司。",
@@ -8515,7 +8482,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.2,
-      "hours_ago": 26.23,
+      "hours_ago": 32.19,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "「没 2.0T 和三电机就是伪旗舰」！阿维塔 T09 开启盲订，要把天花板顶回 50 万级（爱范儿，12-30 09:20）",
@@ -8553,14 +8520,14 @@
       "source_weight": 1.0,
       "score_base": 0.0,
       "time_factor": 0.2,
-      "hours_ago": 26.51,
+      "hours_ago": 32.46,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "2026年出现了关于世界末日的末日预言。真正的威胁究竟是什么？",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 13124,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "a7a6d910-98a5-4bdb-b89b-5da70f57ce8b",
@@ -8596,7 +8563,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.2,
-      "hours_ago": 27.34,
+      "hours_ago": 33.29,
       "score": 0.4,
       "is_continuation": true,
       "ai_summary": "早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体（爱范儿，12-30 08:14）",
@@ -8641,7 +8608,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 27.62,
+      "hours_ago": 33.57,
       "score": 1.2,
       "is_continuation": true,
       "ai_summary": "美元即将创下自2024年以来表现最佳的一年，而受市场预期美联储立场偏鹰以及经济稳健增长的推动，投资者已做好布局，预期美元未来还将进一步走强。",
@@ -8755,7 +8722,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 27.77,
+      "hours_ago": 33.72,
       "score": 1.2,
       "is_continuation": true,
       "ai_summary": "今日热点导览 曝OpenAI拟卖自研芯片，预计广告收入将覆盖免费用户 字节跳动：员工不得出借工作账号，不得从事经营性求职辅导活动 米村拌饭再回应店员“罚站”：管理层已向店员致歉 复旦大学发明能吃的面条电池，每条可供电24小时 法国财政部遭到",
@@ -8797,7 +8764,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 28.03,
+      "hours_ago": 33.98,
       "score": 1.2,
       "is_continuation": true,
       "category_evidence": {
@@ -8819,14 +8786,14 @@
       "duplicate_of_title": "US stocks slip after Fed minutes hint at further rate rises",
       "duplicate_of_source": "Financial Times",
       "cluster_conflict": true,
-      "cluster_id": "c2",
+      "cluster_id": "c6",
       "cluster_size": 3,
       "cluster_sources": [
         "Bloomberg",
         "Financial Times"
       ],
       "cluster_cross_source": true,
-      "cluster_score": 3.017,
+      "cluster_score": 1.892,
       "cluster_primary": false,
       "cluster_label": "美联储会议纪要暗示可能进一步加息，美股下跌"
     },
@@ -8869,7 +8836,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.2,
-      "hours_ago": 28.35,
+      "hours_ago": 34.3,
       "score": 1.2,
       "is_continuation": true,
       "ai_summary": "油价延续跌势，交易员淡化中东一连串船只遇袭事件的影响；报告显示美国原油库存大幅增加。",
@@ -8908,7 +8875,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.2,
-      "hours_ago": 28.48,
+      "hours_ago": 34.43,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "新南威尔士州警方正在调查：周三上午，一辆被改道通行的车辆被发现车内唯一乘员“已经死亡”。一辆汽车在悉尼海港大桥上起火，驾驶员不幸身亡，新南威尔士州警方正在调查此事件。",
@@ -8945,8 +8912,8 @@
       "score_tier": 0,
       "source_weight": 1.0,
       "score_base": 0.0,
-      "time_factor": 0.2,
-      "hours_ago": 33.1,
+      "time_factor": 0.0,
+      "hours_ago": 39.05,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "符合条件的工人在2028年提交2027年度纳税申报表时，可申请最高1,000美元的联邦配套补助。以下是关于新的“储蓄者匹配计划”（Saver's Match）需要了解的信息。",
@@ -8983,8 +8950,8 @@
       "score_tier": 0,
       "source_weight": 2.0,
       "score_base": 0.0,
-      "time_factor": 0.2,
-      "hours_ago": 35.54,
+      "time_factor": 0.0,
+      "hours_ago": 41.49,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "2027 国补最全解读：买手机的抓紧，买车的再等等！（爱范儿，12-30 00:01）",
@@ -9014,9 +8981,9 @@
       "score_tier": 1,
       "source_weight": 2.0,
       "score_base": 2.0,
-      "time_factor": 0.2,
-      "hours_ago": 35.57,
-      "score": 0.4,
+      "time_factor": 0.0,
+      "hours_ago": 41.52,
+      "score": 0.0,
       "ai_summary": "文章聚焦年末消费市场，介绍多地密集推出促消费活动的情况。年末大促不再局限于中心城市，而是进一步向县域下沉，县域商业、县城消费群体和本地生活场景成为政策与商家关注的重点。",
       "summary_source": "cloud"
     },
@@ -9042,8 +9009,8 @@
       "score_tier": 0,
       "source_weight": 2.0,
       "score_base": 0.0,
-      "time_factor": 0.2,
-      "hours_ago": 35.57,
+      "time_factor": 0.0,
+      "hours_ago": 41.52,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "文章以“寒冷的坚硬终将在种子的萌发中溃败”为核心意象，借自然景观表达对新年的思考：再严酷的环境、再艰难的现实，也无法阻挡生命与希望苏醒。种子破土而出的过程，象征着坚持、成长和迎接新生的勇气，也寓意个体在困境中积蓄力量、向未来前行。",
@@ -9076,7 +9043,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 37.42,
+      "hours_ago": 43.37,
       "score": 0.0,
       "ai_summary": "文章以企业千万资金被盗、谷歌代码失窃等安全事件为切入点，探讨人工智能正在如何重塑网络安全产业。传统依赖人工分析、规则匹配和经验积累的防御体系，正受到AI辅助攻击、自动化钓鱼、代码生成与漏洞挖掘等新技术的冲击。",
       "summary_source": "cloud"
@@ -9115,7 +9082,7 @@
       "source_weight": 1.0,
       "score_base": 1.0,
       "time_factor": 0.0,
-      "hours_ago": 37.52,
+      "hours_ago": 43.47,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "星巴克计划于2027年测试新食品，测试项目包括披萨风味小食、烘焙食品以及更新版早餐三明治。",
@@ -9153,7 +9120,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.0,
-      "hours_ago": 38.09,
+      "hours_ago": 44.04,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "好开需要试过才懂，但快不需要解释。"
@@ -9183,7 +9150,7 @@
       "source_weight": 3.0,
       "score_base": 3.0,
       "time_factor": 0.0,
-      "hours_ago": 39.25,
+      "hours_ago": 45.21,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "文章聚焦动力电池价格持续下跌背景下，宁德时代利润空间被明显压缩。过去一度电可赚约25%的利润，如今主要因新能源汽车价格战向上游传导、电池产能阶段性过剩、客户压价及原材料价格变化而缩水。",
@@ -9223,7 +9190,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 39.57,
+      "hours_ago": 45.52,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "我评测过多个版本的 XPS 13 和 Surface Laptop，它们反复位列我最推荐榜单的前列。以下是这两款优秀笔记本电脑的对比。",
@@ -9238,9 +9205,9 @@
       "cluster_score": 0.4,
       "cluster_primary": true,
       "cluster_label": "戴尔 XPS 13 对比 Surface Laptop：两款优秀笔记本电脑的比较",
-      "content_status": "blocked",
-      "content_chars": 0,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_status": "full",
+      "content_chars": 6883,
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "4b8789d4-cab6-4cb3-9dfe-16b128730289",
@@ -9274,14 +9241,14 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.0,
-      "hours_ago": 39.57,
+      "hours_ago": 45.52,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "这家专注于维修的组织提供了一种新方法，让你记录未来可能需要修理的一切，并确保所有物品都得到维护。",
       "summary_source": "cloud",
       "content_status": "full",
       "content_chars": 4479,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "5527b6bb-b0bd-497d-96b1-d2932cfb68b7",
@@ -9315,7 +9282,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.0,
-      "hours_ago": 40.07,
+      "hours_ago": 46.02,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "以下是您在 Chromebook、价格相近的 Windows 笔记本电脑以及新款 Googlebook 之间做选择时需要了解的一切。",
@@ -9332,7 +9299,7 @@
       "cluster_label": "戴尔 XPS 13 对比 Surface Laptop：两款优秀笔记本电脑的比较",
       "content_status": "full",
       "content_chars": 11559,
-      "content_fetched_at": "2026-12-31T11:34:16"
+      "content_fetched_at": "2026-12-31T17:31:21"
     },
     {
       "id": "444dfe65-385c-4221-84e0-d29c11a505e9",
@@ -9376,7 +9343,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 40.45,
+      "hours_ago": 46.4,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "当一场艺术演出被全国22个地区的参与者共同观看，当不同地域的脑电信号能够被同步采集，并与实验中的视听内容关联起来，一场跨越空间的群体脑科学实验便有了实现的可能。",
@@ -9416,7 +9383,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 40.55,
+      "hours_ago": 46.51,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "这是 System 0 的一部分，该品牌试图将循环设计和产品生命周期终结支持融入其技术服装之中。",
@@ -9461,7 +9428,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 40.57,
+      "hours_ago": 46.52,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "多年来，AI 圈的老哥们一直在讨论如何融合人类智能与人工智能。如今，他们想通过脑机接口来实现这一目标。",
@@ -9506,7 +9473,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 40.57,
+      "hours_ago": 46.52,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "在所谓“政府效率部”试图通过取消合同削减美国政府开支一年多之后，它的创建者们如今却希望成为政府承包商。",
@@ -9547,7 +9514,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.0,
-      "hours_ago": 40.82,
+      "hours_ago": 46.77,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "幼儿园托班审批备案进一步简化，降低举办托班的制度性成本和行政负担，普惠幼儿园收费将实行政府指导价。",
@@ -9589,7 +9556,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 41.07,
+      "hours_ago": 47.02,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "AT&T对网络的投入提高了网速并增强了可靠性，但在客服和客户感知的价值等其他方面仍显不足。",
@@ -9640,7 +9607,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 41.23,
+      "hours_ago": 47.18,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "引言｜AI视频越来越能打了，钱包还撑得住吗？两个人物凌空跃起，在高速移动中完成近身搏斗，镜头跟随着人物翻转、推进，拳头落下的瞬间，衣物、头发甚至空气中的尘土都随之发生变化。"
@@ -9681,7 +9648,7 @@
       "source_weight": 3.0,
       "score_base": 3.0,
       "time_factor": 0.0,
-      "hours_ago": 41.57,
+      "hours_ago": 47.52,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "《麻省理工科技评论》解读：让我们的作者理清复杂而混乱的科学与技术世界，帮助你了解未来将会发生什么。你可以在这里阅读该系列的更多内容。五十年前，一台笨重的机器人独自伫立在火星冰冷干燥的克吕赛平原上，伸出采样机械臂，铲起了……",
@@ -9725,7 +9692,7 @@
       "source_weight": 3.0,
       "score_base": 3.0,
       "time_factor": 0.0,
-      "hours_ago": 41.57,
+      "hours_ago": 47.52,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "进入2026年的最后几个月，似乎每天都有新的停机、数据泄露、漏洞或网络攻击的消息传来。即便是全球最大的企业或政府机构也无法幸免。",
@@ -9771,7 +9738,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 41.57,
+      "hours_ago": 47.52,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "神秘 AI 智能体遭入侵！美国供水设施遭攻击！冰箱！以下是今年最严重的数字威胁。",
@@ -9812,7 +9779,7 @@
       "source_weight": 2.0,
       "score_base": 0.0,
       "time_factor": 0.0,
-      "hours_ago": 42.31,
+      "hours_ago": 48.26,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "为我而生，由我创造。"
@@ -9853,7 +9820,7 @@
       "source_weight": 2.0,
       "score_base": 6.0,
       "time_factor": 0.0,
-      "hours_ago": 43.16,
+      "hours_ago": 49.11,
       "score": 0.0,
       "is_continuation": true,
       "category_evidence": {
@@ -9902,7 +9869,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 44.57,
+      "hours_ago": 50.52,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI（爱范儿，12-29 15:00）",
@@ -9933,7 +9900,7 @@
       "source_weight": 3.0,
       "score_base": 3.0,
       "time_factor": 0.0,
-      "hours_ago": 44.65,
+      "hours_ago": 50.61,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "文章围绕胜宏科技大额产线设备投入能否跨越多代芯片周期收回成本展开。关键不在于设备能否投产，而在于折旧年限、通用性、产能利用率能否匹配AI芯片及高端PCB的快速迭代。",
@@ -9965,7 +9932,7 @@
       "source_weight": 3.0,
       "score_base": 3.0,
       "time_factor": 0.0,
-      "hours_ago": 46.02,
+      "hours_ago": 51.97,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "文章从 SemiAnalysis 这类深度科技研究机构谈起，指出 AI 正由辅助工具走向金融核心环节。",
@@ -10006,7 +9973,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 47.56,
+      "hours_ago": 53.51,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "全球密码体系加速迁移，移动终端该如何应对？"
@@ -10046,7 +10013,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 50.87,
+      "hours_ago": 56.83,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架（爱范儿，12-29 08:41）",
@@ -10086,7 +10053,7 @@
       "source_weight": 2.0,
       "score_base": 2.0,
       "time_factor": 0.0,
-      "hours_ago": 50.91,
+      "hours_ago": 56.87,
       "score": 0.0,
       "is_continuation": true,
       "ai_summary": "杰西卡·里德尔的一篇客座博文。",
@@ -10209,7 +10176,7 @@
       "fetched_at": "2026-12-31T11:00:39+08:00",
       "status": "translated",
       "is_opinion": false,
-      "category": "must-read",
+      "category": "其他要闻",
       "is_paywalled": true,
       "kw_strong": [
         "iran"
@@ -10222,13 +10189,67 @@
       "score_tier": 3,
       "source_weight": 2.0,
       "score_base": 6.0,
-      "time_factor": 1.0,
-      "hours_ago": 1.36,
-      "score": 6.0,
+      "time_factor": 0.8,
+      "hours_ago": 7.32,
+      "score": 4.8,
       "must_read_reason": "score=6.0 = tier3×w2.0×tf1.0; strong=iran",
       "ai_summary": "在美伊战争推高天然气价格、抑制全球最大液化天然气买家之一的需求后，中国液化天然气进口量预计将降至八年来最低水平。",
       "summary_source": "cloud",
       "paywalled": true
+    },
+    {
+      "id": "6c15409f-7420-48bb-91ef-b652ef107bbf",
+      "title": "东风汽车旗下畅行科技公司增资至约46.6亿",
+      "source": "创业邦",
+      "url": "https://www.cyzone.cn/article/859047.html",
+      "summary": "天眼查App显示，近日，东风畅行科技股份有限公司发生工商变更，注册资本由约41.6亿人民币增至约46.6亿人民币，增幅约12%。东风畅行科技股份有限公司成立于2019年1月，法定代表人为胡江山，经营范围包括互联网信息技术开发、技术转让、技术咨询、技术服务等。股东信息显示，该公司由东风汽车集团股份有限公司全资持股。",
+      "title_cn": null,
+      "summary_cn": "天眼查App显示，近日，东风畅行科技股份有限公司发生工商变更，注册资本由约41.6亿人民币增至约46.6亿人民币，增幅约12%。东风畅行科技股份有限公司成立于2019年1月，法定代表人为胡江山，经营范围包括互联网信息技术开发、技术转让、技术咨询、技术服务等。股东信息显示，该公司由东风汽车集团股份有限公司全资持股。",
+      "published": "Wed, 30 Dec 2026 06:12:02 GMT",
+      "published_at": "2026-12-30T14:12:02+08:00",
+      "published_parsed": [
+        2026,
+        12,
+        30,
+        6,
+        12,
+        2,
+        2,
+        364,
+        0
+      ],
+      "fetched_at": "2026-12-31T05:30:28+08:00",
+      "status": "original",
+      "is_opinion": false,
+      "category": "must-read",
+      "is_paywalled": false,
+      "kw_strong": [
+        "人民币"
+      ],
+      "kw_weak": [
+        "公司",
+        "科技"
+      ],
+      "score_tier": 3,
+      "source_weight": 2.0,
+      "score_base": 6.0,
+      "time_factor": 0.2,
+      "hours_ago": 27.32,
+      "score": 1.2,
+      "is_continuation": true,
+      "ai_summary": "天眼查App显示，近日，东风畅行科技股份有限公司发生工商变更，注册资本由约41.6亿人民币增至约46.6亿人民币，增幅约12%。",
+      "summary_source": "summary_cn",
+      "must_read_reason": "score=3.0 = tier3×w2.0×tf0.5; strong=人民币",
+      "cluster_conflict": false,
+      "cluster_id": "c8",
+      "cluster_size": 2,
+      "cluster_sources": [
+        "创业邦"
+      ],
+      "cluster_cross_source": false,
+      "cluster_score": 1.2,
+      "cluster_primary": true,
+      "cluster_label": "东风汽车旗下畅行科技公司增资至约46.6亿"
     }
   ],
   "meta": {
@@ -10297,7 +10318,7 @@
         "time_unknown": 4
       }
     },
-    "focus_generated_at": "2026-12-31T11:34:15+08:00",
+    "focus_generated_at": "2026-12-31T17:31:20+08:00",
     "focus_model": "heuristic",
     "focus_source": "heuristic",
     "focus_candidates": 48,
@@ -10310,22 +10331,43 @@
     "focus_threshold": 0.26,
     "focus_cluster_stats": {
       "threshold": 0.26,
-      "clusters": 7,
+      "clusters": 10,
       "cross_source_clusters": 6,
-      "cross_lang_clusters": 0,
-      "clustered_items": 18,
-      "cross_source_items": 16,
+      "cross_lang_clusters": 1,
+      "clustered_items": 25,
+      "cross_source_items": 17,
       "max_cluster_size": 4,
       "conflict_clusters": 1,
-      "edges": 14,
+      "edges": 19,
       "idf_fallback": false,
       "fp_sample": [
         {
           "pair": [
-            "东风汽车旗下畅行科技公司增资至约46.6亿",
-            "元戎启行增资至38.11亿"
+            "加速的、失重的，追赶AI的这一年",
+            "加速的、失重的，追赶AI的这一年"
           ],
-          "score": 0.296
+          "score": 0.55
+        },
+        {
+          "pair": [
+            "国务院关税税则委员会：调整对原产于加拿大的部分进口商品加征关税措施",
+            "国务院关税税则委员会：调整对原产于加拿大的部分进口商品加征关税措施"
+          ],
+          "score": 0.55
+        },
+        {
+          "pair": [
+            "韩媒称苹果接受三星电子提价，手机内存供货价上调约30%",
+            "韩媒称苹果接受三星电子提价，手机内存供货价上调约30%"
+          ],
+          "score": 0.617
+        },
+        {
+          "pair": [
+            "东风汽车旗下畅行科技公司增资至约46.6亿",
+            "东风汽车旗下畅行科技公司增资至约46.6亿"
+          ],
+          "score": 0.55
         }
       ]
     },
@@ -10335,18 +10377,18 @@
     "focus_budget_source": "daily",
     "must_read_cross_source": 1,
     "must_read_total": 10,
-    "focus_display_in": 219,
+    "focus_display_in": 224,
     "focus_display_out": 219,
-    "focus_conservation_ok": true,
-    "focus_must_read_dropped": 3,
-    "focus_must_read_backfilled": 3,
+    "focus_conservation_ok": false,
+    "focus_must_read_dropped": 2,
+    "focus_must_read_backfilled": 1,
     "focus_conflict_clusters": 1,
     "cluster_threshold": 0.26,
     "must_read_max_per_source": 3,
     "source_cap_breach": false,
     "must_read_max_source_count": 3,
-    "voice_why_hits": 5,
-    "voice_summary_review": 159
+    "voice_why_hits": 4,
+    "voice_summary_review": 161
   },
   "noise": [
     {
@@ -11232,8 +11274,8 @@
       "published_at": "2026-12-30T21:48:53+08:00",
       "published_cn": "12-30 21:48",
       "why": "算法按热度和新鲜度排的，未经编辑筛选",
-      "cluster_id": "c5",
-      "cluster_size": 2,
+      "cluster_id": "c4",
+      "cluster_size": 3,
       "cluster_sources": [
         "CNBC",
         "Financial Times"
@@ -11244,31 +11286,14 @@
     },
     {
       "rank": 2,
-      "title": "东风汽车旗下畅行科技公司增资至约46.6亿",
-      "url": "https://www.cyzone.cn/article/859047.html",
-      "source": "创业邦",
-      "published_at": "2026-12-30T14:12:02+08:00",
-      "published_cn": "12-30 14:12",
-      "why": "算法按热度和新鲜度排的，未经编辑筛选",
-      "cluster_id": "c3",
-      "cluster_size": 2,
-      "cluster_sources": [
-        "创业邦"
-      ],
-      "paywalled": false,
-      "conflict": false,
-      "i": 21
-    },
-    {
-      "rank": 3,
       "title": "加速的、失重的，追赶AI的这一年",
       "url": "https://36kr.com/p/4135521755801346?f=rss",
       "source": "36氪",
       "published_at": "2026-12-31T11:00:00+08:00",
       "published_cn": "12-31 11:00",
       "why": "算法按热度和新鲜度排的，未经编辑筛选",
-      "cluster_id": null,
-      "cluster_size": null,
+      "cluster_id": "c1",
+      "cluster_size": 2,
       "cluster_sources": [
         "36氪"
       ],
@@ -11277,15 +11302,15 @@
       "i": 1
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "国务院关税税则委员会：调整对原产于加拿大的部分进口商品加征关税措施",
       "url": "https://36kr.com/newsflashes/4135550920599042?f=rss",
       "source": "36氪",
       "published_at": "2026-12-31T10:59:56+08:00",
       "published_cn": "12-31 10:59",
       "why": "算法按热度和新鲜度排的，未经编辑筛选",
-      "cluster_id": null,
-      "cluster_size": null,
+      "cluster_id": "c2",
+      "cluster_size": 2,
       "cluster_sources": [
         "36氪"
       ],
@@ -11294,15 +11319,15 @@
       "i": 2
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "韩媒称苹果接受三星电子提价，手机内存供货价上调约30%",
       "url": "https://36kr.com/newsflashes/4135528765908744?f=rss",
       "source": "36氪",
       "published_at": "2026-12-31T10:37:24+08:00",
       "published_cn": "12-31 10:37",
       "why": "算法按热度和新鲜度排的，未经编辑筛选",
-      "cluster_id": null,
-      "cluster_size": null,
+      "cluster_id": "c3",
+      "cluster_size": 2,
       "cluster_sources": [
         "36氪"
       ],
